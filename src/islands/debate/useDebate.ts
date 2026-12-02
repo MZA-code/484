@@ -120,7 +120,15 @@ export function useDebate(data: DebateData, initialRivalry?: string) {
   // L'adresse suit le débat affiché (/debat/<id>?theme=<catégorie>) : la copier suffit pour le partager.
   // Catégorie terminée : /jouer?theme=<catégorie>, pour qu'un rechargement ne rouvre pas le dernier débat.
   // replaceState : on ne remplit pas l'historique, le bouton « retour » quitte le jeu.
+  // Au chargement, l'adresse reste celle demandée : Google prend un changement d'adresse fait par
+  // le script pour une redirection (« Page avec redirection » sur /jouer et /debat/<id>/).
+  // Elle ne suit le débat qu'après un geste du joueur ; le partage construit son lien lui-même.
+  const firstUrlSync = useRef(true);
   useEffect(() => {
+    if (firstUrlSync.current) {
+      firstUrlSync.current = false;
+      return;
+    }
     const url = new URL(window.location.href);
     url.pathname = shown === null ? '/jouer' : `/debat/${shown}`;
     url.searchParams.set('theme', state.category);

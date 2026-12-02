@@ -61,8 +61,10 @@ function shouldIgnoreKey(event: KeyboardEvent): boolean {
 }
 
 /** Partage natif (téléphone) si disponible, sinon copie du lien. Renvoie vrai si le lien a été copié. */
-async function shareDebate(title: string, text: string): Promise<boolean> {
-  const url = window.location.href;
+async function shareDebate(title: string, text: string, path: string): Promise<boolean> {
+  // Lien construit depuis le débat affiché : au chargement, l'adresse de l'onglet n'est pas
+  // encore celle du débat (/jouer, par exemple).
+  const url = new URL(path, window.location.origin).href;
   if (typeof navigator.share === 'function') {
     try {
       await navigator.share({ title, text, url });
@@ -202,7 +204,8 @@ export default function Debate({
     const names = { a: rivalry.a.name, b: rivalry.b.name };
     const question = rivalry.question ?? formatText(t.question, names);
     const onShare = () => {
-      void shareDebate(question, formatText(t.shareText, names)).then((didCopy) => {
+      const path = `/debat/${rivalry.id}?theme=${encodeURIComponent(state.category)}`;
+      void shareDebate(question, formatText(t.shareText, names), path).then((didCopy) => {
         setCopied(didCopy);
         if (didCopy) window.setTimeout(() => setCopied(false), 2500);
       });
