@@ -23,7 +23,7 @@ export const prerender = false;
 /** Teams par requête au plus (le navigateur en demande 48 : voir PLANS_PER_REQUEST). */
 const MAX_TEAMS = 60;
 
-export const GET: APIRoute = ({ url }) => {
+export const GET: APIRoute = ({ url, request }) => {
   const keys = [...new Set((url.searchParams.get('teams') ?? '').split(',').filter(Boolean))];
   if (keys.length === 0 || keys.length > MAX_TEAMS) {
     return json({ error: 'bad-teams' }, 400, 'no-store');
@@ -31,10 +31,10 @@ export const GET: APIRoute = ({ url }) => {
   const plans: Record<string, TeamGifPlan | null> = {};
   let maxAge = 86400;
   for (const key of keys) {
-    const result = teamPlanFor(key);
+    const result = teamPlanFor(key, request);
     if (!result) continue;
     plans[key] = result.plan;
     maxAge = Math.min(maxAge, result.plan ? result.maxAge : 0);
   }
-  return json({ plans }, 200, maxAge > 0 ? `public, max-age=${maxAge}` : 'no-store');
+  return json({ plans }, 200, maxAge > 0 ? `private, max-age=${maxAge}` : 'no-store');
 };

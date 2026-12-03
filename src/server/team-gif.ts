@@ -23,12 +23,12 @@ export interface TeamPlanResult {
 }
 
 /** Plan pour une team ; undefined si la team est inconnue. */
-export function teamPlanFor(gifKey: string): TeamPlanResult | undefined {
+export function teamPlanFor(gifKey: string, request: Request): TeamPlanResult | undefined {
   const [rivalryId, side, ...rest] = gifKey.split('/');
   const rivalry = byId.get(rivalryId ?? '');
   if (!rivalry || rest.length > 0 || (side !== 'a' && side !== 'b')) return undefined;
   const { plan, maxAge } = teamGifPlan(rivalry[side], {
-    apiKey: getGiphyKey(),
+    apiKey: getGiphyKey(request),
     mood: moodOf.get(rivalry.category),
   });
   // Mode sans Giphy (développement) : un GIF de remplacement au lieu de Giphy.

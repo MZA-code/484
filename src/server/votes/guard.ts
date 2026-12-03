@@ -7,14 +7,12 @@
  * visiteur (empreinte d'IP) et le « un vote par rivalité et par jour ».
  */
 
+import { isAutomatedAgent } from '../automated-agent';
+
 export interface Rejection {
   status: number;
   error: string;
 }
-
-/** Outils en ligne de commande, bibliothèques HTTP, navigateurs pilotés, robots déclarés. */
-const AUTOMATED_AGENT =
-  /curl|wget|python|httpie|go-http|java\/|okhttp|axios|node-fetch|undici|libwww|scrapy|aiohttp|headless|phantomjs|puppeteer|playwright|selenium|\bbot\b|bot\/|crawler|spider/i;
 
 /** L'hôte demandé par le navigateur (Host, ou X-Forwarded-Host derrière un proxy). */
 function requestedHost(headers: Headers, requestUrl: string): string {
@@ -44,8 +42,8 @@ export function checkWriteRequest(headers: Headers, requestUrl: string): Rejecti
   const type = headers.get('content-type')?.toLowerCase() ?? '';
   if (!type.startsWith('application/json')) return { status: 415, error: 'json-required' };
 
-  const agent = headers.get('user-agent') ?? '';
-  if (!agent || AUTOMATED_AGENT.test(agent)) return { status: 403, error: 'automated-client' };
+  if (isAutomatedAgent(headers.get('user-agent')))
+    return { status: 403, error: 'automated-client' };
   return null;
 }
 

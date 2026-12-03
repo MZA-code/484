@@ -331,6 +331,15 @@ describe('giphy client (browser)', () => {
     expect(giphy.calls).toHaveLength(1);
   });
 
+  it('never calls Giphy from a browser driven by a program', async () => {
+    const giphy = fakeFetch(byIds);
+    const c = createGiphyClient({ apiKey: KEY, fetch: giphy.fetch, automated: true });
+    c.prefetch(['g1']);
+    await expect(c.teamGif(plan('Batman', { id: 'g1' }))).rejects.toThrow(GiphyError);
+    await expect(c.categoryGif({ query: 'fight' })).rejects.toThrow(GiphyError);
+    expect(giphy.calls).toHaveLength(0);
+  });
+
   it('spreads stable indexes', () => {
     const indexes = new Set(['a', 'b', 'c', 'd', 'e', 'f'].map((t) => stableIndex(`team ${t}`, 5)));
     expect(indexes.size).toBeGreaterThan(1);

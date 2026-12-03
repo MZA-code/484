@@ -42,15 +42,15 @@ const finishOf = new Map<string, { label: string; giphyQuery: string; giphyIds?:
   ),
 ]);
 
-export const GET: APIRoute = ({ params }) => {
+export const GET: APIRoute = ({ params, request }) => {
   const finish = finishOf.get(params.id ?? '');
   if (!finish) return json({ error: 'unknown-category' }, 404, 'public, max-age=3600');
   if (giphyOffline() && !placeholdersOff()) {
     const gif = placeholderGif(finish.label, `finish-${params.id ?? ''}`);
     return json({ kind: 'gif', gif }, 200, 'no-store');
   }
-  const key = getGiphyKey();
+  const key = getGiphyKey(request);
   if (!key) return json({ error: 'giphy-not-configured' }, 503, 'no-store');
   const plan: CategoryGiphyPlan = { kind: 'giphy', key, ...moodPlan(finish) };
-  return json(plan, 200, 'public, max-age=86400');
+  return json(plan, 200, 'private, max-age=86400');
 };

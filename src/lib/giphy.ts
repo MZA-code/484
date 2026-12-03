@@ -155,17 +155,29 @@ export function stableIndex(text: string, n: number): number {
 export interface GiphyClientOptions {
   apiKey: string;
   fetch?: (url: string) => Promise<Response>;
+  /**
+   * Navigateur piloté par un programme (Puppeteer, Playwright, Selenium…), même déguisé en
+   * Chrome : aucun appel à Giphy, pour ne pas manger le quota partagé de la clé beta.
+   */
+  automated?: boolean;
+}
+
+/** Vrai dans un navigateur piloté par un programme (`navigator.webdriver`). */
+function drivenBrowser(): boolean {
+  return typeof navigator !== 'undefined' && navigator.webdriver === true;
 }
 
 /**
  * Client Giphy d'une visite. Après un « quota dépassé » (429), il n'appelle plus Giphy jusqu'à
  * la fin de la visite : les cartes gardent leur cadre rayé sans attendre un refus à chaque GIF.
+ * Un navigateur piloté par un programme est traité d'emblée comme un quota dépassé.
  */
 export function createGiphyClient({
   apiKey,
   fetch: doFetch = (url) => fetch(url),
+  automated = drivenBrowser(),
 }: GiphyClientOptions) {
-  let quotaExceeded = false;
+  let quotaExceeded = automated;
 
   async function call(path: string, params: Record<string, string>): Promise<unknown> {
     if (quotaExceeded) throw new GiphyError(429, 'Giphy quota exceeded');

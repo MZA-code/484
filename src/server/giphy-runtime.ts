@@ -4,6 +4,7 @@
  */
 import { rmSync } from 'node:fs';
 import { getSecret } from 'astro:env/server';
+import { isAutomatedAgent } from './automated-agent';
 
 let oldCacheRemoved = false;
 
@@ -25,9 +26,13 @@ export function placeholdersOff(): boolean {
   return getSecret('GIPHY_OFFLINE') === 'sans-gif';
 }
 
-/** undefined si la clé Giphy n'est pas configurée, ou en mode sans Giphy. */
-export function getGiphyKey(): string | undefined {
+/**
+ * undefined si la clé Giphy n'est pas configurée, en mode sans Giphy, ou si la demande vient
+ * d'un robot (voir automated-agent.ts) : il aura les cartes sans GIF, sans toucher au quota.
+ */
+export function getGiphyKey(request: Request): string | undefined {
   if (giphyOffline()) return undefined;
+  if (isAutomatedAgent(request.headers.get('user-agent'))) return undefined;
   // Les versions avant 1.5.0 gardaient les réponses de Giphy dans un fichier : GIPHY l'interdit.
   if (!oldCacheRemoved) {
     oldCacheRemoved = true;
@@ -40,6 +45,10 @@ export function getGiphyKey(): string | undefined {
   return getSecret('GIPHY_API_KEY') || undefined;
 }
 
+/**
+ * Les réponses qui portent la clé restent dans le navigateur (`private`) : un cache partagé
+ * entre visiteurs ne doit ni servir à un robot la réponse d'une personne, ni l'inverse.
+ */
 export const gifJson = (body: unknown, status: number, cacheControl: string) =>
   new Response(JSON.stringify(body), {
     status,
