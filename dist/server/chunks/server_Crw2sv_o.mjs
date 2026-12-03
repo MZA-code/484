@@ -10267,7 +10267,8 @@ var rivalries_default = {
 				"line": "Elle sentait la fraise, et n’effaçait rien.",
 				"quip": "Team gomme parfumée : tu la sentais plus que tu ne t’en servais. Avoue.",
 				"giphyIds": [],
-				"giphyQuery": "eraser"
+				"giphyQuery": "eraser",
+				"gifUrls": ["https://media.tenor.com/LoH28qfYwuMAAAAC/school-friends.gif"]
 			},
 			"bothQuip": "Les deux. Ta trousse comptait plus que tes cahiers.",
 			"noneQuip": "Ni l’un ni l’autre. Un crayon et une gomme normale. Discipline."
@@ -10282,14 +10283,15 @@ var rivalries_default = {
 				"line": "Tous les ordinateurs allaient planter. Il ne s’est rien passé.",
 				"quip": "Team an 2000 : tu as fait des réserves de pâtes et de piles. Il t’en reste.",
 				"giphyIds": [],
-				"giphyQuery": "y2k"
+				"giphyQuery": "y2k",
+				"gifUrls": ["https://media.tenor.com/MiaK8wdUv7AAAAAC/eroor.gif"]
 			},
 			"b": {
 				"name": "La fin du monde de 2012",
 				"origin": "Un calendrier maya",
 				"line": "Le 21 décembre, tout devait s’arrêter. Il a fait beau.",
 				"quip": "Team 2012 : le 21 décembre au soir, tu as vérifié le calendrier maya. Juste au cas où.",
-				"giphyIds": [],
+				"giphyIds": ["eXo5eC1tK7cas"],
 				"giphyQuery": "end of the world"
 			},
 			"bothQuip": "Les deux. Deux fins du monde ratées, et tu es toujours là.",
@@ -10303,7 +10305,7 @@ var rivalries_default = {
 				"origin": "Yoplait · 1979",
 				"line": "Un yaourt à boire, et une moustache blanche.",
 				"quip": "Team Yop : tu as eu la moustache blanche. Tu l’as peut-être encore, d’ailleurs.",
-				"giphyIds": [],
+				"giphyIds": ["l0JLY5yxz1hQ2ASNa"],
 				"giphyQuery": "milk mustache"
 			},
 			"b": {
@@ -10312,7 +10314,8 @@ var rivalries_default = {
 				"line": "Une crème dessert, et une chanson qui fait se lever tout le monde.",
 				"quip": "Team Danette : quand tu entends la chanson, tu te lèves encore. Par réflexe.",
 				"giphyIds": [],
-				"giphyQuery": "chocolate pudding"
+				"giphyQuery": "chocolate pudding",
+				"gifUrls": ["https://media.tenor.com/DsjHbC1R8KcAAAAC/publicit%C3%A9-ann%C3%A9e.gif"]
 			},
 			"bothQuip": "Les deux. Ton goûter des années 90 était un dessert lacté.",
 			"noneQuip": "Ni Yop ni Danette. Ton goûter, c’était une pomme. Tes parents étaient sérieux."
@@ -10326,7 +10329,7 @@ var rivalries_default = {
 				"origin": "Le salon des parents",
 				"line": "Des slows, des chips, et les parents à l’étage.",
 				"quip": "Team boum : tu as attendu le slow toute la soirée. Il est arrivé à minuit, et tu étais aux toilettes.",
-				"giphyIds": [],
+				"giphyIds": ["blSTtZehjAZ8I"],
 				"giphyQuery": "dance party"
 			},
 			"b": {
@@ -10334,7 +10337,7 @@ var rivalries_default = {
 				"origin": "Le fast-food du coin",
 				"line": "Une couronne en carton, un menu enfant, et un jouet.",
 				"quip": "Team McDo : avec la couronne en carton sur la tête, tu régnais sur le monde.",
-				"giphyIds": [],
+				"giphyIds": ["YTbZzCkRQCEJa"],
 				"giphyQuery": "birthday party"
 			},
 			"bothQuip": "Les deux. Le McDo à dix ans, la boum à quatorze. La progression logique.",
@@ -10348,7 +10351,7 @@ var rivalries_default = {
 				"origin": "La cour de récré",
 				"line": "Le Tamagotchi, le Club Dorothée, et le walkman.",
 				"quip": "Team années 90 : tu dis « c’était mieux avant » en parlant de 1995. Et tu as un peu raison.",
-				"giphyIds": [],
+				"giphyIds": ["fmeTX8AURI4co"],
 				"giphyQuery": "90s"
 			},
 			"b": {
@@ -10356,7 +10359,7 @@ var rivalries_default = {
 				"origin": "Le collège",
 				"line": "MSN, les jeans taille basse, et le Nokia 3310.",
 				"quip": "Team années 2000 : un Skyblog, un pseudo MSN à rallonge, et aucun regret.",
-				"giphyIds": [],
+				"giphyIds": ["Ern2BT1e1TKrM7Nves"],
 				"giphyQuery": "2000s"
 			},
 			"bothQuip": "Les deux. Tu as grandi à cheval sur deux décennies. Le meilleur des deux.",
@@ -10371,7 +10374,8 @@ var rivalries_default = {
 				"line": "Les tubes dance, et les libres antennes de la nuit.",
 				"quip": "Team Fun Radio : tu écoutais les libres antennes en cachette, sous la couette.",
 				"giphyIds": [],
-				"giphyQuery": "radio"
+				"giphyQuery": "radio",
+				"images": ["/images/teams/fun-radio-58690fa8.webp"]
 			},
 			"b": {
 				"name": "Skyrock",
@@ -10379,7 +10383,8 @@ var rivalries_default = {
 				"line": "Du rap, du rap, et encore du rap.",
 				"quip": "Team Skyrock : premier sur le rap, et toi aussi. Tu connaissais tout avant tout le monde.",
 				"giphyIds": [],
-				"giphyQuery": "hip hop radio"
+				"giphyQuery": "hip hop radio",
+				"images": ["/images/teams/skyrock-f75cbf39.webp"]
 			},
 			"bothQuip": "Les deux. Ton radio-réveil changeait de station chaque matin.",
 			"noneQuip": "Ni l’une ni l’autre. Tu écoutais NRJ. Ou les infos, comme un adulte."
@@ -10393,7 +10398,7 @@ var rivalries_default = {
 				"origin": "La cour de récré",
 				"line": "Deux camarades, un élastique, et des comptines interminables.",
 				"quip": "Team élastique : tu connais encore les comptines. Tes chevilles aussi.",
-				"giphyIds": [],
+				"giphyIds": ["l2JedYPJ9JGGMPmmI"],
 				"giphyQuery": "jump rope"
 			},
 			"b": {
@@ -10401,7 +10406,7 @@ var rivalries_default = {
 				"origin": "La cour de récré aussi",
 				"line": "Une craie, un caillou, et un saut à cloche-pied jusqu’au ciel.",
 				"quip": "Team marelle : tu as dessiné des marelles partout. Même devant la boulangerie.",
-				"giphyIds": [],
+				"giphyIds": ["xUPJPjMJTmn6hv9VeM"],
 				"giphyQuery": "hopscotch"
 			},
 			"bothQuip": "Les deux. La cour de récré n’avait aucun secret pour toi.",
@@ -10415,7 +10420,7 @@ var rivalries_default = {
 				"origin": "Argentine · 2004",
 				"line": "Un pied gauche magique, et huit Ballons d’or.",
 				"quip": "Team Messi : tu as un avis très tranché sur chaque Ballon d’or. Depuis 2009.",
-				"giphyIds": [],
+				"giphyIds": ["K90egyIrLZCm9vpH0Y"],
 				"giphyQuery": "Messi"
 			},
 			"b": {
@@ -10423,7 +10428,7 @@ var rivalries_default = {
 				"origin": "Portugal · 2002",
 				"line": "Des abdos, des records, et un célèbre cri de joie.",
 				"quip": "Team Ronaldo : tu fais « Siuuu ! » en sautant après chaque petite victoire. Même au Uno.",
-				"giphyIds": [],
+				"giphyIds": ["itMtKey6cL6MTyuqhB"],
 				"giphyQuery": "Cristiano Ronaldo"
 			},
 			"bothQuip": "Les deux. Tu refuses de choisir dans le plus grand débat du foot. Diplomate.",
@@ -10437,7 +10442,7 @@ var rivalries_default = {
 				"origin": "Suisse · 1998",
 				"line": "Le revers à une main le plus élégant du monde.",
 				"quip": "Team Federer : tu aimes l’élégance. Même pour sortir les poubelles.",
-				"giphyIds": [],
+				"giphyIds": ["l378l6zfauGPcHHQQ"],
 				"giphyQuery": "Roger Federer"
 			},
 			"b": {
@@ -10445,7 +10450,7 @@ var rivalries_default = {
 				"origin": "Espagne · 2001",
 				"line": "Quatorze Roland-Garros. Quatorze.",
 				"quip": "Team Nadal : tes bouteilles d’eau sont parfaitement alignées. Tes rituels sont sacrés.",
-				"giphyIds": [],
+				"giphyIds": ["l1BgRBINM7orbfM3K"],
 				"giphyQuery": "Rafael Nadal"
 			},
 			"bothQuip": "Les deux. Le plus beau duel de l’histoire du tennis, et tu as tout regardé.",
@@ -10459,7 +10464,7 @@ var rivalries_default = {
 				"origin": "Partout",
 				"line": "Vingt-deux joueurs, un ballon, et des débats sans fin.",
 				"quip": "Team foot : tu as déjà simulé une faute dans la vie de tous les jours. Une petite chute.",
-				"giphyIds": [],
+				"giphyIds": ["Kow5ds5OHadQXCsslQ"],
 				"giphyQuery": "football goal"
 			},
 			"b": {
@@ -10467,7 +10472,7 @@ var rivalries_default = {
 				"origin": "Le Sud-Ouest",
 				"line": "Trente joueurs, un ballon ovale, et une troisième mi-temps.",
 				"quip": "Team rugby : tu te fais plus d’amis à la troisième mi-temps qu’au match.",
-				"giphyIds": [],
+				"giphyIds": ["84PvlM4ZTCLni"],
 				"giphyQuery": "rugby tackle"
 			},
 			"bothQuip": "Les deux. Le foot le samedi, le rugby le dimanche. Ton week-end est plein.",
@@ -10481,7 +10486,7 @@ var rivalries_default = {
 				"origin": "Paris · 1970",
 				"line": "Des stars, du budget, et beaucoup d’attentes.",
 				"quip": "Team PSG : tu connais le budget du club par cœur. Et les attentes aussi.",
-				"giphyIds": [],
+				"giphyIds": ["4N92I2AZY0JILNGAUm"],
 				"giphyQuery": "Paris Saint-Germain"
 			},
 			"b": {
@@ -10489,7 +10494,7 @@ var rivalries_default = {
 				"origin": "Marseille · 1899",
 				"line": "Le Vélodrome, la ferveur, et 1993 pour toujours.",
 				"quip": "Team OM : « À jamais les premiers. » Tu le dis encore, avec fierté.",
-				"giphyIds": [],
+				"giphyIds": ["lOggpuo1dPDfZFeiSW"],
 				"giphyQuery": "Olympique de Marseille"
 			},
 			"bothQuip": "Les deux. Paris et Marseille à la fois. Tu vis dangereusement.",
@@ -10503,7 +10508,7 @@ var rivalries_default = {
 				"origin": "Cannes · 1989",
 				"line": "Une roulette, une volée, une légende.",
 				"quip": "Team Zidane : tu as tenté la roulette dans un couloir. Le mur a gagné.",
-				"giphyIds": [],
+				"giphyIds": ["24FIhRIK2c4uz5mxGS"],
 				"giphyQuery": "Zidane"
 			},
 			"b": {
@@ -10512,7 +10517,8 @@ var rivalries_default = {
 				"line": "Trois Ballons d’or d’affilée.",
 				"quip": "Team Platini : trois Ballons d’or d’affilée. Tu aimes les classiques.",
 				"giphyIds": [],
-				"giphyQuery": "football legend"
+				"giphyQuery": "football legend",
+				"gifUrls": ["https://media.tenor.com/S4G01uuTWVUAAAAC/michel-platini-lever-la-coupe.gif"]
 			},
 			"bothQuip": "Les deux. Les numéros 10 français, ta religion.",
 			"noneQuip": "Ni l’un ni l’autre. Team nouvelle génération."
@@ -10525,7 +10531,7 @@ var rivalries_default = {
 				"origin": "Chicago · 1984",
 				"line": "Six bagues, et la langue tirée.",
 				"quip": "Team Jordan : tu tires la langue quand tu te concentres. Même pour remplir un formulaire.",
-				"giphyIds": [],
+				"giphyIds": ["l46CqLVMWzaJUFPLW"],
 				"giphyQuery": "Michael Jordan"
 			},
 			"b": {
@@ -10533,7 +10539,7 @@ var rivalries_default = {
 				"origin": "Cleveland · 2003",
 				"line": "Vingt ans au sommet.",
 				"quip": "Team LeBron : vingt ans au sommet. Toi, tu vises surtout le sommet du canapé.",
-				"giphyIds": [],
+				"giphyIds": ["MeDCkhoxIeAhwvJdXY"],
 				"giphyQuery": "LeBron James"
 			},
 			"bothQuip": "Les deux. Le débat du plus grand de tous les temps, tu l’esquives. Malin.",
@@ -10547,7 +10553,7 @@ var rivalries_default = {
 				"origin": "Jamaïque · 2008",
 				"line": "Neuf secondes cinquante-huit, et la pose de l’éclair.",
 				"quip": "Team Bolt : tu fais la pose de l’éclair après avoir couru pour attraper le bus.",
-				"giphyIds": [],
+				"giphyIds": ["11pEf1ZMBCxoe4"],
 				"giphyQuery": "Usain Bolt"
 			},
 			"b": {
@@ -10555,7 +10561,7 @@ var rivalries_default = {
 				"origin": "États-Unis · 1984",
 				"line": "Neuf médailles d’or olympiques.",
 				"quip": "Team Carl Lewis : neuf médailles d’or. Tu respectes la régularité.",
-				"giphyIds": [],
+				"giphyIds": ["kycNyMoKa1sQZFHOnn"],
 				"giphyQuery": "Carl Lewis"
 			},
 			"bothQuip": "Les deux. La vitesse, tu l’admires depuis ton canapé.",
@@ -10569,7 +10575,7 @@ var rivalries_default = {
 				"origin": "Depuis 1903",
 				"line": "Trois semaines de vélo, et le maillot jaune.",
 				"quip": "Team Tour de France : tu regardes les étapes de montagne pour les châteaux. Et pour la sieste.",
-				"giphyIds": [],
+				"giphyIds": ["ftvphb1LgYP9SgoNGn"],
 				"giphyQuery": "Tour de France"
 			},
 			"b": {
@@ -10577,7 +10583,7 @@ var rivalries_default = {
 				"origin": "Paris · 1928",
 				"line": "La terre battue, et des chaussettes orange.",
 				"quip": "Team Roland-Garros : la terre battue, les chaussettes orange, et des matchs de cinq heures.",
-				"giphyIds": [],
+				"giphyIds": ["46q7x39kyPaZPw142c"],
 				"giphyQuery": "Roland Garros"
 			},
 			"bothQuip": "Les deux. Ton été est rempli de sport à la télé.",
@@ -10591,7 +10597,7 @@ var rivalries_default = {
 				"origin": "Tous les quatre ans",
 				"line": "Le 100 mètres, la natation, et des centaines d’épreuves.",
 				"quip": "Team JO d’été : tu regardes du tir à l’arc à 3 h du matin. Et tu as un avis.",
-				"giphyIds": [],
+				"giphyIds": ["ZaWOItK1fy8J8hXq2Z"],
 				"giphyQuery": "Olympics summer"
 			},
 			"b": {
@@ -10599,7 +10605,7 @@ var rivalries_default = {
 				"origin": "Tous les quatre ans",
 				"line": "Le ski, le curling, et un froid de canard.",
 				"quip": "Team JO d’hiver : tous les quatre ans, le curling devient ton sport préféré.",
-				"giphyIds": [],
+				"giphyIds": ["PkAJGCxP5df8nzg3Au"],
 				"giphyQuery": "winter olympics curling"
 			},
 			"bothQuip": "Les deux. Tous les deux ans, tu deviens spécialiste d’un sport que tu ne pratiques pas.",
@@ -10613,7 +10619,7 @@ var rivalries_default = {
 				"origin": "La station",
 				"line": "Deux planches, deux bâtons, et un tire-fesses.",
 				"quip": "Team ski : le tire-fesses n’a aucun secret pour toi. Ou presque.",
-				"giphyIds": [],
+				"giphyIds": ["hs3qvWPf6X4fWP1cwk"],
 				"giphyQuery": "skiing"
 			},
 			"b": {
@@ -10621,7 +10627,7 @@ var rivalries_default = {
 				"origin": "La station",
 				"line": "Une planche, et assis au milieu de la piste.",
 				"quip": "Team snowboard : tu t’assois au milieu de la piste. Tout le monde te contourne.",
-				"giphyIds": [],
+				"giphyIds": ["64jkJBwQL1cYfDwkOc"],
 				"giphyQuery": "snowboarding"
 			},
 			"bothQuip": "Les deux. Tu changes de glisse selon l’humeur. Et tu tombes avec les deux.",
@@ -10635,7 +10641,7 @@ var rivalries_default = {
 				"origin": "Le parc",
 				"line": "Juste des baskets, et beaucoup de volonté.",
 				"quip": "Team course à pied : une appli compte tes kilomètres. Et tu les partages.",
-				"giphyIds": [],
+				"giphyIds": ["CUbiYQbsKSGAM"],
 				"giphyQuery": "running"
 			},
 			"b": {
@@ -10643,7 +10649,7 @@ var rivalries_default = {
 				"origin": "La route",
 				"line": "Des mollets, et un cuissard.",
 				"quip": "Team vélo : tu as un cuissard, et tu n’as pas peur de le porter.",
-				"giphyIds": [],
+				"giphyIds": ["GOeFqBsdplHseqWctY"],
 				"giphyQuery": "cycling"
 			},
 			"bothQuip": "Les deux. Triathlon dans l’âme. Il ne manque que la natation.",
@@ -10657,7 +10663,7 @@ var rivalries_default = {
 				"origin": "Louisville · 1960",
 				"line": "Vole comme un papillon, pique comme une abeille.",
 				"quip": "Team Ali : tu voles comme un papillon, et tu piques comme une abeille. En réunion.",
-				"giphyIds": [],
+				"giphyIds": ["4dL4eV4pNb3MY"],
 				"giphyQuery": "Muhammad Ali"
 			},
 			"b": {
@@ -10665,7 +10671,7 @@ var rivalries_default = {
 				"origin": "New York · 1985",
 				"line": "Le plus jeune champion du monde des lourds.",
 				"quip": "Team Tyson : tu impressionnes dès le premier round. Même au Monopoly.",
-				"giphyIds": [],
+				"giphyIds": ["eruVMzXlb70oo"],
 				"giphyQuery": "Mike Tyson"
 			},
 			"bothQuip": "Les deux. La boxe des légendes, tu la respectes.",
@@ -10679,7 +10685,7 @@ var rivalries_default = {
 				"origin": "États-Unis · 1995",
 				"line": "Vingt-trois titres du Grand Chelem.",
 				"quip": "Team Serena : tu cries à chaque coup. Même en faisant la vaisselle.",
-				"giphyIds": [],
+				"giphyIds": ["mD44ZStfDEDngsTL6g"],
 				"giphyQuery": "Serena Williams"
 			},
 			"b": {
@@ -10688,7 +10694,8 @@ var rivalries_default = {
 				"line": "Le Grand Chelem doré, en 1988.",
 				"quip": "Team Steffi Graf : le Grand Chelem doré, et la classe tranquille.",
 				"giphyIds": [],
-				"giphyQuery": "tennis champion"
+				"giphyQuery": "tennis champion",
+				"gifUrls": ["https://media.tenor.com/uv8G9BAApOYAAAAC/steffi-graf-backhand-slice.gif"]
 			},
 			"bothQuip": "Les deux. Les légendes du tennis, tu les connais toutes.",
 			"noneQuip": "Ni l’une ni l’autre. Le tennis, tu le regardes pour les ramasseurs de balles."
@@ -10702,7 +10709,8 @@ var rivalries_default = {
 				"line": "Tu tires ou tu pointes ?",
 				"quip": "Team pétanque : « Tu tires ou tu pointes ? » Tu as un avis, et il est définitif.",
 				"giphyIds": [],
-				"giphyQuery": "petanque"
+				"giphyQuery": "petanque",
+				"gifUrls": ["https://media.tenor.com/D7utyi7kAgoAAAAC/les-gendarmes-de-saint-tropez-p%C3%A9tanque.gif"]
 			},
 			"b": {
 				"name": "Mölkky",
@@ -10710,7 +10718,8 @@ var rivalries_default = {
 				"line": "Des quilles en bois, et du calcul mental jusqu’à cinquante.",
 				"quip": "Team Mölkky : tu comptes jusqu’à cinquante plus vite que tout le monde. L’été, tu es imbattable.",
 				"giphyIds": [],
-				"giphyQuery": "molkky"
+				"giphyQuery": "molkky",
+				"images": ["/images/teams/molkky-2990717b.anim.webp"]
 			},
 			"bothQuip": "Les deux. Ton été, ce sont des boules et des quilles en bois.",
 			"noneQuip": "Ni l’un ni l’autre. Les jeux de plage, tu les regardes en buvant un verre."
@@ -10723,7 +10732,7 @@ var rivalries_default = {
 				"origin": "Le Stade de France",
 				"line": "Deux têtes de Zidane, et les Champs-Élysées.",
 				"quip": "Team 98 : tu étais sur les Champs-Élysées. Ou tu fais comme si.",
-				"giphyIds": [],
+				"giphyIds": ["RfXnrRljayw6Il3y78"],
 				"giphyQuery": "France 1998 world cup"
 			},
 			"b": {
@@ -10731,7 +10740,7 @@ var rivalries_default = {
 				"origin": "Moscou",
 				"line": "Une deuxième étoile sur le maillot.",
 				"quip": "Team 2018 : la deuxième étoile, et tu as crié très fort devant ton écran.",
-				"giphyIds": [],
+				"giphyIds": ["swQ1xw21jjM5IKmaRt"],
 				"giphyQuery": "France 2018 world cup"
 			},
 			"bothQuip": "Les deux. Deux étoiles, deux étés, deux nuits blanches.",
@@ -10745,7 +10754,7 @@ var rivalries_default = {
 				"origin": "Bondy · 2015",
 				"line": "Plus rapide que la défense adverse.",
 				"quip": "Team Mbappé : tu cours plus vite que le bus. Enfin, tu essaies.",
-				"giphyIds": [],
+				"giphyIds": ["8dGsxIgdbcTG6JbFTF"],
 				"giphyQuery": "Mbappe"
 			},
 			"b": {
@@ -10753,7 +10762,7 @@ var rivalries_default = {
 				"origin": "Mâcon · 2009",
 				"line": "Des célébrations dansées, et des passes décisives.",
 				"quip": "Team Griezmann : une célébration dansée après chaque petite victoire.",
-				"giphyIds": [],
+				"giphyIds": ["SOJBmp8r0wHwUkpYxW"],
 				"giphyQuery": "Griezmann"
 			},
 			"bothQuip": "Les deux. L’équipe de France, tu la suis à chaque compétition.",
@@ -10767,7 +10776,7 @@ var rivalries_default = {
 				"origin": "Le playground",
 				"line": "Des dunks, et des paniers à trois points.",
 				"quip": "Team basket : chaque papier froissé est un tir à trois points.",
-				"giphyIds": [],
+				"giphyIds": ["iPg2OZbNXc7uM"],
 				"giphyQuery": "basketball dunk"
 			},
 			"b": {
@@ -10775,7 +10784,7 @@ var rivalries_default = {
 				"origin": "Le gymnase",
 				"line": "Des parades, et des Bleus qui gagnent tout.",
 				"quip": "Team handball : les Bleus gagnent tout, et tu le fais savoir.",
-				"giphyIds": [],
+				"giphyIds": ["ySGq6h2Cbe497DpcSy"],
 				"giphyQuery": "handball"
 			},
 			"bothQuip": "Les deux. Le gymnase est ta deuxième maison.",
@@ -10789,7 +10798,7 @@ var rivalries_default = {
 				"origin": "Brésil · 1984",
 				"line": "La pluie de Monaco, et une vitesse folle.",
 				"quip": "Team Senna : dans ta tête, tu conduis sous la pluie comme à Monaco.",
-				"giphyIds": [],
+				"giphyIds": ["8mgQWF7hk5m3XDj3pM"],
 				"giphyQuery": "Ayrton Senna"
 			},
 			"b": {
@@ -10798,7 +10807,8 @@ var rivalries_default = {
 				"line": "Le Professeur, quatre titres mondiaux.",
 				"quip": "Team Prost : le Professeur. Tu calcules tout, même ton trajet jusqu’à la boulangerie.",
 				"giphyIds": [],
-				"giphyQuery": "Formula 1 vintage"
+				"giphyQuery": "Formula 1 vintage",
+				"gifUrls": ["https://media.tenor.com/Nc15TuZo71AAAAAC/alain-prost-tristonho.gif"]
 			},
 			"bothQuip": "Les deux. La plus grande rivalité de la F1, tu la connais par cœur.",
 			"noneQuip": "Ni Senna ni Prost. La Formule 1, pour toi, ça tourne en rond."
@@ -10811,7 +10821,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 2007",
 				"line": "Sept titres mondiaux, et beaucoup de style.",
 				"quip": "Team Hamilton : tu as du style, même pour aller au supermarché.",
-				"giphyIds": [],
+				"giphyIds": ["XVMbj4wg2nsKPNOGw4"],
 				"giphyQuery": "Lewis Hamilton"
 			},
 			"b": {
@@ -10819,7 +10829,7 @@ var rivalries_default = {
 				"origin": "Allemagne · 1991",
 				"line": "Sept titres, et une Ferrari rouge.",
 				"quip": "Team Schumacher : la Ferrari rouge, et une domination totale. Ton époque dorée.",
-				"giphyIds": [],
+				"giphyIds": ["rKpmflQZWGpKi79fAc"],
 				"giphyQuery": "Michael Schumacher Ferrari"
 			},
 			"bothQuip": "Les deux. Sept titres chacun, impossible de choisir.",
@@ -10833,7 +10843,7 @@ var rivalries_default = {
 				"origin": "San Antonio · 2001",
 				"line": "Quatre bagues avec les Spurs.",
 				"quip": "Team Tony Parker : quatre bagues avec les Spurs. Tu respectes les pionniers.",
-				"giphyIds": [],
+				"giphyIds": ["3o7abtdZxs97YyJyFi"],
 				"giphyQuery": "Tony Parker"
 			},
 			"b": {
@@ -10841,7 +10851,7 @@ var rivalries_default = {
 				"origin": "San Antonio · 2023",
 				"line": "Plus de deux mètres vingt, et des bras sans fin.",
 				"quip": "Team Wembanyama : tu as dû lever la tête pour voir l’écran. Comme tout le monde.",
-				"giphyIds": [],
+				"giphyIds": ["Pnv6AtEVG7txpidUaN"],
 				"giphyQuery": "Wembanyama"
 			},
 			"bothQuip": "Les deux. Les Français de San Antonio, ta fierté.",
@@ -10855,7 +10865,7 @@ var rivalries_default = {
 				"origin": "Judo · 2007",
 				"line": "Le géant du judo, et des titres à la pelle.",
 				"quip": "Team Teddy Riner : un sourire de géant gentil, et une prise redoutable.",
-				"giphyIds": [],
+				"giphyIds": ["zfc7EvHUeKoR5J6aSA"],
 				"giphyQuery": "Teddy Riner"
 			},
 			"b": {
@@ -10864,7 +10874,8 @@ var rivalries_default = {
 				"line": "Championne olympique à dix-sept ans.",
 				"quip": "Team Laure Manaudou : championne à dix-sept ans. Toi, à dix-sept ans, tu dormais.",
 				"giphyIds": [],
-				"giphyQuery": "swimming champion"
+				"giphyQuery": "swimming champion",
+				"images": ["/images/teams/laure-manaudou-8bdc1e9a.anim.webp"]
 			},
 			"bothQuip": "Les deux. Les légendes françaises, tu les suis toutes.",
 			"noneQuip": "Ni l’un ni l’autre. Le judo et la natation, tu les regardes aux JO. Seulement."
@@ -10877,7 +10888,7 @@ var rivalries_default = {
 				"origin": "Toulouse · 2024",
 				"line": "Quatre médailles d’or à Paris, en une semaine.",
 				"quip": "Team Léon Marchand : quatre médailles d’or en une semaine. Toi, tu as fini une série.",
-				"giphyIds": [],
+				"giphyIds": ["bjc3ynFQpADE4FA9SF"],
 				"giphyQuery": "Leon Marchand"
 			},
 			"b": {
@@ -10886,7 +10897,8 @@ var rivalries_default = {
 				"line": "Champion olympique du 50 mètres.",
 				"quip": "Team Florent Manaudou : cinquante mètres, et tout est dit. Tu aimes quand ça va vite.",
 				"giphyIds": [],
-				"giphyQuery": "swimming race"
+				"giphyQuery": "swimming race",
+				"gifUrls": ["https://media.tenor.com/faVYX083SkIAAAAC/high-five-florent-manaudou.gif"]
 			},
 			"bothQuip": "Les deux. La natation française te donne des frissons.",
 			"noneQuip": "Ni l’un ni l’autre. La piscine, tu y vas pour flotter."
@@ -10900,14 +10912,15 @@ var rivalries_default = {
 				"line": "Les chants, les écharpes, et la pluie.",
 				"quip": "Team stade : tu chantes, tu cries, tu as froid. Et tu adores.",
 				"giphyIds": [],
-				"giphyQuery": "stadium crowd"
+				"giphyQuery": "stadium crowd",
+				"gifUrls": ["https://media.tenor.com/MkL4W_sQCGMAAAAC/olympique-olympique-de-marseille.gif"]
 			},
 			"b": {
 				"name": "Devant la télé",
 				"origin": "Le canapé",
 				"line": "Le replay, les ralentis, et le chauffage.",
 				"quip": "Team télé : le replay, les ralentis, et le chauffage. Tu as tout compris.",
-				"giphyIds": [],
+				"giphyIds": ["tAngvOEDHsSSIGxiu3"],
 				"giphyQuery": "watching sports tv"
 			},
 			"bothQuip": "Les deux. Le stade pour les grands matchs, la télé pour le reste.",
@@ -10921,7 +10934,7 @@ var rivalries_default = {
 				"origin": "Le tapis",
 				"line": "Respirer, s’étirer, et chercher son chakra.",
 				"quip": "Team yoga : tu respires profondément. Même dans les bouchons.",
-				"giphyIds": [],
+				"giphyIds": ["huVyaCI28otr4OGVm8"],
 				"giphyQuery": "yoga"
 			},
 			"b": {
@@ -10929,7 +10942,7 @@ var rivalries_default = {
 				"origin": "La box",
 				"line": "Soulever, sauter, et en parler à tout le monde.",
 				"quip": "Team CrossFit : tu en as parlé à tout le monde. Ce vote aussi, tu vas le partager.",
-				"giphyIds": [],
+				"giphyIds": ["iw3QWgT77aC1G"],
 				"giphyQuery": "crossfit"
 			},
 			"bothQuip": "Les deux. Tu étires au yoga ce que tu as cassé au CrossFit.",
@@ -10943,7 +10956,7 @@ var rivalries_default = {
 				"origin": "L’abonnement",
 				"line": "Des machines, des miroirs, et la musique trop fort.",
 				"quip": "Team salle de sport : ton abonnement est payé. Ta présence, c’est une autre histoire.",
-				"giphyIds": [],
+				"giphyIds": ["mRSEW3HgJdDfq"],
 				"giphyQuery": "gym workout"
 			},
 			"b": {
@@ -10951,7 +10964,7 @@ var rivalries_default = {
 				"origin": "Le grand air",
 				"line": "Le soleil, la pluie, et pas d’abonnement.",
 				"quip": "Team sport dehors : la pluie ne t’arrête pas. Rien ne t’arrête.",
-				"giphyIds": [],
+				"giphyIds": ["Gq3csr8iP5ukoDWw6N"],
 				"giphyQuery": "outdoor workout"
 			},
 			"bothQuip": "Les deux. La salle en hiver, dehors l’été. Organisation.",
@@ -10965,7 +10978,7 @@ var rivalries_default = {
 				"origin": "Le green",
 				"line": "Quatre heures de marche, pour une toute petite balle.",
 				"quip": "Team golf : quatre heures de marche pour une petite balle. Et tu adores ça.",
-				"giphyIds": [],
+				"giphyIds": ["i85iNf02uBQ2SEhP4v"],
 				"giphyQuery": "golf swing"
 			},
 			"b": {
@@ -10973,7 +10986,7 @@ var rivalries_default = {
 				"origin": "Le court",
 				"line": "Deux joueurs, un filet, et des cris.",
 				"quip": "Team tennis : tu cries à chaque frappe. Même au ping-pong.",
-				"giphyIds": [],
+				"giphyIds": ["8zT0D36Myf9C0"],
 				"giphyQuery": "tennis"
 			},
 			"bothQuip": "Les deux. Raquette ou club, tu fais tout.",
@@ -10987,7 +11000,7 @@ var rivalries_default = {
 				"origin": "9 heures du matin",
 				"line": "Dix kilomètres, et l’impression d’être un héros.",
 				"quip": "Team footing du dimanche : dix kilomètres à 9 h. Et tu le racontes à tout le déjeuner.",
-				"giphyIds": [],
+				"giphyIds": ["uVInGUM8IIZ4hjR3O1"],
 				"giphyQuery": "morning run"
 			},
 			"b": {
@@ -10995,7 +11008,7 @@ var rivalries_default = {
 				"origin": "9 heures du matin",
 				"line": "Dix heures de sommeil, et l’impression d’être un héros aussi.",
 				"quip": "Team grasse matinée : dix heures de sommeil. Ton record personnel.",
-				"giphyIds": [],
+				"giphyIds": ["SHEcjjdZz1tWU"],
 				"giphyQuery": "sleeping in"
 			},
 			"bothQuip": "Les deux. Footing, puis sieste. Le dimanche parfait.",
@@ -11009,7 +11022,7 @@ var rivalries_default = {
 				"origin": "Arsenal · 1999",
 				"line": "Le roi d’Highbury.",
 				"quip": "Team Thierry Henry : un pied qui caresse le ballon, et la classe anglaise.",
-				"giphyIds": [],
+				"giphyIds": ["BYul6RujgoRCryuCdL"],
 				"giphyQuery": "Thierry Henry"
 			},
 			"b": {
@@ -23059,7 +23072,7 @@ var rivalries_default = {
 				"origin": "Sega · 1992",
 				"line": "Un renard à deux queues qui vole.",
 				"quip": "Team Tails : toujours là pour aider, et jamais remercié. Toi, tu l’as vu.",
-				"giphyIds": [],
+				"giphyIds": ["dkbxSEPltYa5dWSD8J"],
 				"giphyQuery": "Tails Sonic"
 			},
 			"b": {
@@ -23147,7 +23160,7 @@ var rivalries_default = {
 				"origin": "Le menu",
 				"line": "Profiter de l’histoire, tranquillement.",
 				"quip": "Team mode facile : tu veux profiter de l’histoire. Et tu as entièrement raison.",
-				"giphyIds": [],
+				"giphyIds": ["8IoM2ZWsvtSWap71LT"],
 				"giphyQuery": "easy mode"
 			},
 			"b": {
@@ -23155,7 +23168,7 @@ var rivalries_default = {
 				"origin": "Le menu aussi",
 				"line": "Souffrir, et en être fier.",
 				"quip": "Team mode difficile : tu as fini un jeu en difficile, et tu le places dans chaque conversation.",
-				"giphyIds": [],
+				"giphyIds": ["iamIahPLWmo4tGiyDz"],
 				"giphyQuery": "hard mode rage"
 			},
 			"bothQuip": "Les deux. Facile pour l’histoire, difficile pour la fierté.",
