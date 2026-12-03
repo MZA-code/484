@@ -1,4 +1,5 @@
 import { a as universes, n as categories, r as rivalries, t as getSecret } from "./server_V4_M7Gc7.mjs";
+import { t as isAutomatedAgent } from "./automated-agent_6WsPvBxx.mjs";
 import { mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { z } from "zod";
@@ -220,8 +221,14 @@ function createVoteService({ store, salt, rivalries, categoryIds, universes = []
 	};
 }
 // src/server/votes/guard.ts
-/** Outils en ligne de commande, bibliothèques HTTP, navigateurs pilotés, robots déclarés. */
-var AUTOMATED_AGENT = /curl|wget|python|httpie|go-http|java\/|okhttp|axios|node-fetch|undici|libwww|scrapy|aiohttp|headless|phantomjs|puppeteer|playwright|selenium|\bbot\b|bot\/|crawler|spider/i;
+/**
+* Filtre des requêtes qui écrivent (les votes), avant même la limite de débit.
+*
+* Il écarte les abus les plus simples : formulaire posté depuis un autre site, script qui
+* n'imite pas un navigateur, en-tête X-Forwarded-For inventé pour changer d'adresse IP.
+* Un robot déterminé peut imiter un navigateur : la vraie protection reste la limite par
+* visiteur (empreinte d'IP) et le « un vote par rivalité et par jour ».
+*/
 /** L'hôte demandé par le navigateur (Host, ou X-Forwarded-Host derrière un proxy). */
 function requestedHost(headers, requestUrl) {
 	return headers.get("x-forwarded-host") ?? headers.get("host") ?? new URL(requestUrl).host;
@@ -249,8 +256,7 @@ function checkWriteRequest(headers, requestUrl) {
 		status: 415,
 		error: "json-required"
 	};
-	const agent = headers.get("user-agent") ?? "";
-	if (!agent || AUTOMATED_AGENT.test(agent)) return {
+	if (isAutomatedAgent(headers.get("user-agent"))) return {
 		status: 403,
 		error: "automated-client"
 	};

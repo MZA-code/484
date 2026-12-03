@@ -1,7 +1,7 @@
 import { t as __exportAll } from "./rolldown-runtime_BJohB4LM.mjs";
 import { a as universes, i as ui, n as categories } from "./server_V4_M7Gc7.mjs";
 import { t as placeholderGif } from "./gif-placeholder_Dn6FuSqm.mjs";
-import { a as moodPlan, i as placeholdersOff, n as gifJson, r as giphyOffline, t as getGiphyKey } from "./giphy-runtime_DlJzqYbc.mjs";
+import { a as moodPlan, i as placeholdersOff, n as gifJson, r as giphyOffline, t as getGiphyKey } from "./giphy-runtime_D8xWI-8o.mjs";
 // src/pages/api/finish-gif/[id].ts
 var _id__exports = /* @__PURE__ */ __exportAll({
 	GET: () => GET,
@@ -24,7 +24,7 @@ var finishOf = new Map([
 		...c.finish?.giphyIds ? { giphyIds: c.finish.giphyIds } : {}
 	}])
 ]);
-var GET = ({ params }) => {
+var GET = ({ params, request }) => {
 	const finish = finishOf.get(params.id ?? "");
 	if (!finish) return gifJson({ error: "unknown-category" }, 404, "public, max-age=3600");
 	if (giphyOffline() && !placeholdersOff()) {
@@ -34,14 +34,14 @@ var GET = ({ params }) => {
 			gif
 		}, 200, "no-store");
 	}
-	const key = getGiphyKey();
+	const key = getGiphyKey(request);
 	if (!key) return gifJson({ error: "giphy-not-configured" }, 503, "no-store");
 	const plan = {
 		kind: "giphy",
 		key,
 		...moodPlan(finish)
 	};
-	return gifJson(plan, 200, "public, max-age=86400");
+	return gifJson(plan, 200, "private, max-age=86400");
 };
 // \0virtual:astro:page:src/pages/api/finish-gif/[id]@_@ts
 var page = () => _id__exports;

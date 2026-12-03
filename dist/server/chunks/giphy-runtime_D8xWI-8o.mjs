@@ -1,4 +1,5 @@
 import { o as teamImage, s as tenorGif, t as getSecret } from "./server_V4_M7Gc7.mjs";
+import { t as isAutomatedAgent } from "./automated-agent_6WsPvBxx.mjs";
 import { rmSync } from "node:fs";
 // src/lib/gif-match.ts
 /** Minuscules, sans accents ; tout ce qui n'est ni lettre ni chiffre devient une espace. */
@@ -118,9 +119,13 @@ function giphyOffline() {
 function placeholdersOff() {
 	return getSecret("GIPHY_OFFLINE") === "sans-gif";
 }
-/** undefined si la clé Giphy n'est pas configurée, ou en mode sans Giphy. */
-function getGiphyKey() {
+/**
+* undefined si la clé Giphy n'est pas configurée, en mode sans Giphy, ou si la demande vient
+* d'un robot (voir automated-agent.ts) : il aura les cartes sans GIF, sans toucher au quota.
+*/
+function getGiphyKey(request) {
 	if (giphyOffline()) return void 0;
+	if (isAutomatedAgent(request.headers.get("user-agent"))) return void 0;
 	if (!oldCacheRemoved) {
 		oldCacheRemoved = true;
 		try {
@@ -129,6 +134,10 @@ function getGiphyKey() {
 	}
 	return getSecret("GIPHY_API_KEY") || void 0;
 }
+/**
+* Les réponses qui portent la clé restent dans le navigateur (`private`) : un cache partagé
+* entre visiteurs ne doit ni servir à un robot la réponse d'une personne, ni l'inverse.
+*/
 var gifJson = (body, status, cacheControl) => new Response(JSON.stringify(body), {
 	status,
 	headers: {

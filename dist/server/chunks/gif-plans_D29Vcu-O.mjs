@@ -1,5 +1,5 @@
 import { t as __exportAll } from "./rolldown-runtime_BJohB4LM.mjs";
-import { i as placeholdersOff, n as gifJson, o as teamGifPlan, r as giphyOffline, t as getGiphyKey } from "./giphy-runtime_DlJzqYbc.mjs";
+import { i as placeholdersOff, n as gifJson, o as teamGifPlan, r as giphyOffline, t as getGiphyKey } from "./giphy-runtime_D8xWI-8o.mjs";
 import { n as categories, r as rivalries } from "./server_V4_M7Gc7.mjs";
 import { t as placeholderGif } from "./gif-placeholder_Dn6FuSqm.mjs";
 // src/server/team-gif.ts
@@ -15,12 +15,12 @@ var moodOf = new Map(categories.map((c) => [c.id, {
 	giphyQuery: c.giphyQuery
 }]));
 /** Plan pour une team ; undefined si la team est inconnue. */
-function teamPlanFor(gifKey) {
+function teamPlanFor(gifKey, request) {
 	const [rivalryId, side, ...rest] = gifKey.split("/");
 	const rivalry = byId.get(rivalryId ?? "");
 	if (!rivalry || rest.length > 0 || side !== "a" && side !== "b") return void 0;
 	const { plan, maxAge } = teamGifPlan(rivalry[side], {
-		apiKey: getGiphyKey(),
+		apiKey: getGiphyKey(request),
 		mood: moodOf.get(rivalry.category)
 	});
 	if (!plan && giphyOffline() && !placeholdersOff()) return {
@@ -42,18 +42,18 @@ var gif_plans_exports = /* @__PURE__ */ __exportAll({
 });
 /** Teams par requête au plus (le navigateur en demande 48 : voir PLANS_PER_REQUEST). */
 var MAX_TEAMS = 60;
-var GET = ({ url }) => {
+var GET = ({ url, request }) => {
 	const keys = [...new Set((url.searchParams.get("teams") ?? "").split(",").filter(Boolean))];
 	if (keys.length === 0 || keys.length > MAX_TEAMS) return gifJson({ error: "bad-teams" }, 400, "no-store");
 	const plans = {};
 	let maxAge = 86400;
 	for (const key of keys) {
-		const result = teamPlanFor(key);
+		const result = teamPlanFor(key, request);
 		if (!result) continue;
 		plans[key] = result.plan;
 		maxAge = Math.min(maxAge, result.plan ? result.maxAge : 0);
 	}
-	return gifJson({ plans }, 200, maxAge > 0 ? `public, max-age=${maxAge}` : "no-store");
+	return gifJson({ plans }, 200, maxAge > 0 ? `private, max-age=${maxAge}` : "no-store");
 };
 // \0virtual:astro:page:src/pages/api/gif-plans@_@ts
 var page = () => gif_plans_exports;
