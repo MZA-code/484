@@ -10,8 +10,9 @@
  *
  * Quota (D45) : la clé beta de GIPHY permet 100 appels par heure pour tout le site. Les plans
  * des prochains duels sont donc demandés au site par lots (prefetchDuels), et tous les GIF
- * choisis à la main d'un lot partent vers Giphy en un seul appel. Seules les recherches (teams
- * sans GIF choisi) coûtent un appel chacune, et seulement pour le duel affiché et le suivant.
+ * choisis à la main d'un lot partent vers Giphy en un seul appel, GIF d'ambiance des teams sans
+ * GIF choisi compris. En ligne, plus aucune recherche (D47) : une visite coûte un appel à Giphy
+ * pour 24 duels.
  */
 import { useEffect, useState } from 'preact/hooks';
 import { giphyClientFor, type TeamGifPlan } from '../../lib/giphy';
@@ -85,8 +86,11 @@ export function prefetchDuels(rivalryIds: readonly string[]): void {
   void Promise.all(keys.map((k) => planOf(k).catch(() => null))).then((list) => {
     const idsByKey = new Map<string, string[]>();
     for (const plan of list) {
-      if (plan?.kind !== 'giphy' || !plan.id) continue;
-      idsByKey.set(plan.key, [...(idsByKey.get(plan.key) ?? []), plan.id]);
+      if (plan?.kind !== 'giphy') continue;
+      // Sans GIF choisi, la carte prendra le GIF d'ambiance de sa catégorie : dans le même lot.
+      const id = plan.id ?? (plan.query ? undefined : plan.mood?.id);
+      if (!id) continue;
+      idsByKey.set(plan.key, [...(idsByKey.get(plan.key) ?? []), id]);
     }
     idsByKey.forEach((ids, key) => giphyClientFor(key).prefetch(ids));
   });

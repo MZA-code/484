@@ -7,14 +7,14 @@ résultat dans la branche `production`, que le serveur se contente de récupére
 
 ## Vue d'ensemble
 
-| Élément                   | Valeur                                                                                                   |
-| ------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Dossier public du domaine | `~/484` : `.htaccess` (redirections + bloc Passenger), `.well-known`, `cgi-bin`. **Jamais de code ici.** |
-| Application               | `~/team484` : clone Git du dépôt, branche `production`                                                   |
-| Version de Node.js        | 24.22.3, mode Production                                                                                 |
-| Fichier de démarrage      | `app.cjs` (lance `dist/server/entry.mjs`)                                                                |
-| Données                   | `~/team484/data/` : votes, images de partage                                                             |
-| Variables (cPanel)        | `GIPHY_API_KEY`, `VOTE_HASH_SALT`, `TRUST_PROXY=true`, `GIF_REPORT_TOKEN`                                |
+| Élément                   | Valeur                                                                                                                                                 |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Dossier public du domaine | `~/484` : `.htaccess` (redirections + bloc Passenger), `.well-known`, `cgi-bin`. **Jamais de code ici.**                                               |
+| Application               | `~/team484` : clone Git du dépôt, branche `production`                                                                                                 |
+| Version de Node.js        | 24.22.3, mode Production                                                                                                                               |
+| Fichier de démarrage      | `app.cjs` (lance `dist/server/entry.mjs`)                                                                                                              |
+| Données                   | `~/team484/data/` : votes, images de partage                                                                                                           |
+| Variables (cPanel)        | `GIPHY_API_KEY` (jeu), `GIPHY_HOME_API_KEY` (accueil), `GIPHY_FINISH_API_KEY` (écran de fin), `VOTE_HASH_SALT`, `TRUST_PROXY=true`, `GIF_REPORT_TOKEN` |
 
 ## Mettre à jour le site
 

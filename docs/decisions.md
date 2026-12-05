@@ -425,3 +425,13 @@ Le 2026-12-02 à 23 h 50, GIPHY a prévenu que le quota de la clé beta (100 app
 - **Côté navigateur** : un navigateur piloté par un programme (`navigator.webdriver`, vrai pour Puppeteer, Playwright, Selenium même déguisés en Chrome) n'appelle jamais Giphy.
 - **Cache** : ces réponses portent la clé et dépendent du visiteur : `Cache-Control: private` au lieu de `public`, pour qu'aucun cache partagé ne serve la réponse d'une personne à un robot.
 - Limite : un robot déguisé en navigateur ordinaire passe encore. La clé reste publique par nature (règle de GIPHY pour le web).
+
+## D47 — Plus de recherche Giphy en ligne, une clé par partie du site (version 1.12.0)
+
+**Constat.** Le 05/12/2026, le site partagé à l'entourage épuise le quota de la clé beta (100 appels par heure). Sur 2 324 teams, 1 484 n'avaient pas de GIF choisi à la main : chacune lançait une recherche Giphy à chaque affichage, et parfois une seconde pour le GIF d'ambiance. Un visiteur qui jouait 20 duels coûtait 30 à 60 appels. Garder les réponses de Giphy sur le serveur reste interdit (D32 ; relu le 05/12/2026 : « Do not cache API responses or media URLs or cache or store copies of GIPHY's media assets », sans exception de durée), et multiplier les clés pour additionner les quotas reviendrait à contourner la limite.
+
+- **Plus de recherche pour les teams ni pour les vignettes de l'accueil** : les plans de `/api/gif-plans` et `/api/category-gifs` n'ont plus de `query`. Une team sans GIF choisi prend le GIF d'ambiance choisi à la main pour sa catégorie (`giphyIds` de la catégorie, tiré au sort), demandé dans le même appel groupé que les GIF du lot ; sans lui, la carte est un carton. Une vignette sans GIF choisi garde son icône. Une visite coûte ainsi un appel à Giphy pour 24 duels, plus un pour l'accueil. `GIPHY_SEARCH=true` remet la recherche (clé Enterprise, par exemple).
+- **L'écran de fin garde sa recherche** (`finish.giphyQuery`, « victory dance ») : il n'arrive qu'une fois par catégorie terminée.
+- **Une clé par partie du site**, comme GIPHY le demande (« a different key for each section per platform ») : `GIPHY_API_KEY` pour le jeu, `GIPHY_HOME_API_KEY` pour l'accueil, `GIPHY_FINISH_API_KEY` pour l'écran de fin. Chacune a son quota de 100 appels par heure ; une partie sans clé prend celle du jeu.
+- **Cache des plans** : un plan vide (rien à demander à Giphy) est gardé une heure par le navigateur comme les autres ; seule l'absence de clé reste `no-store`.
+- Conséquence : le site n'a de GIF propre que pour les teams choisies dans `npm run gif-admin`. Priorité de curation : les 13 catégories sans GIF d'ambiance choisi (filtre « Accueil »), qui servent de secours à toutes leurs teams.

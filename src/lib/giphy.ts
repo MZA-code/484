@@ -7,11 +7,15 @@
  * à la main, recherche et mots-clés de validation, GIF écartés par les signalements, GIF
  * d'ambiance de la catégorie. Le navigateur fait les appels et applique la même règle :
  * 1. le GIF choisi à la main tiré au sort par le serveur ;
- * 2. sinon, un résultat de la recherche (`lang=fr`, `rating=g`) validé : d'abord ceux qui
- *    contiennent un mot-clé entier, puis ceux qui contiennent un mot significatif de la
- *    recherche (voir gif-match.ts), en sautant les GIF trop signalés ;
+ * 2. sinon, si le plan contient une recherche, un résultat de la recherche (`lang=fr`,
+ *    `rating=g`) validé : d'abord ceux qui contiennent un mot-clé entier, puis ceux qui
+ *    contiennent un mot significatif de la recherche (voir gif-match.ts) ;
  * 3. sinon, le GIF d'ambiance de la catégorie (choisi à la main, ou recherche générique) ;
  * 4. sinon, null : la carte garde son cadre rayé avec le nom.
+ *
+ * Quota (D47) : en ligne, le site n'envoie plus de recherche pour les teams ni pour les vignettes
+ * de l'accueil (une recherche = un appel par visiteur) ; seuls les GIF choisis à la main sont
+ * demandés, groupés. La recherche reste possible (`GIPHY_SEARCH=true`) et sert à l'écran de fin.
  */
 import { matchesKeywords } from './gif-match';
 
@@ -44,11 +48,12 @@ export interface TeamGiphyPlan {
   name: string;
   /** GIF choisi à la main, tiré au sort par le serveur : demandé en premier. */
   id?: string | undefined;
-  query: string;
+  /** Recherche Giphy ; absente : pas de recherche (une recherche coûte un appel, D47). */
+  query?: string | undefined;
   /** Mots-clés entiers qui valident un résultat de recherche. */
-  keywords: string[];
+  keywords?: string[] | undefined;
   /** Mots significatifs de la recherche (validation plus large) ; vide = pas de validation large. */
-  words: string[];
+  words?: string[] | undefined;
   /** GIF d'ambiance de la catégorie, en dernier recours. */
   mood?: MoodPlan | undefined;
 }
@@ -56,7 +61,8 @@ export interface TeamGiphyPlan {
 /** GIF d'ambiance d'une catégorie : un choisi à la main (tiré au sort), sinon une recherche. */
 export interface MoodPlan {
   id?: string | undefined;
-  query: string;
+  /** Recherche Giphy ; absente : pas de recherche (D47). */
+  query?: string | undefined;
 }
 
 /** Plan d'une team (/api/gif-plans) : un GIF tout prêt (lien Tenor, image du site), ou quoi demander à Giphy. */
@@ -259,10 +265,11 @@ export function createGiphyClient({
 
   /** Les résultats validés, les plus sûrs d'abord : mot-clé entier, puis mot de la recherche. */
   async function candidates(plan: TeamGiphyPlan): Promise<Gif[]> {
+    if (!plan.query) return [];
     const results = await search(plan.query);
-    const strict = results.filter((raw) => matchesKeywords(raw, plan.keywords));
+    const strict = results.filter((raw) => matchesKeywords(raw, plan.keywords ?? []));
     const loose = results.filter(
-      (raw) => !strict.includes(raw) && matchesKeywords(raw, plan.words),
+      (raw) => !strict.includes(raw) && matchesKeywords(raw, plan.words ?? []),
     );
     return [...strict, ...loose]
       .map((raw) => toGif(raw))
@@ -308,17 +315,19 @@ export function createGiphyClient({
         const gif = await byId(mood.id);
         if (gif) return gif;
       }
+      if (!mood.query) return null;
       // Toujours le même GIF d'ambiance pour une team donnée, mais pas le même pour toutes.
       const moods = await moodGifs(mood.query);
       return moods[stableIndex(plan.name, moods.length)] ?? null;
     },
 
-    /** GIF d'ambiance d'une catégorie (vignette de l'accueil) : choisi à la main, sinon le premier trouvé. */
+    /** GIF d'ambiance d'une catégorie (vignette de l'accueil, écran de fin) : choisi à la main, sinon le premier trouvé. */
     async categoryGif(plan: MoodPlan): Promise<Gif | null> {
       if (plan.id) {
         const gif = await byId(plan.id);
         if (gif) return gif;
       }
+      if (!plan.query) return null;
       return (await moodGifs(plan.query))[0] ?? null;
     },
   };

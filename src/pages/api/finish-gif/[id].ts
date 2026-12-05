@@ -2,7 +2,9 @@
  * GET /api/finish-gif/:id → le GIF de l'écran « Catégorie terminée » d'une catégorie, d'un
  * univers ou de « Tout mélangé » (`mix`) : un GIF choisi à la main (tiré au sort), sinon la
  * recherche `finish.giphyQuery` de la catégorie ; univers et « Tout mélangé » ont une recherche
- * générique. Comme pour /api/category-gif, c'est le navigateur qui appelle Giphy.
+ * générique. Comme pour /api/category-gifs, c'est le navigateur qui appelle Giphy, avec la clé
+ * propre à l'écran de fin. La recherche reste permise ici (D47) : l'écran n'arrive qu'une fois par
+ * catégorie terminée, ce qui coûte peu.
  *
  * - 200 { kind: 'giphy', key, id?, query } · 200 { kind: 'gif', gif } en mode sans Giphy
  * - 404 identifiant inconnu · 503 clé Giphy absente
@@ -49,7 +51,7 @@ export const GET: APIRoute = ({ params, request }) => {
     const gif = placeholderGif(finish.label, `finish-${params.id ?? ''}`);
     return json({ kind: 'gif', gif }, 200, 'no-store');
   }
-  const key = getGiphyKey(request);
+  const key = getGiphyKey(request, 'finish');
   if (!key) return json({ error: 'giphy-not-configured' }, 503, 'no-store');
   const plan: CategoryGiphyPlan = { kind: 'giphy', key, ...moodPlan(finish) };
   return json(plan, 200, 'private, max-age=86400');

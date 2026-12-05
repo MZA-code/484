@@ -300,6 +300,17 @@ describe('giphy client (browser)', () => {
     expect((await client(giphy).categoryGif({ id: 'pick', query: 'x' }))?.id).toBe('pick');
   });
 
+  it('never searches when the plan carries no search (D47)', async () => {
+    const giphy = fakeFetch(byIds);
+    const c = client(giphy);
+    const bare = { kind: 'giphy', key: KEY, name: 'Batman' } as const;
+    expect(await c.teamGif(bare)).toBeNull();
+    expect((await c.teamGif({ ...bare, id: 'gone1', mood: { id: 'm1' } }))?.id).toBe('m1');
+    expect(await c.teamGif({ ...bare, id: 'gone2', mood: {} })).toBeNull();
+    expect(await c.categoryGif({})).toBeNull();
+    expect(giphy.calls.every((u) => u.pathname === '/v1/gifs')).toBe(true);
+  });
+
   it('returns null when the search finds nothing', async () => {
     const giphy = fakeFetch(() => ({ body: { data: [] } }));
     expect(await client(giphy).teamGif(plan('Batman'))).toBeNull();

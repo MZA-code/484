@@ -9,7 +9,7 @@
  * `images`, tirés au sort ensemble) > recherche validée > GIF d'ambiance de la catégorie > rien.
  *
  * - 200 { plans: { "rivalite/a": plan | null, … } }   teams inconnues absentes ;
- *   null = rien de choisi à la main et clé Giphy absente
+ *   null = rien à demander (rien de choisi à la main, pas de recherche) : carte en carton
  * - 400 liste vide ou trop longue
  * Le client affiche le cadre sans GIF dans tous les cas d'erreur : le jeu ne bloque jamais.
  */
@@ -34,7 +34,7 @@ export const GET: APIRoute = ({ url, request }) => {
     const result = teamPlanFor(key, request);
     if (!result) continue;
     plans[key] = result.plan;
-    maxAge = Math.min(maxAge, result.plan ? result.maxAge : 0);
+    maxAge = Math.min(maxAge, result.maxAge);
   }
   return json({ plans }, 200, maxAge > 0 ? `private, max-age=${maxAge}` : 'no-store');
 };

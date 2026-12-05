@@ -32,10 +32,41 @@ describe('GIF plan of a team', () => {
     expect(giphy.maxAge).toBe(3600);
   });
 
-  it('tells the browser what to search and how to validate it', () => {
+  it('sends no search by default: the hand-picked mood GIF of the category instead', () => {
     const { plan, maxAge } = teamGifPlan(team(), {
       apiKey: 'web-key',
       mood: { giphyIds: ['m1'], giphyQuery: 'difficult choice' },
+      random: first,
+    });
+    expect(plan).toEqual({
+      kind: 'giphy',
+      key: 'web-key',
+      name: 'Batman',
+      id: undefined,
+      mood: { id: 'm1' },
+    });
+    expect(maxAge).toBe(3600);
+  });
+
+  it('keeps the hand-picked Giphy GIF without search, with the mood GIF as a fallback', () => {
+    const { plan } = teamGifPlan(team({ giphyIds: ['g1'] }), {
+      apiKey: 'k',
+      mood: { giphyIds: ['m1'], giphyQuery: 'q' },
+    });
+    expect(plan).toEqual({ kind: 'giphy', key: 'k', name: 'Batman', id: 'g1', mood: { id: 'm1' } });
+  });
+
+  it('has nothing to ask Giphy without hand-picked GIF, search nor mood GIF: the card stays bare', () => {
+    const bare = teamGifPlan(team(), { apiKey: 'k', mood: { giphyQuery: 'q' } });
+    expect(bare).toEqual({ plan: null, maxAge: 3600 });
+    expect(teamGifPlan(team(), { apiKey: 'k' }).plan).toBeNull();
+  });
+
+  it('tells the browser what to search and how to validate it when search is on', () => {
+    const { plan, maxAge } = teamGifPlan(team(), {
+      apiKey: 'web-key',
+      mood: { giphyIds: ['m1'], giphyQuery: 'difficult choice' },
+      search: true,
       random: first,
     });
     expect(plan).toEqual({
@@ -52,21 +83,33 @@ describe('GIF plan of a team', () => {
   });
 
   it('keeps hand-written keywords strict: no word-level validation', () => {
-    const { plan } = teamGifPlan(team({ giphyKeywords: ['bruce wayne'] }), { apiKey: 'k' });
+    const { plan } = teamGifPlan(team({ giphyKeywords: ['bruce wayne'] }), {
+      apiKey: 'k',
+      search: true,
+    });
     expect(plan).toMatchObject({ keywords: ['bruce wayne'], words: [] });
   });
 
-  it('has nothing to offer without hand-picked GIFs nor Giphy key', () => {
-    expect(teamGifPlan(team(), { apiKey: undefined }).plan).toBeNull();
+  it('has nothing to offer without hand-picked GIFs nor Giphy key, and keeps it out of cache', () => {
+    expect(teamGifPlan(team(), { apiKey: undefined, search: true })).toEqual({
+      plan: null,
+      maxAge: 0,
+    });
   });
 });
 
 describe('mood plan of a category', () => {
   it('draws a hand-picked mood GIF, else searches', () => {
-    expect(moodPlan({ giphyIds: ['a', 'b'], giphyQuery: 'q' }, last)).toEqual({
+    expect(moodPlan({ giphyIds: ['a', 'b'], giphyQuery: 'q' }, { random: last })).toEqual({
       id: 'b',
       query: 'q',
     });
     expect(moodPlan({ giphyQuery: 'q' })).toEqual({ id: undefined, query: 'q' });
+  });
+
+  it('sends no search when search is off', () => {
+    const mood = { giphyIds: ['a'], giphyQuery: 'q' };
+    expect(moodPlan(mood, { search: false })).toEqual({ id: 'a' });
+    expect(moodPlan({ giphyQuery: 'q' }, { search: false })).toEqual({ id: undefined });
   });
 });

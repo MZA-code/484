@@ -7,7 +7,7 @@ import { categories, rivalries } from '../data/content';
 import type { TeamGifPlan } from '../lib/giphy';
 import { teamGifPlan } from './gif-plan';
 import { placeholderGif } from './gif-placeholder';
-import { getGiphyKey, giphyOffline, placeholdersOff } from './giphy-runtime';
+import { getGiphyKey, giphyOffline, giphySearchEnabled, placeholdersOff } from './giphy-runtime';
 
 const byId = new Map(rivalries.map((r) => [r.id, r]));
 /** GIF d'ambiance de chaque catégorie, en dernier recours. */
@@ -16,7 +16,7 @@ const moodOf = new Map(
 );
 
 export interface TeamPlanResult {
-  /** null : pas de GIF possible (rien de choisi à la main et pas de clé Giphy). */
+  /** null : pas de GIF possible (rien de choisi à la main, ni recherche, ou pas de clé Giphy). */
   plan: TeamGifPlan | null;
   /** Durée de cache conseillée au navigateur, en secondes (0 : ne pas garder). */
   maxAge: number;
@@ -28,8 +28,9 @@ export function teamPlanFor(gifKey: string, request: Request): TeamPlanResult | 
   const rivalry = byId.get(rivalryId ?? '');
   if (!rivalry || rest.length > 0 || (side !== 'a' && side !== 'b')) return undefined;
   const { plan, maxAge } = teamGifPlan(rivalry[side], {
-    apiKey: getGiphyKey(request),
+    apiKey: getGiphyKey(request, 'game'),
     mood: moodOf.get(rivalry.category),
+    search: giphySearchEnabled(),
   });
   // Mode sans Giphy (développement) : un GIF de remplacement au lieu de Giphy.
   if (!plan && giphyOffline() && !placeholdersOff()) {
