@@ -1,6 +1,6 @@
 import { t as __exportAll } from "./rolldown-runtime_BJohB4LM.mjs";
-import { i as placeholdersOff, n as gifJson, o as teamGifPlan, r as giphyOffline, t as getGiphyKey } from "./giphy-runtime_BRJz7i86.mjs";
-import { n as categories, r as rivalries } from "./server_DJ4fKAqx.mjs";
+import { a as placeholdersOff, i as giphySearchEnabled, n as gifJson, r as giphyOffline, s as teamGifPlan, t as getGiphyKey } from "./giphy-runtime_Db68dUD0.mjs";
+import { n as categories, r as rivalries } from "./server_B_HVevzN.mjs";
 import { t as placeholderGif } from "./gif-placeholder_Dn6FuSqm.mjs";
 // src/server/team-gif.ts
 /**
@@ -20,8 +20,9 @@ function teamPlanFor(gifKey, request) {
 	const rivalry = byId.get(rivalryId ?? "");
 	if (!rivalry || rest.length > 0 || side !== "a" && side !== "b") return void 0;
 	const { plan, maxAge } = teamGifPlan(rivalry[side], {
-		apiKey: getGiphyKey(request),
-		mood: moodOf.get(rivalry.category)
+		apiKey: getGiphyKey(request, "game"),
+		mood: moodOf.get(rivalry.category),
+		search: giphySearchEnabled()
 	});
 	if (!plan && giphyOffline() && !placeholdersOff()) return {
 		plan: {
@@ -51,7 +52,7 @@ var GET = ({ url, request }) => {
 		const result = teamPlanFor(key, request);
 		if (!result) continue;
 		plans[key] = result.plan;
-		maxAge = Math.min(maxAge, result.plan ? result.maxAge : 0);
+		maxAge = Math.min(maxAge, result.maxAge);
 	}
 	return gifJson({ plans }, 200, maxAge > 0 ? `private, max-age=${maxAge}` : "no-store");
 };

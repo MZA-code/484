@@ -27388,6 +27388,24 @@ var schema = {
 		"optional": true,
 		"type": "string"
 	},
+	"GIPHY_HOME_API_KEY": {
+		"context": "server",
+		"access": "secret",
+		"optional": true,
+		"type": "string"
+	},
+	"GIPHY_FINISH_API_KEY": {
+		"context": "server",
+		"access": "secret",
+		"optional": true,
+		"type": "string"
+	},
+	"GIPHY_SEARCH": {
+		"context": "server",
+		"access": "secret",
+		"default": "false",
+		"type": "string"
+	},
 	"GIPHY_OFFLINE": {
 		"context": "server",
 		"access": "secret",
@@ -27444,6 +27462,9 @@ var _internalGetSecret = (key) => {
 };
 setOnSetGetEnv(() => {
 	GIPHY_API_KEY = _internalGetSecret("GIPHY_API_KEY");
+	GIPHY_HOME_API_KEY = _internalGetSecret("GIPHY_HOME_API_KEY");
+	GIPHY_FINISH_API_KEY = _internalGetSecret("GIPHY_FINISH_API_KEY");
+	GIPHY_SEARCH = _internalGetSecret("GIPHY_SEARCH");
 	GIPHY_OFFLINE = _internalGetSecret("GIPHY_OFFLINE");
 	OG_CACHE_DIR = _internalGetSecret("OG_CACHE_DIR");
 	VOTE_HASH_SALT = _internalGetSecret("VOTE_HASH_SALT");
@@ -27452,6 +27473,9 @@ setOnSetGetEnv(() => {
 	TRUST_PROXY = _internalGetSecret("TRUST_PROXY");
 });
 var GIPHY_API_KEY = _internalGetSecret("GIPHY_API_KEY");
+var GIPHY_HOME_API_KEY = _internalGetSecret("GIPHY_HOME_API_KEY");
+var GIPHY_FINISH_API_KEY = _internalGetSecret("GIPHY_FINISH_API_KEY");
+var GIPHY_SEARCH = _internalGetSecret("GIPHY_SEARCH");
 var GIPHY_OFFLINE = _internalGetSecret("GIPHY_OFFLINE");
 var OG_CACHE_DIR = _internalGetSecret("OG_CACHE_DIR");
 var VOTE_HASH_SALT = _internalGetSecret("VOTE_HASH_SALT");

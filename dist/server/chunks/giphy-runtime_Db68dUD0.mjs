@@ -1,4 +1,4 @@
-import { o as teamImage, s as tenorGif, t as getSecret } from "./server_DJ4fKAqx.mjs";
+import { o as teamImage, s as tenorGif, t as getSecret } from "./server_B_HVevzN.mjs";
 import { t as isAutomatedAgent } from "./automated-agent_6WsPvBxx.mjs";
 import { rmSync } from "node:fs";
 // src/lib/gif-match.ts
@@ -53,18 +53,23 @@ function keywordsFor(team) {
 }
 // src/server/gif-plan.ts
 var pick = (list, random) => list[Math.floor(random() * list.length)];
-/** Le GIF d'ambiance à demander : un choisi à la main tiré au sort, sinon la recherche. */
-function moodPlan(mood, random = Math.random) {
-	return {
-		id: pick(mood.giphyIds ?? [], random),
+/**
+* Le GIF d'ambiance à demander : un choisi à la main tiré au sort, et la recherche si elle est
+* permise (`search`, vrai par défaut).
+*/
+function moodPlan(mood, { search = true, random = Math.random } = {}) {
+	const id = pick(mood.giphyIds ?? [], random);
+	return search ? {
+		id,
 		query: mood.giphyQuery
-	};
+	} : { id };
 }
 /**
 * Plan pour une team : GIF choisis à la main (liens Tenor, images du site, GIF Giphy) tirés au
-* sort ensemble ; sinon la recherche validée, puis le GIF d'ambiance de la catégorie.
+* sort ensemble ; sinon la recherche validée (si `search`), puis le GIF d'ambiance de la catégorie.
 */
 function teamGifPlan(team, options) {
+	const search = options.search ?? false;
 	const random = options.random ?? Math.random;
 	const direct = [...(team.gifUrls ?? []).map(tenorGif), ...(team.images ?? []).map(teamImage)];
 	const handPicked = direct.length + team.giphyIds.length;
@@ -80,27 +85,40 @@ function teamGifPlan(team, options) {
 	};
 	if (!options.apiKey) return {
 		plan: null,
+		maxAge: 0
+	};
+	const id = team.giphyIds[index - direct.length];
+	const mood = options.mood ? moodPlan(options.mood, {
+		search,
+		random
+	}) : void 0;
+	if (!id && !search && !mood?.id) return {
+		plan: null,
 		maxAge: 3600
 	};
-	const words = team.giphyKeywords?.length ? [] : queryWords(team.giphyQuery);
 	return {
 		plan: {
 			kind: "giphy",
 			key: options.apiKey,
 			name: team.name,
-			id: team.giphyIds[index - direct.length],
-			query: team.giphyQuery,
-			keywords: keywordsFor(team),
-			words,
-			mood: options.mood ? moodPlan(options.mood, random) : void 0
+			id,
+			...search ? {
+				query: team.giphyQuery,
+				keywords: keywordsFor(team),
+				words: team.giphyKeywords?.length ? [] : queryWords(team.giphyQuery)
+			} : {},
+			mood
 		},
 		maxAge: handPicked > 0 ? maxAge : 3600
 	};
 }
 // src/server/giphy-runtime.ts
 /**
-* Clé Giphy du site, transmise au navigateur dans les plans de /api/gif-plans, /api/category-gifs et /api/finish-gif :
+* Clés Giphy du site, transmises au navigateur dans les plans de /api/gif-plans, /api/category-gifs et /api/finish-gif :
 * c'est le navigateur qui appelle Giphy (règle de GIPHY pour le web, voir src/lib/giphy.ts).
+*
+* Une clé par partie du site, comme GIPHY le demande (« a different key for each section per
+* platform ») : chacune a son propre quota de clé beta (100 appels par heure, D47).
 */
 var oldCacheRemoved = false;
 /**
@@ -119,11 +137,25 @@ function giphyOffline() {
 function placeholdersOff() {
 	return getSecret("GIPHY_OFFLINE") === "sans-gif";
 }
+/** Variable de la clé de chaque partie ; sans elle, la partie prend la clé du jeu (`GIPHY_API_KEY`). */
+var SECTION_KEYS = {
+	game: "GIPHY_API_KEY",
+	home: "GIPHY_HOME_API_KEY",
+	finish: "GIPHY_FINISH_API_KEY"
+};
 /**
-* undefined si la clé Giphy n'est pas configurée, en mode sans Giphy, ou si la demande vient
-* d'un robot (voir automated-agent.ts) : il aura les cartes sans GIF, sans toucher au quota.
+* Recherche Giphy pour les teams et les vignettes de l'accueil : coupée par défaut, car chaque
+* recherche coûte un appel par visiteur (D47). `GIPHY_SEARCH=true` la remet (clé Enterprise).
 */
-function getGiphyKey(request) {
+function giphySearchEnabled() {
+	return getSecret("GIPHY_SEARCH") === "true";
+}
+/**
+* Clé Giphy d'une partie du site. undefined si aucune clé n'est configurée, en mode sans Giphy,
+* ou si la demande vient d'un robot (voir automated-agent.ts) : il aura les cartes sans GIF,
+* sans toucher au quota.
+*/
+function getGiphyKey(request, section) {
 	if (giphyOffline()) return void 0;
 	if (isAutomatedAgent(request.headers.get("user-agent"))) return void 0;
 	if (!oldCacheRemoved) {
@@ -132,7 +164,7 @@ function getGiphyKey(request) {
 			rmSync("data/gif-cache.json", { force: true });
 		} catch {}
 	}
-	return getSecret("GIPHY_API_KEY") || void 0;
+	return getSecret(SECTION_KEYS[section]) || getSecret(SECTION_KEYS.game) || void 0;
 }
 /**
 * Les réponses qui portent la clé restent dans le navigateur (`private`) : un cache partagé
@@ -145,4 +177,4 @@ var gifJson = (body, status, cacheControl) => new Response(JSON.stringify(body),
 		"cache-control": cacheControl
 	}
 });
-export { moodPlan as a, placeholdersOff as i, gifJson as n, teamGifPlan as o, giphyOffline as r, getGiphyKey as t };
+export { placeholdersOff as a, giphySearchEnabled as i, gifJson as n, moodPlan as o, giphyOffline as r, teamGifPlan as s, getGiphyKey as t };

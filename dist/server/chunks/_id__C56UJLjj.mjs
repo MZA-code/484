@@ -1,7 +1,7 @@
 import { t as __exportAll } from "./rolldown-runtime_BJohB4LM.mjs";
-import { a as universes, i as ui, n as categories } from "./server_DJ4fKAqx.mjs";
+import { a as universes, i as ui, n as categories } from "./server_B_HVevzN.mjs";
 import { t as placeholderGif } from "./gif-placeholder_Dn6FuSqm.mjs";
-import { a as moodPlan, i as placeholdersOff, n as gifJson, r as giphyOffline, t as getGiphyKey } from "./giphy-runtime_BRJz7i86.mjs";
+import { a as placeholdersOff, n as gifJson, o as moodPlan, r as giphyOffline, t as getGiphyKey } from "./giphy-runtime_Db68dUD0.mjs";
 // src/pages/api/finish-gif/[id].ts
 var _id__exports = /* @__PURE__ */ __exportAll({
 	GET: () => GET,
@@ -34,7 +34,7 @@ var GET = ({ params, request }) => {
 			gif
 		}, 200, "no-store");
 	}
-	const key = getGiphyKey(request);
+	const key = getGiphyKey(request, "finish");
 	if (!key) return gifJson({ error: "giphy-not-configured" }, 503, "no-store");
 	const plan = {
 		kind: "giphy",
