@@ -62,10 +62,23 @@ const sections = universes.map((u) => ({
     return card(id, c?.label ?? id, c?.tagline ?? '', c?.icon ?? 'star');
   }),
 }));
+
+/**
+ * Empreinte des GIF d'ambiance choisis à la main : ajoutée à l'adresse de /api/category-gifs,
+ * elle change dès qu'une vignette change, et le navigateur ne ressert plus ses anciens plans
+ * (gardés un jour en cache).
+ */
+const categoryGifsVersion = (() => {
+  let h = 5381;
+  for (const ch of JSON.stringify(categories.map((c) => [c.id, c.giphyIds ?? []]))) {
+    h = ((h * 33) ^ ch.charCodeAt(0)) >>> 0;
+  }
+  return h.toString(36);
+})();
 ---
 
 <BaseLayout jsonLd={[websiteJsonLd]}>
-  <section class="hero container">
+  <section class="hero container" data-category-gifs-version={categoryGifsVersion}>
     <div class="hero-text">
       <h1 class="hero-title">
         {ui.home.title.map((line, i) => (
@@ -179,7 +192,10 @@ const sections = universes.map((u) => ({
    */
   let plansRequest: Promise<CategoryGiphyPlans | null> | undefined;
   function allPlans(): Promise<CategoryGiphyPlans | null> {
-    plansRequest ??= fetch('/api/category-gifs')
+    const version = document.querySelector<HTMLElement>('[data-category-gifs-version]')?.dataset[
+      'categoryGifsVersion'
+    ];
+    plansRequest ??= fetch(`/api/category-gifs?v=${version ?? ''}`)
       .then((r) => (r.ok ? (r.json() as Promise<CategoryGiphyPlans>) : null))
       .then((all) => {
         if (all) {
