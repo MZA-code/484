@@ -174,7 +174,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Tu as tout goûté, même les débats indigestes. Sieste conseillée.",
 				"giphyQuery": "food coma"
-			}
+			},
+			"giphyIds": ["AYjvccWdysTz3Rk9m4"]
 		},
 		{
 			"id": "geek",
@@ -185,7 +186,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Chargement terminé à 100 %. Aucun bug détecté, pour une fois.",
 				"giphyQuery": "nerd celebration"
-			}
+			},
+			"giphyIds": ["DpNrB4a210Qg0"]
 		},
 		{
 			"id": "jeux",
@@ -196,7 +198,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Niveau terminé. Pas de boss caché, pas de DLC, promis.",
 				"giphyQuery": "level complete"
-			}
+			},
+			"giphyIds": ["xTiTnwgQ8Wjs1sUB4k"]
 		},
 		{
 			"id": "ecrans",
@@ -231,7 +234,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Ta vie quotidienne est désormais parfaitement arbitrée. Ou presque.",
 				"giphyQuery": "nailed it"
-			}
+			},
+			"giphyIds": ["13rQ7rrTrvZXlm"]
 		},
 		{
 			"id": "musique",
@@ -242,7 +246,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Rideau. Le public réclame un rappel, mais il n’y a plus de morceau.",
 				"giphyQuery": "mic drop"
-			}
+			},
+			"giphyIds": ["4oMoIbIQrvCjm"]
 		},
 		{
 			"id": "dessins",
@@ -277,7 +282,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Tu as fini Internet. Enfin, ce petit bout-là.",
 				"giphyQuery": "you win the internet"
-			}
+			},
+			"giphyIds": ["1094xSp23iiiv6"]
 		},
 		{
 			"id": "mots",
@@ -288,7 +294,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Tous les mots sont tranchés. L’Académie française n’a qu’à bien se tenir.",
 				"giphyQuery": "mind blown"
-			}
+			},
+			"giphyIds": ["3o6Mb5EPQiC8zByLXq"]
 		},
 		{
 			"id": "nostalgie",
@@ -299,7 +306,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Rembobinage terminé. Pense à remettre la cassette dans sa boîte.",
 				"giphyQuery": "90s dance"
-			}
+			},
+			"giphyIds": ["7tmjtThNZGgDK"]
 		},
 		{
 			"id": "sport",
@@ -334,7 +342,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Ligne d’arrivée franchie. Pense à faire le plein.",
 				"giphyQuery": "finish line race"
-			}
+			},
+			"giphyIds": ["Xxn9gG84zwnSKutRdD"]
 		},
 		{
 			"id": "dilemmes",
@@ -345,7 +354,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Tu as résolu tous les dilemmes. Les philosophes sont au chômage.",
 				"giphyQuery": "thinking hard funny"
-			}
+			},
+			"giphyIds": ["SCt3Miv6ugvSg"]
 		},
 		{
 			"id": "pouvoirs",
@@ -356,7 +366,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Tous tes superpouvoirs sont choisis. Utilise-les pour le bien. Ou pour les courses.",
 				"giphyQuery": "power up"
-			}
+			},
+			"giphyIds": ["3o7btNhMBytxAM6YBa"]
 		},
 		{
 			"id": "monstres",
@@ -367,7 +378,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Tous les monstres sont rangés sous le lit. Tu peux dormir.",
 				"giphyQuery": "monster dance"
-			}
+			},
+			"giphyIds": ["wRYQfag3v986A"]
 		},
 		{
 			"id": "animaux",
@@ -378,7 +390,8 @@ var rivalries_default = {
 			"finish": {
 				"line": "Tous les animaux sont départagés. Aucun n’est vexé. Sauf le chat.",
 				"giphyQuery": "cat judging"
-			}
+			},
+			"giphyIds": ["b0KqQy2HXjBjFC30Rb"]
 		}
 	],
 	rivalries: [
