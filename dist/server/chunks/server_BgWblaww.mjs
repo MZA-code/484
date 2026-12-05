@@ -12072,7 +12072,7 @@ var rivalries_default = {
 				"origin": "Toutes les occasions",
 				"line": "Dix centimètres de moins, et dix kilomètres de plus.",
 				"quip": "Team baskets plates : dix centimètres de moins, dix kilomètres de plus. Le calcul est vite fait.",
-				"giphyIds": [],
+				"giphyIds": ["mD9gTVfZqyiCoQ4Tpt"],
 				"giphyQuery": "flat sneakers"
 			},
 			"bothQuip": "Les deux. Les talons pour l’entrée, les baskets dans le sac pour la fin de soirée.",
@@ -12086,7 +12086,7 @@ var rivalries_default = {
 				"origin": "Le col",
 				"line": "Un nœud classique, et le sérieux.",
 				"quip": "Team cravate : le nœud classique, et le sérieux. Tu sais faire un nœud Windsor ? Bravo.",
-				"giphyIds": [],
+				"giphyIds": ["IoZMUxSS8bLmWOUKhW"],
 				"giphyQuery": "necktie"
 			},
 			"b": {
@@ -12094,7 +12094,7 @@ var rivalries_default = {
 				"origin": "Le col aussi",
 				"line": "Un nœud plus court, et plus de fantaisie.",
 				"quip": "Team nœud papillon : un peu de fantaisie au cou. La personne la plus élégante du mariage.",
-				"giphyIds": [],
+				"giphyIds": ["LLWteC47MmBck"],
 				"giphyQuery": "bow tie"
 			},
 			"bothQuip": "Les deux. La cravate au bureau, le nœud papillon le soir. Une garde-robe de star.",
@@ -12108,7 +12108,7 @@ var rivalries_default = {
 				"origin": "La ceinture",
 				"line": "Net, propre, réglementaire.",
 				"quip": "Team rentrée : net, propre, réglementaire. Comme ta vie, probablement.",
-				"giphyIds": [],
+				"giphyIds": ["3o85xo27tA6Dcxi8Sc"],
 				"giphyQuery": "tucked shirt"
 			},
 			"b": {
@@ -12116,7 +12116,7 @@ var rivalries_default = {
 				"origin": "La liberté",
 				"line": "Décontracté, et ça cache le dessert.",
 				"quip": "Team sortie : décontracté, et ça cache le dessert. Malin.",
-				"giphyIds": [],
+				"giphyIds": ["nKhb44XOCVV04"],
 				"giphyQuery": "untucked shirt"
 			},
 			"bothQuip": "Les deux. Rentrée devant, sortie derrière. Le style approximatif.",
@@ -12130,7 +12130,7 @@ var rivalries_default = {
 				"origin": "Les années 80",
 				"line": "Court devant, long derrière. Business devant, fête derrière.",
 				"quip": "Team mulet : le sérieux devant, la fête derrière. Tu assumes complètement.",
-				"giphyIds": [],
+				"giphyIds": ["IcBd4XcMFZ0sg"],
 				"giphyQuery": "mullet"
 			},
 			"b": {
@@ -12138,7 +12138,7 @@ var rivalries_default = {
 				"origin": "Les années 90",
 				"line": "Un bol, une paire de ciseaux, et le tour est joué.",
 				"quip": "Team coupe au bol : un bol, des ciseaux, et un parent aux commandes. Les photos existent.",
-				"giphyIds": [],
+				"giphyIds": ["mOtjMDSDyZQ3u"],
 				"giphyQuery": "bowl cut"
 			},
 			"bothQuip": "Les deux. Tes photos d’enfance sont un musée de la coiffure.",
@@ -12152,7 +12152,7 @@ var rivalries_default = {
 				"origin": "L’hiver",
 				"line": "Gonflée, chaude, et un bruit de froissement.",
 				"quip": "Team doudoune : chaude, gonflée, et ce bruit de froissement à chaque geste.",
-				"giphyIds": [],
+				"giphyIds": ["ZMKjBmxZfV80Gycncm"],
 				"giphyQuery": "puffer jacket"
 			},
 			"b": {
@@ -12160,7 +12160,7 @@ var rivalries_default = {
 				"origin": "L’hiver aussi",
 				"line": "Une capuche en fausse fourrure, et l’air de partir en expédition.",
 				"quip": "Team parka : une capuche en fausse fourrure, et l’air de partir au pôle Nord. Pour aller au bureau.",
-				"giphyIds": [],
+				"giphyIds": ["xT0xeCaX5NCw6TGRAk"],
 				"giphyQuery": "parka"
 			},
 			"bothQuip": "Les deux. Ton entrée ressemble au vestiaire d’une station de ski.",
@@ -12174,7 +12174,7 @@ var rivalries_default = {
 				"origin": "Décembre",
 				"line": "Un renne qui clignote, et beaucoup d’autodérision.",
 				"quip": "Team pull moche : un renne qui clignote, et beaucoup d’autodérision. Le meilleur de Noël.",
-				"giphyIds": [],
+				"giphyIds": ["HBMCmtsPEUShG"],
 				"giphyQuery": "ugly christmas sweater"
 			},
 			"b": {
@@ -12182,7 +12182,7 @@ var rivalries_default = {
 				"origin": "Décembre aussi",
 				"line": "Du cachemire, et aucune lumière.",
 				"quip": "Team pull élégant : du cachemire, et aucune lumière. La classe du réveillon.",
-				"giphyIds": [],
+				"giphyIds": ["hVyTTA8RPpkp6ojxsE"],
 				"giphyQuery": "cashmere sweater"
 			},
 			"bothQuip": "Les deux. Le pull moche pour la soirée, l’élégant pour la photo de famille.",
@@ -12196,7 +12196,7 @@ var rivalries_default = {
 				"origin": "Le nez",
 				"line": "L’air intellectuel, et un peu sorcier.",
 				"quip": "Team lunettes rondes : l’air intellectuel. Et un peu sorcier.",
-				"giphyIds": [],
+				"giphyIds": ["hmOWRwlF2pR08jkAPh"],
 				"giphyQuery": "round glasses"
 			},
 			"b": {
@@ -12204,7 +12204,7 @@ var rivalries_default = {
 				"origin": "Le nez aussi",
 				"line": "L’air de pilote, même dans le métro.",
 				"quip": "Team aviateur : l’air d’un pilote, même dans le métro. Surtout dans le métro.",
-				"giphyIds": [],
+				"giphyIds": ["PiNe9EiPMckEKrL58v"],
 				"giphyQuery": "aviator sunglasses"
 			},
 			"bothQuip": "Les deux. Les rondes pour lire, les aviateur pour frimer.",
@@ -12218,7 +12218,7 @@ var rivalries_default = {
 				"origin": "La garde-robe",
 				"line": "Du jaune, du rose, et de la bonne humeur.",
 				"quip": "Team couleurs vives : du jaune, du rose, de la bonne humeur. On te voit de loin.",
-				"giphyIds": [],
+				"giphyIds": ["26FeUs0dYHJK2TL3y"],
 				"giphyQuery": "colorful outfit"
 			},
 			"b": {
@@ -12226,7 +12226,7 @@ var rivalries_default = {
 				"origin": "La garde-robe aussi",
 				"line": "Élégant, discret, et facile à assortir.",
 				"quip": "Team noir intégral : élégant, discret, facile à assortir. Ton armoire est un tunnel.",
-				"giphyIds": [],
+				"giphyIds": ["eWDGT2ryXU57YUfasu"],
 				"giphyQuery": "all black outfit"
 			},
 			"bothQuip": "Les deux. Du noir en semaine, des couleurs le week-end. L’équilibre.",
@@ -12240,7 +12240,7 @@ var rivalries_default = {
 				"origin": "Le dressing",
 				"line": "Rugissant, et jamais discret.",
 				"quip": "Team léopard : rugissant, et jamais discret. Tu entres dans une pièce, on te remarque.",
-				"giphyIds": [],
+				"giphyIds": ["rAQ91zQgBxfFe"],
 				"giphyQuery": "leopard print"
 			},
 			"b": {
@@ -12248,7 +12248,7 @@ var rivalries_default = {
 				"origin": "La Bretagne",
 				"line": "Des rayures, et un air de vacances.",
 				"quip": "Team marinière : des rayures, et un air de vacances en Bretagne. Toute l’année.",
-				"giphyIds": [],
+				"giphyIds": ["3fivmBJos6nOv5TfZw"],
 				"giphyQuery": "breton stripes"
 			},
 			"bothQuip": "Les deux. Léopard et marinière dans la même tenue ? On n’ose pas imaginer.",
@@ -12262,7 +12262,7 @@ var rivalries_default = {
 				"origin": "Le vide-dressing",
 				"line": "Une pièce unique, et une histoire.",
 				"quip": "Team friperie : chaque vêtement a une histoire. Et une petite odeur de grenier.",
-				"giphyIds": [],
+				"giphyIds": ["4ZHLE7ObYJ9FGSxIHm"],
 				"giphyQuery": "thrift shopping"
 			},
 			"b": {
@@ -12270,7 +12270,7 @@ var rivalries_default = {
 				"origin": "Le magasin",
 				"line": "Une étiquette, et l’odeur du neuf.",
 				"quip": "Team neuf : l’étiquette, l’odeur du neuf, et aucun mystère.",
-				"giphyIds": [],
+				"giphyIds": ["hTIaAU2vIQyrVQrxGG"],
 				"giphyQuery": "new clothes"
 			},
 			"bothQuip": "Les deux. Une pièce vintage, une pièce neuve. Ton style est un mélange.",
@@ -12284,7 +12284,7 @@ var rivalries_default = {
 				"origin": "L’école",
 				"line": "Tout le monde pareil, aucun débat le matin.",
 				"quip": "Team uniforme : tout le monde pareil, et aucun débat le matin. La paix.",
-				"giphyIds": [],
+				"giphyIds": ["oOC7WhAuWqBvQ39Xwx"],
 				"giphyQuery": "school uniform"
 			},
 			"b": {
@@ -12292,7 +12292,7 @@ var rivalries_default = {
 				"origin": "L’école aussi",
 				"line": "Chacun son style, et des débats tous les matins.",
 				"quip": "Team tenue libre : chacun son style, et un débat devant le miroir chaque matin.",
-				"giphyIds": [],
+				"giphyIds": ["30HqA8HRjKiMU"],
 				"giphyQuery": "kids outfit"
 			},
 			"bothQuip": "Les deux. L’uniforme en semaine, la liberté le week-end.",
@@ -12306,7 +12306,7 @@ var rivalries_default = {
 				"origin": "L’Écosse",
 				"line": "Du tartan, et une bonne aération.",
 				"quip": "Team kilt : du tartan, et une bonne aération. Tu as du courage.",
-				"giphyIds": [],
+				"giphyIds": ["Jsin333309WqQ"],
 				"giphyQuery": "kilt"
 			},
 			"b": {
@@ -12314,7 +12314,7 @@ var rivalries_default = {
 				"origin": "Partout",
 				"line": "Deux jambes, et aucune question.",
 				"quip": "Team pantalon : deux jambes, et aucune question. La sécurité.",
-				"giphyIds": [],
+				"giphyIds": ["LPPFDnKdb7zUc"],
 				"giphyQuery": "trousers"
 			},
 			"bothQuip": "Les deux. Le kilt pour les mariages écossais, le pantalon pour le reste.",
@@ -12328,7 +12328,7 @@ var rivalries_default = {
 				"origin": "Le Pays basque",
 				"line": "La touche française, version cliché.",
 				"quip": "Team béret : la touche française. Il ne te manque qu’une baguette sous le bras.",
-				"giphyIds": [],
+				"giphyIds": ["0PNrAnpOniMQ23rvYa"],
 				"giphyQuery": "beret"
 			},
 			"b": {
@@ -12336,7 +12336,7 @@ var rivalries_default = {
 				"origin": "La plage",
 				"line": "L’été, le soleil, et l’ombre portative.",
 				"quip": "Team chapeau de paille : l’été, le soleil, et l’ombre portative.",
-				"giphyIds": [],
+				"giphyIds": ["OwdW7M1dkPDZiWNo2F"],
 				"giphyQuery": "straw hat"
 			},
 			"bothQuip": "Les deux. Le béret à Paris, la paille à la plage. Tu voyages.",
@@ -12350,7 +12350,7 @@ var rivalries_default = {
 				"origin": "Les épaules",
 				"line": "Un pantalon qui tient, et du style.",
 				"quip": "Team bretelles : un pantalon qui tient, et du style. Version grand-père cool.",
-				"giphyIds": [],
+				"giphyIds": ["3o6ozluh7N3jL1X7dC"],
 				"giphyQuery": "suspenders"
 			},
 			"b": {
@@ -12358,7 +12358,7 @@ var rivalries_default = {
 				"origin": "La taille",
 				"line": "Le grand classique, et des trous à rajouter.",
 				"quip": "Team ceinture : le grand classique, et des trous à rajouter après les fêtes.",
-				"giphyIds": [],
+				"giphyIds": ["1fhj6H0bxvL7WALzQI"],
 				"giphyQuery": "belt"
 			},
 			"bothQuip": "Les deux, bretelles et ceinture ? Tu ne fais confiance à personne.",
@@ -12372,7 +12372,7 @@ var rivalries_default = {
 				"origin": "Le salon de coiffure",
 				"line": "Parfait, lisse, et interdit de pleuvoir.",
 				"quip": "Team brushing : parfait, lisse, et interdiction formelle de pleuvoir.",
-				"giphyIds": [],
+				"giphyIds": ["xUPGclbw0we3DKpmvK"],
 				"giphyQuery": "blowout hair"
 			},
 			"b": {
@@ -12380,7 +12380,7 @@ var rivalries_default = {
 				"origin": "Le réveil",
 				"line": "Naturel, et parfois vraiment décoiffé.",
 				"quip": "Team coiffé-décoiffé : naturel. Et parfois vraiment décoiffé.",
-				"giphyIds": [],
+				"giphyIds": ["CR4VUpmiglvH2"],
 				"giphyQuery": "messy hair"
 			},
 			"bothQuip": "Les deux. Le brushing le matin, décoiffé le soir.",
@@ -12394,7 +12394,7 @@ var rivalries_default = {
 				"origin": "Le temps qui passe",
 				"line": "Le sel, sans le poivre, et avec fierté.",
 				"quip": "Team cheveux gris : le sel sans le poivre, et avec fierté. Respect.",
-				"giphyIds": [],
+				"giphyIds": ["8JrcyXvpOaFbFIatkm"],
 				"giphyQuery": "gray hair"
 			},
 			"b": {
@@ -12402,7 +12402,7 @@ var rivalries_default = {
 				"origin": "Le salon de coiffure",
 				"line": "Une couleur choisie, et des racines à surveiller.",
 				"quip": "Team coloration : une couleur choisie, et des racines à surveiller toutes les cinq semaines.",
-				"giphyIds": [],
+				"giphyIds": ["CT0b9BKZPXYys"],
 				"giphyQuery": "hair dye"
 			},
 			"bothQuip": "Les deux. Quelques mèches grises, et le reste coloré. L’entre-deux.",
@@ -12416,7 +12416,7 @@ var rivalries_default = {
 				"origin": "Le cou",
 				"line": "On le sent quand on s’approche.",
 				"quip": "Team parfum discret : on le sent seulement en s’approchant. L’élégance.",
-				"giphyIds": [],
+				"giphyIds": ["efUqjBjeEbzjFCchM9"],
 				"giphyQuery": "perfume"
 			},
 			"b": {
@@ -12424,7 +12424,7 @@ var rivalries_default = {
 				"origin": "Tout l’ascenseur",
 				"line": "On le sent depuis le hall.",
 				"quip": "Team parfum fort : on te sent depuis le hall. L’ascenseur s’en souvient jusqu’au soir.",
-				"giphyIds": [],
+				"giphyIds": ["GWgFYYrVd5Tx2XYnSa"],
 				"giphyQuery": "perfume spray"
 			},
 			"bothQuip": "Les deux. Discret au bureau, fort en soirée.",
@@ -12438,7 +12438,7 @@ var rivalries_default = {
 				"origin": "La planche à repasser",
 				"line": "Pas un pli, pas un défaut.",
 				"quip": "Team repassé : pas un pli, pas un défaut. Ta planche à repasser est ton amie.",
-				"giphyIds": [],
+				"giphyIds": ["bCvO8biVh8WyI"],
 				"giphyQuery": "ironing"
 			},
 			"b": {
@@ -12446,7 +12446,7 @@ var rivalries_default = {
 				"origin": "Le sèche-linge",
 				"line": "C’est du lin. C’est voulu.",
 				"quip": "Team froissé assumé : c’est du lin, c’est voulu. Même quand ce n’est pas du lin.",
-				"giphyIds": [],
+				"giphyIds": ["nKKqapy9dltDsVmZaE"],
 				"giphyQuery": "wrinkled shirt"
 			},
 			"bothQuip": "Les deux. Repassé devant, froissé derrière. Personne ne regarde derrière.",
@@ -12460,7 +12460,7 @@ var rivalries_default = {
 				"origin": "L’été",
 				"line": "Des lanières, et des marques de bronzage.",
 				"quip": "Team sandales : des lanières, et des marques de bronzage très géométriques.",
-				"giphyIds": [],
+				"giphyIds": ["b3y1c2OARJ6gw"],
 				"giphyQuery": "sandals"
 			},
 			"b": {
@@ -12468,7 +12468,7 @@ var rivalries_default = {
 				"origin": "La plage",
 				"line": "Le clac-clac de l’été.",
 				"quip": "Team tongs : le clac-clac de l’été. Ta musique préférée.",
-				"giphyIds": [],
+				"giphyIds": ["qca58Dbb2Mmty"],
 				"giphyQuery": "flip flops"
 			},
 			"bothQuip": "Les deux. Sandales en ville, tongs à la plage.",
@@ -12482,7 +12482,7 @@ var rivalries_default = {
 				"origin": "Le tiroir bien rangé",
 				"line": "Deux chaussettes, une paire.",
 				"quip": "Team assorties : deux chaussettes, une paire. Ton tiroir est rangé, et ta vie aussi.",
-				"giphyIds": [],
+				"giphyIds": ["3o7aCXBcfFfefediBG"],
 				"giphyQuery": "matching socks"
 			},
 			"b": {
@@ -12490,7 +12490,7 @@ var rivalries_default = {
 				"origin": "Le tiroir en bazar",
 				"line": "Une rayée, une à pois, et une personnalité.",
 				"quip": "Team dépareillées : une rayée, une à pois, et beaucoup de personnalité.",
-				"giphyIds": [],
+				"giphyIds": ["XVJcwIbSdFNs1Ni7N4"],
 				"giphyQuery": "mismatched socks"
 			},
 			"bothQuip": "Les deux. Assorties le lundi, dépareillées le vendredi. La semaine se dégrade.",
@@ -12504,7 +12504,7 @@ var rivalries_default = {
 				"origin": "Le télétravail",
 				"line": "En bas : pyjama. En haut : chemise pour la visio.",
 				"quip": "Team pyjama : en bas le pyjama, en haut la chemise pour la visio. Le mulet vestimentaire.",
-				"giphyIds": [],
+				"giphyIds": ["b9GPYAjouluawpnKa0"],
 				"giphyQuery": "pajama day"
 			},
 			"b": {
@@ -12512,7 +12512,7 @@ var rivalries_default = {
 				"origin": "Le télétravail aussi",
 				"line": "Une vraie tenue, même pour le salon.",
 				"quip": "Team s’habiller : une vraie tenue, même pour aller du lit au bureau. La discipline.",
-				"giphyIds": [],
+				"giphyIds": ["pO7jomKrTwfSw"],
 				"giphyQuery": "getting dressed"
 			},
 			"bothQuip": "Les deux. Une vraie tenue le lundi, le pyjama le vendredi.",
@@ -12526,7 +12526,7 @@ var rivalries_default = {
 				"origin": "Le dirigeant de start-up",
 				"line": "Chaud au cœur, froid aux bras.",
 				"quip": "Team doudoune sans manches : chaud au cœur, froid aux bras. Tu as un pitch à faire.",
-				"giphyIds": [],
+				"giphyIds": ["oziNormWuA6JrnbzY8"],
 				"giphyQuery": "puffer vest"
 			},
 			"b": {
@@ -12534,7 +12534,7 @@ var rivalries_default = {
 				"origin": "Le grand-père cool",
 				"line": "Des boutons, et beaucoup de charme.",
 				"quip": "Team gilet en laine : des boutons, du charme, et un fauteuil près du feu.",
-				"giphyIds": [],
+				"giphyIds": ["1APhLv5iKgtPTZuO9C"],
 				"giphyQuery": "cardigan"
 			},
 			"bothQuip": "Les deux. La start-up en semaine, le grand-père cool le week-end.",
@@ -12548,7 +12548,7 @@ var rivalries_default = {
 				"origin": "Le quotidien",
 				"line": "Leggings, baskets, et pas de sport prévu.",
 				"quip": "Team tenue de sport en ville : leggings, baskets, et aucun sport prévu. Le style, avant tout.",
-				"giphyIds": [],
+				"giphyIds": ["giKi3cPxKmV6sC9Nhx"],
 				"giphyQuery": "athleisure"
 			},
 			"b": {
@@ -12556,7 +12556,7 @@ var rivalries_default = {
 				"origin": "La salle",
 				"line": "Elle transpire, comme prévu.",
 				"quip": "Team tenue pour le sport : elle transpire, comme prévu. Tu fais vraiment du sport. Bravo.",
-				"giphyIds": [],
+				"giphyIds": ["bF7z0iF8GmmBkNfeYL"],
 				"giphyQuery": "gym clothes"
 			},
 			"bothQuip": "Les deux. En tenue de sport toute la journée, et parfois tu en fais.",
@@ -12570,7 +12570,7 @@ var rivalries_default = {
 				"origin": "La tête aux pieds",
 				"line": "Une veste en jean sur un jean. Audacieux.",
 				"quip": "Team total look jean : une veste en jean sur un jean. Audacieux, et assumé.",
-				"giphyIds": [],
+				"giphyIds": ["CatWr2eAd82Pe"],
 				"giphyQuery": "denim on denim"
 			},
 			"b": {
@@ -12579,7 +12579,8 @@ var rivalries_default = {
 				"line": "Un jean, et autre chose. Prudent.",
 				"quip": "Team un seul jean : un jean, et autre chose. La prudence.",
 				"giphyIds": [],
-				"giphyQuery": "jeans outfit"
+				"giphyQuery": "jeans outfit",
+				"gifUrls": ["https://media.tenor.com/0jjTaSSPvcgAAAAC/denim-dad-jeans.gif"]
 			},
 			"bothQuip": "Les deux. Ça dépend si tu te sens d’humeur canadienne.",
 			"noneQuip": "Ni l’un ni l’autre. Le jean, très peu pour toi. Le velours, peut-être ?"
@@ -12592,7 +12593,7 @@ var rivalries_default = {
 				"origin": "Le barbier",
 				"line": "Recourbée, cirée, et très sérieuse.",
 				"quip": "Team moustache en guidon : recourbée, cirée, et très sérieuse. Ton barbier te connaît.",
-				"giphyIds": [],
+				"giphyIds": ["sRK7BHWD7aDoXHOGlI"],
 				"giphyQuery": "handlebar mustache"
 			},
 			"b": {
@@ -12600,7 +12601,7 @@ var rivalries_default = {
 				"origin": "Le cinéma d’autrefois",
 				"line": "Un trait de crayon, et beaucoup de charme.",
 				"quip": "Team moustache fine : un trait de crayon, et beaucoup de charme. Le cinéma d’autrefois.",
-				"giphyIds": [],
+				"giphyIds": ["qSiYwYUlhE5fq"],
 				"giphyQuery": "thin mustache"
 			},
 			"bothQuip": "Les deux. Les moustaches de collection, tu les admires toutes.",
@@ -12614,7 +12615,7 @@ var rivalries_default = {
 				"origin": "Les années 90",
 				"line": "Épilés, très fins, très surpris.",
 				"quip": "Team sourcils fins : l’air surpris en permanence. Comme dans les années 90.",
-				"giphyIds": [],
+				"giphyIds": ["flbElEhvXDf7W"],
 				"giphyQuery": "thin eyebrows"
 			},
 			"b": {
@@ -12622,7 +12623,7 @@ var rivalries_default = {
 				"origin": "Les années 2010",
 				"line": "Naturels, brossés, et très expressifs.",
 				"quip": "Team sourcils épais : naturels, brossés, et très expressifs. Ils parlent pour toi.",
-				"giphyIds": [],
+				"giphyIds": ["s8t6Ym0zHnLb2"],
 				"giphyQuery": "thick eyebrows"
 			},
 			"bothQuip": "Les deux. Tes sourcils ont traversé toutes les modes, et ils ont survécu.",
@@ -12636,7 +12637,7 @@ var rivalries_default = {
 				"origin": "Le festival",
 				"line": "Un chapeau mou, et l’été en musique.",
 				"quip": "Team bob : un chapeau mou, et l’été en festival. Tu as un bob par concert.",
-				"giphyIds": [],
+				"giphyIds": ["PUxmLxjwYwVRZ4lCUi"],
 				"giphyQuery": "bucket hat"
 			},
 			"b": {
@@ -12644,7 +12645,7 @@ var rivalries_default = {
 				"origin": "Le Far West",
 				"line": "Un large bord, et beaucoup d’assurance.",
 				"quip": "Team chapeau de cow-boy : un large bord, et beaucoup d’assurance. Même sans cheval.",
-				"giphyIds": [],
+				"giphyIds": ["FFsQJuCflsWRzjMbnj"],
 				"giphyQuery": "cowboy hat"
 			},
 			"bothQuip": "Les deux. Festival et Far West : ton été est varié.",
@@ -12658,7 +12659,7 @@ var rivalries_default = {
 				"origin": "Le quotidien",
 				"line": "Une petite chaîne, et beaucoup de goût.",
 				"quip": "Team bijoux discrets : une petite chaîne, et beaucoup de goût.",
-				"giphyIds": [],
+				"giphyIds": ["Z5unzWwJmezmtKmZPv"],
 				"giphyQuery": "delicate necklace"
 			},
 			"b": {
@@ -12666,7 +12667,7 @@ var rivalries_default = {
 				"origin": "Les soirées",
 				"line": "Des chaînes en or, et on te voit de loin.",
 				"quip": "Team gros bijoux : des chaînes en or, et on te voit depuis l’autre bout de la rue.",
-				"giphyIds": [],
+				"giphyIds": ["e6bq6Xih5SzZK"],
 				"giphyQuery": "gold chains bling"
 			},
 			"bothQuip": "Les deux. Discret le jour, gros bijoux le soir.",
@@ -12680,7 +12681,7 @@ var rivalries_default = {
 				"origin": "Le poignet",
 				"line": "Tes pas, ton cœur, tes messages. Et l’heure.",
 				"quip": "Team montre connectée : elle compte tes pas, ton cœur, et tes notifications. Et elle vibre pendant les dîners.",
-				"giphyIds": [],
+				"giphyIds": ["5JOAtCLGugj3q"],
 				"giphyQuery": "smartwatch"
 			},
 			"b": {
@@ -12688,7 +12689,7 @@ var rivalries_default = {
 				"origin": "Le poignet aussi",
 				"line": "Juste l’heure, et ça suffit.",
 				"quip": "Team montre à aiguilles : juste l’heure, et ça suffit. Le luxe du minimalisme.",
-				"giphyIds": [],
+				"giphyIds": ["jTfJSeTkaBW5erPRDI"],
 				"giphyQuery": "analog watch"
 			},
 			"bothQuip": "Les deux. Une à chaque poignet ? On ne juge pas.",
@@ -12702,7 +12703,7 @@ var rivalries_default = {
 				"origin": "Janvier et juillet",
 				"line": "Des étiquettes rouges et des coudes bien placés.",
 				"quip": "Team soldes : des étiquettes rouges, et des coudes bien placés. Tu es là dès l’ouverture.",
-				"giphyIds": [],
+				"giphyIds": ["3oz8xOuOFqmBi7c3IY"],
 				"giphyQuery": "sale shopping crowd"
 			},
 			"b": {
@@ -12710,7 +12711,7 @@ var rivalries_default = {
 				"origin": "Janvier et juillet",
 				"line": "Pas de cohue, et pas de remise.",
 				"quip": "Team pas de soldes : pas de cohue, pas de remise, et beaucoup de sérénité.",
-				"giphyIds": [],
+				"giphyIds": ["PkAG8cQIWuOHTZSHj5"],
 				"giphyQuery": "calm shopping"
 			},
 			"bothQuip": "Les deux. Les soldes en ligne, depuis le canapé. Le meilleur des deux.",
@@ -12724,7 +12725,7 @@ var rivalries_default = {
 				"origin": "Le magasin",
 				"line": "Un miroir, une lumière cruelle, et la vérité.",
 				"quip": "Team cabine : un miroir, une lumière cruelle, et la vérité. Tu affrontes.",
-				"giphyIds": [],
+				"giphyIds": ["MZcSzXUdLGxEud5AyQ"],
 				"giphyQuery": "fitting room"
 			},
 			"b": {
@@ -12733,7 +12734,8 @@ var rivalries_default = {
 				"line": "Trois tailles commandées, deux renvoyées.",
 				"quip": "Team commande en ligne : trois tailles commandées, deux renvoyées. Le facteur te connaît.",
 				"giphyIds": [],
-				"giphyQuery": "online shopping package"
+				"giphyQuery": "online shopping package",
+				"gifUrls": ["https://media.tenor.com/VepSN3-cRd8AAAAC/annie-murphy-the-bay.gif"]
 			},
 			"bothQuip": "Les deux. Tu essaies en magasin, et tu commandes en ligne. Le vendeur s’en souvient.",
 			"noneQuip": "Ni l’un ni l’autre. Tes vêtements, on te les offre. Pratique."
@@ -12746,7 +12748,7 @@ var rivalries_default = {
 				"origin": "Paris",
 				"line": "Des pièces uniques, et des mois de travail.",
 				"quip": "Team haute couture : des pièces uniques et des mois de travail. Tu as bon goût. Et un gros budget.",
-				"giphyIds": [],
+				"giphyIds": ["26gIOmwVwixIp1iTu"],
 				"giphyQuery": "fashion runway"
 			},
 			"b": {
@@ -12754,7 +12756,7 @@ var rivalries_default = {
 				"origin": "Partout",
 				"line": "Les mêmes idées, en taille M.",
 				"quip": "Team prêt-à-porter : les mêmes idées, en taille M. Le bon sens.",
-				"giphyIds": [],
+				"giphyIds": ["jv0TnQE80z8wU"],
 				"giphyQuery": "clothing store"
 			},
 			"bothQuip": "Les deux. Tu regardes les défilés, et tu achètes en soldes.",
@@ -12768,7 +12770,7 @@ var rivalries_default = {
 				"origin": "La maison",
 				"line": "Doux, chauds, et un peu ridicules.",
 				"quip": "Team chaussons : doux, chauds, et un peu ridicules. Mais personne ne te voit.",
-				"giphyIds": [],
+				"giphyIds": ["JGkjTExtWefNXkZaY8"],
 				"giphyQuery": "slippers"
 			},
 			"b": {
@@ -12776,7 +12778,7 @@ var rivalries_default = {
 				"origin": "La maison aussi",
 				"line": "Libres, et sur la pièce de Lego.",
 				"quip": "Team pieds nus : libres, et parfois sur une pièce de Lego. Tu connais la douleur.",
-				"giphyIds": [],
+				"giphyIds": ["Qy2PS4NSV09RlYRMb8"],
 				"giphyQuery": "barefoot"
 			},
 			"bothQuip": "Les deux. Chaussons l’hiver, pieds nus l’été.",
@@ -12790,7 +12792,7 @@ var rivalries_default = {
 				"origin": "Sochaux · 1810",
 				"line": "Un lion sur la calandre.",
 				"quip": "Team Peugeot : tu as déjà dit « une 205, c’était quand même autre chose ». Plusieurs fois par repas.",
-				"giphyIds": [],
+				"giphyIds": ["SMdVtiW21wcgeUxrdW"],
 				"giphyQuery": "Peugeot"
 			},
 			"b": {
@@ -12798,7 +12800,7 @@ var rivalries_default = {
 				"origin": "Boulogne-Billancourt · 1898",
 				"line": "Un losange, et la 4L dans le cœur.",
 				"quip": "Team Renault : tu as appris à conduire dans une Clio. Comme la moitié de la France.",
-				"giphyIds": [],
+				"giphyIds": ["fAldJafxDXOZyRDDXt"],
 				"giphyQuery": "Renault"
 			},
 			"bothQuip": "Les deux. Peugeot pour papa, Renault pour maman, et des dimanches qui tournent au débat.",
@@ -12812,7 +12814,7 @@ var rivalries_default = {
 				"origin": "Paris · 1919",
 				"line": "Deux chevrons, la 2 CV et la DS.",
 				"quip": "Team Citroën : tu as un faible pour les suspensions qui montent et descendent toutes seules.",
-				"giphyIds": [],
+				"giphyIds": ["Wn412ABfkOHdu"],
 				"giphyQuery": "Citroen"
 			},
 			"b": {
@@ -12820,7 +12822,7 @@ var rivalries_default = {
 				"origin": "Wolfsburg · 1937",
 				"line": "La Coccinelle, la Golf, et le Combi.",
 				"quip": "Team Volkswagen : ta Golf a 300 000 km au compteur. Elle t’enterrera.",
-				"giphyIds": [],
+				"giphyIds": ["WRXNKGrf8ftlnVh75A"],
 				"giphyQuery": "Volkswagen"
 			},
 			"bothQuip": "Les deux. Une 2 CV et un Combi : ton garage ressemble à un musée des années 70.",
@@ -12834,7 +12836,7 @@ var rivalries_default = {
 				"origin": "Maranello · 1947",
 				"line": "Rouge, cheval cabré, et un son inimitable.",
 				"quip": "Team Ferrari : le bruit d’un V12 te donne des frissons. Celui de ton aspirateur, beaucoup moins.",
-				"giphyIds": [],
+				"giphyIds": ["uOMY3qC6pnbb1g8AS7"],
 				"giphyQuery": "Ferrari"
 			},
 			"b": {
@@ -12842,7 +12844,7 @@ var rivalries_default = {
 				"origin": "Sant’Agata · 1963",
 				"line": "Un taureau, et des portes en ciseaux.",
 				"quip": "Team Lamborghini : tu ouvres la portière de ta Twingo vers le haut. Dans ta tête.",
-				"giphyIds": [],
+				"giphyIds": ["11tpgWnpezWKNa"],
 				"giphyQuery": "Lamborghini"
 			},
 			"bothQuip": "Les deux. Une de chaque. En poster, au-dessus du lit, depuis tes 12 ans.",
@@ -12856,7 +12858,7 @@ var rivalries_default = {
 				"origin": "Stuttgart · 1931",
 				"line": "La 911, toujours la même, toujours parfaite.",
 				"quip": "Team Porsche : pour toi, la 911 n’a jamais changé. Et c’est exactement ce que tu aimes.",
-				"giphyIds": [],
+				"giphyIds": ["hoQ6LqUXAUgjoybQUn"],
 				"giphyQuery": "Porsche 911"
 			},
 			"b": {
@@ -12864,7 +12866,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 1913",
 				"line": "La voiture de James Bond.",
 				"quip": "Team Aston Martin : tu commandes ton jus d’orange « au shaker, pas à la cuillère ».",
-				"giphyIds": [],
+				"giphyIds": ["6f1MiVaVqfJcNJRHR4"],
 				"giphyQuery": "Aston Martin"
 			},
 			"bothQuip": "Les deux. Une Porsche pour la semaine, une Aston pour sauver le monde le week-end.",
@@ -12878,7 +12880,7 @@ var rivalries_default = {
 				"origin": "Munich · 1916",
 				"line": "L’hélice, la propulsion, et le plaisir de conduire.",
 				"quip": "Team BMW : tu connais le plaisir de conduire. Le clignotant, un peu moins.",
-				"giphyIds": [],
+				"giphyIds": ["iFb3PmfIbpP4aRIAVI"],
 				"giphyQuery": "BMW"
 			},
 			"b": {
@@ -12886,7 +12888,7 @@ var rivalries_default = {
 				"origin": "Stuttgart · 1926",
 				"line": "L’étoile à trois branches, et des taxis increvables.",
 				"quip": "Team Mercedes : le taxi à Berlin, la voiture du mariage, et ta retraite rêvée.",
-				"giphyIds": [],
+				"giphyIds": ["oCG16CG2DDpVVWaLtc"],
 				"giphyQuery": "Mercedes Benz"
 			},
 			"bothQuip": "Les deux. Allemandes, propulsion, et des débats interminables au Salon de l’auto.",
@@ -12900,7 +12902,7 @@ var rivalries_default = {
 				"origin": "Ingolstadt · 1909",
 				"line": "Quatre anneaux, et la transmission quattro.",
 				"quip": "Team Audi : tu passes la neige en quattro, en doublant ceux qui posent leurs chaînes.",
-				"giphyIds": [],
+				"giphyIds": ["ztIdTWzwm6pEMLmsOL"],
 				"giphyQuery": "Audi quattro"
 			},
 			"b": {
@@ -12908,7 +12910,7 @@ var rivalries_default = {
 				"origin": "Göteborg · 1927",
 				"line": "La sécurité avant tout, et des breaks rectangulaires.",
 				"quip": "Team Volvo : tu as choisi ta voiture sur ses crash-tests. Et tu les as tous lus.",
-				"giphyIds": [],
+				"giphyIds": ["2RJNmmX2OXHzi"],
 				"giphyQuery": "Volvo"
 			},
 			"bothQuip": "Les deux. Un break Audi pour aller vite, un break Volvo pour arriver en un seul morceau.",
@@ -12922,7 +12924,7 @@ var rivalries_default = {
 				"origin": "Californie · 2003",
 				"line": "Électrique, et des mises à jour à distance.",
 				"quip": "Team Tesla : ta voiture a reçu une mise à jour cette nuit. Toi, toujours pas.",
-				"giphyIds": [],
+				"giphyIds": ["21hqffVJc7zAyOUijl"],
 				"giphyQuery": "Tesla"
 			},
 			"b": {
@@ -12930,7 +12932,7 @@ var rivalries_default = {
 				"origin": "Japon · 1937",
 				"line": "La Prius, et des voitures qui ne tombent jamais en panne.",
 				"quip": "Team Toyota : ta Yaris a 20 ans, n’a jamais vu un garagiste, et ne compte pas commencer.",
-				"giphyIds": [],
+				"giphyIds": ["uZ7ujnSoXlt28"],
 				"giphyQuery": "Toyota"
 			},
 			"bothQuip": "Les deux. L’hybride pour aller loin, l’électrique pour impressionner les voisins.",
