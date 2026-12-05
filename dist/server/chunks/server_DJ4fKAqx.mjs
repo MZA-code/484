@@ -11031,7 +11031,8 @@ var rivalries_default = {
 				"line": "Le but en or de l’Euro 2000.",
 				"quip": "Team Trezeguet : le but en or. Tu cries encore en y repensant.",
 				"giphyIds": [],
-				"giphyQuery": "golden goal"
+				"giphyQuery": "golden goal",
+				"gifUrls": ["https://media.tenor.com/8wwO_Uuu6noAAAAC/les-yeux-dans-les-bleus-france98.gif"]
 			},
 			"bothQuip": "Les deux. L’attaque des Bleus des années 2000, ta fierté.",
 			"noneQuip": "Ni l’un ni l’autre. Les attaquants, tu leur préfères les défenseurs."
@@ -11045,7 +11046,8 @@ var rivalries_default = {
 				"line": "Un crâne embrassé avant chaque match.",
 				"quip": "Team Barthez : un crâne embrassé avant chaque match. Tu as tes porte-bonheur, toi aussi.",
 				"giphyIds": [],
-				"giphyQuery": "goalkeeper save"
+				"giphyQuery": "goalkeeper save",
+				"gifUrls": ["https://media.tenor.com/u11B-CJXAeYAAAAC/les-yeux-dans-les-bleus-vestiaire.gif"]
 			},
 			"b": {
 				"name": "Hugo Lloris",
@@ -11053,7 +11055,8 @@ var rivalries_default = {
 				"line": "Capitaine, et une Coupe du monde soulevée.",
 				"quip": "Team Lloris : capitaine, et une Coupe du monde soulevée. La classe tranquille.",
 				"giphyIds": [],
-				"giphyQuery": "goalkeeper trophy"
+				"giphyQuery": "goalkeeper trophy",
+				"gifUrls": ["https://media.tenor.com/Ld7DPwSHM5MAAAAC/hugo-lloris-world-champion.gif"]
 			},
 			"bothQuip": "Les deux. Les gardiens des Bleus, tu les respectes tous.",
 			"noneQuip": "Ni l’un ni l’autre. Les gardiens, on les oublie toujours. Pas toi, normalement."
@@ -11067,14 +11070,15 @@ var rivalries_default = {
 				"line": "Tout le pays devant la télé.",
 				"quip": "Team Coupe du monde : tous les quatre ans, tu deviens expert en foot.",
 				"giphyIds": [],
-				"giphyQuery": "World Cup trophy"
+				"giphyQuery": "World Cup trophy",
+				"gifUrls": ["https://media.tenor.com/dANBm9i7a2cAAAAC/equipe-de-france98-champion-du-monde.gif"]
 			},
 			"b": {
 				"name": "Ligue des champions",
 				"origin": "Le mardi soir",
 				"line": "L’hymne, les étoiles, et les grandes soirées.",
 				"quip": "Team Ligue des champions : l’hymne te donne des frissons le mardi soir.",
-				"giphyIds": [],
+				"giphyIds": ["Q5XFO91qpKSCRlH6u4"],
 				"giphyQuery": "Champions League"
 			},
 			"bothQuip": "Les deux. Ton calendrier est rempli de matchs.",
@@ -11088,7 +11092,7 @@ var rivalries_default = {
 				"origin": "La VAR",
 				"line": "La justice, après quatre minutes d’attente.",
 				"quip": "Team VAR : tu préfères attendre quatre minutes pour avoir raison. La justice d’abord.",
-				"giphyIds": [],
+				"giphyIds": ["3pZbeEkuUzDYUCyJGs"],
 				"giphyQuery": "VAR referee"
 			},
 			"b": {
@@ -11096,7 +11100,7 @@ var rivalries_default = {
 				"origin": "Le terrain",
 				"line": "Une décision immédiate, et des polémiques éternelles.",
 				"quip": "Team arbitre seul : les polémiques éternelles, c’est le sel du foot.",
-				"giphyIds": [],
+				"giphyIds": ["dWCppdMGp1L0APpHh2"],
 				"giphyQuery": "referee whistle"
 			},
 			"bothQuip": "Les deux. Tu râles contre la VAR et contre l’arbitre. Tu râles, en fait.",
@@ -11110,7 +11114,7 @@ var rivalries_default = {
 				"origin": "Brésil · 1956",
 				"line": "Trois Coupes du monde.",
 				"quip": "Team Pelé : trois Coupes du monde. Tu aimes les palmarès.",
-				"giphyIds": [],
+				"giphyIds": ["tn6spWDX9EhrWFAL46"],
 				"giphyQuery": "Pele"
 			},
 			"b": {
@@ -11118,7 +11122,7 @@ var rivalries_default = {
 				"origin": "Argentine · 1976",
 				"line": "La main de Dieu, puis le but du siècle.",
 				"quip": "Team Maradona : le but du siècle. Tu le revois les yeux fermés.",
-				"giphyIds": [],
+				"giphyIds": ["26Ff3LG9jN1BGFm4U"],
 				"giphyQuery": "Maradona"
 			},
 			"bothQuip": "Les deux. Les légendes du foot, tu les places au-dessus de tout.",
@@ -11132,7 +11136,7 @@ var rivalries_default = {
 				"origin": "Italie · 1996",
 				"line": "Le Docteur, neuf titres mondiaux.",
 				"quip": "Team Rossi : le Docteur, le jaune, et neuf titres. Ton héros à deux roues.",
-				"giphyIds": [],
+				"giphyIds": ["65VziYMfEj7QBdh1nq"],
 				"giphyQuery": "Valentino Rossi"
 			},
 			"b": {
@@ -11140,7 +11144,7 @@ var rivalries_default = {
 				"origin": "Espagne · 2008",
 				"line": "Le genou par terre, et le coude aussi.",
 				"quip": "Team Márquez : dans ta tête, tu poses le coude par terre dans chaque virage.",
-				"giphyIds": [],
+				"giphyIds": ["IXz9Rr9qGpkKwmW0D4"],
 				"giphyQuery": "Marc Marquez"
 			},
 			"bothQuip": "Les deux. Devant la moto à la télé, tu penches la tête dans les virages.",
@@ -11154,7 +11158,7 @@ var rivalries_default = {
 				"origin": "France · 2002",
 				"line": "Neuf titres de champion du monde des rallyes.",
 				"quip": "Team Loeb : neuf titres. Tu aimes les rois incontestés.",
-				"giphyIds": [],
+				"giphyIds": ["eDAA8fAC9gl8IbvB97"],
 				"giphyQuery": "Sebastien Loeb"
 			},
 			"b": {
@@ -11162,7 +11166,7 @@ var rivalries_default = {
 				"origin": "France · 2008",
 				"line": "L’autre Sébastien, tout aussi titré.",
 				"quip": "Team Ogier : l’autre Sébastien, tout aussi titré. Tu aimes les outsiders… qui gagnent tout.",
-				"giphyIds": [],
+				"giphyIds": ["wdtj6zLRDtvNmimuv4"],
 				"giphyQuery": "rally car"
 			},
 			"bothQuip": "Les deux Sébastien. La France du rallye, imbattable.",
@@ -11177,7 +11181,8 @@ var rivalries_default = {
 				"line": "La Seine, la pluie, et Céline Dion sur la tour Eiffel.",
 				"quip": "Team ouverture : la Seine, la pluie, et Céline Dion sur la tour Eiffel. Tu as pleuré.",
 				"giphyIds": [],
-				"giphyQuery": "Paris 2024 opening ceremony"
+				"giphyQuery": "Paris 2024 opening ceremony",
+				"gifUrls": ["https://media.tenor.com/2fqgXYv661cAAAAC/aya-nakamura-jo.gif"]
 			},
 			"b": {
 				"name": "Cérémonie de clôture",
@@ -11185,7 +11190,8 @@ var rivalries_default = {
 				"line": "Tom Cruise, une moto, et le drapeau pour Los Angeles.",
 				"quip": "Team clôture : Tom Cruise et sa moto, tu les as regardés trois fois.",
 				"giphyIds": [],
-				"giphyQuery": "Tom Cruise"
+				"giphyQuery": "Tom Cruise",
+				"gifUrls": ["https://media.tenor.com/yTa5QwaKYH0AAAAC/paris-2024-jeux-paralympiques.gif"]
 			},
 			"bothQuip": "Les deux. L’été 2024, ton plus bel été de téléspectateur.",
 			"noneQuip": "Ni l’une ni l’autre. Les cérémonies, tu préfères les épreuves."
@@ -11198,7 +11204,7 @@ var rivalries_default = {
 				"origin": "Le vestiaire",
 				"line": "On gagne ensemble, on perd ensemble.",
 				"quip": "Team sport d’équipe : on gagne ensemble, on perd ensemble. Et on mange ensemble après.",
-				"giphyIds": [],
+				"giphyIds": ["100PgquHm9j3sQ"],
 				"giphyQuery": "team celebration"
 			},
 			"b": {
@@ -11206,7 +11212,7 @@ var rivalries_default = {
 				"origin": "Toi contre toi",
 				"line": "Toute la gloire, et toute la pression.",
 				"quip": "Team sport individuel : toute la gloire pour toi. Et toute la pression aussi.",
-				"giphyIds": [],
+				"giphyIds": ["yCdmeyPCU2b1C"],
 				"giphyQuery": "solo athlete"
 			},
 			"bothQuip": "Les deux. Tu sais jouer collectif, et briller en solo.",
@@ -11220,7 +11226,7 @@ var rivalries_default = {
 				"origin": "Le pub",
 				"line": "Viser le triple 20, toucher le mur.",
 				"quip": "Team fléchettes : tu vises le triple 20, tu touches le mur. Ça arrive.",
-				"giphyIds": [],
+				"giphyIds": ["7CaD8QiTqveXS"],
 				"giphyQuery": "darts"
 			},
 			"b": {
@@ -11228,7 +11234,7 @@ var rivalries_default = {
 				"origin": "Le bar",
 				"line": "De la craie, des angles, et un peu de frime.",
 				"quip": "Team billard : tu mets de la craie avec un air très sérieux. Puis tu rates.",
-				"giphyIds": [],
+				"giphyIds": ["10gaP8EGjglq0w"],
 				"giphyQuery": "billiards"
 			},
 			"bothQuip": "Les deux. Le pub et le bar, tes terrains de sport.",
@@ -11242,7 +11248,7 @@ var rivalries_default = {
 				"origin": "Le café",
 				"line": "Interdit de faire tourner les barres.",
 				"quip": "Team baby-foot : tu fais tourner les barres. Ne mens pas, on t’a vu.",
-				"giphyIds": [],
+				"giphyIds": ["5QI7CKel8sriNY2WE7"],
 				"giphyQuery": "foosball"
 			},
 			"b": {
@@ -11250,7 +11256,7 @@ var rivalries_default = {
 				"origin": "Le garage",
 				"line": "Une raquette, une balle, et la table pliante.",
 				"quip": "Team ping-pong : la table pliante du garage a vu tes plus grands matchs.",
-				"giphyIds": [],
+				"giphyIds": ["ECwTCTrHPVqKI"],
 				"giphyQuery": "ping pong"
 			},
 			"bothQuip": "Les deux. La salle de pause du travail est ton stade.",
@@ -11264,7 +11270,7 @@ var rivalries_default = {
 				"origin": "Le foot",
 				"line": "Deux étoiles sur le maillot.",
 				"quip": "Team Bleus : deux étoiles sur le maillot, et toi devant la télé.",
-				"giphyIds": [],
+				"giphyIds": ["zCkIGacmDpn9nQd1cw"],
 				"giphyQuery": "France football team"
 			},
 			"b": {
@@ -11272,7 +11278,7 @@ var rivalries_default = {
 				"origin": "Le rugby",
 				"line": "Le coq, la Marseillaise, et le Tournoi des Six Nations.",
 				"quip": "Team XV de France : tu chantes la Marseillaise la main sur le cœur, les larmes aux yeux.",
-				"giphyIds": [],
+				"giphyIds": ["reKoKNEqzn596"],
 				"giphyQuery": "France rugby"
 			},
 			"bothQuip": "Les deux. Le bleu, c’est ta couleur. Quel que soit le ballon.",
@@ -11286,7 +11292,7 @@ var rivalries_default = {
 				"origin": "Toulouse · 2014",
 				"line": "Le meilleur joueur du monde, à quinze et à sept.",
 				"quip": "Team Dupont : le meilleur du monde, à quinze et à sept. Tu aimes la perfection.",
-				"giphyIds": [],
+				"giphyIds": ["Q3eSTql9Bq0PjJ19JV"],
 				"giphyQuery": "Antoine Dupont"
 			},
 			"b": {
@@ -11295,7 +11301,8 @@ var rivalries_default = {
 				"line": "La barbe, les cheveux, et les plaquages.",
 				"quip": "Team Chabal : la barbe, les cheveux, et les plaquages. Ton style du dimanche.",
 				"giphyIds": [],
-				"giphyQuery": "rugby player beard"
+				"giphyQuery": "rugby player beard",
+				"gifUrls": ["https://media.tenor.com/NkZbCKHTDBIAAAAC/non-we.gif"]
 			},
 			"bothQuip": "Les deux. Le rugby français, de l’ancienne à la nouvelle école.",
 			"noneQuip": "Ni l’un ni l’autre. Le rugby, tu ne comprends pas toutes les règles. Personne ne les comprend."
@@ -11308,7 +11315,7 @@ var rivalries_default = {
 				"origin": "L’échiquier",
 				"line": "Soixante-quatre cases et des heures de réflexion.",
 				"quip": "Team échecs : tu réfléchis quatre coups à l’avance. Même pour choisir un yaourt.",
-				"giphyIds": [],
+				"giphyIds": ["32dfpYx8kBX1bXSEu8"],
 				"giphyQuery": "chess"
 			},
 			"b": {
@@ -11316,7 +11323,7 @@ var rivalries_default = {
 				"origin": "La table verte",
 				"line": "Des cartes, des jetons, et une tête impassible.",
 				"quip": "Team poker : ton visage ne trahit rien. Même là, en lisant ça.",
-				"giphyIds": [],
+				"giphyIds": ["xT9DPlAUKTl1GeZjC8"],
 				"giphyQuery": "poker face"
 			},
 			"bothQuip": "Les deux. Stratégie et bluff, ton cocktail préféré.",
@@ -11330,7 +11337,7 @@ var rivalries_default = {
 				"origin": "Norvège · 2004",
 				"line": "Champion du monde, et numéro un depuis une éternité.",
 				"quip": "Team Carlsen : numéro un depuis une éternité. Tu aimes les longs règnes.",
-				"giphyIds": [],
+				"giphyIds": ["QB0HI2mhX4C232Q1XJ"],
 				"giphyQuery": "Magnus Carlsen"
 			},
 			"b": {
@@ -11338,7 +11345,7 @@ var rivalries_default = {
 				"origin": "Russie · 1985",
 				"line": "Le champion qui a affronté Deep Blue.",
 				"quip": "Team Kasparov : il a affronté une machine. Toi aussi, chaque matin, avec ta box Internet.",
-				"giphyIds": [],
+				"giphyIds": ["hLfjy1CCwStziStfmd"],
 				"giphyQuery": "chess grandmaster"
 			},
 			"bothQuip": "Les deux. Les génies des échecs, tu les admires sans comprendre leurs coups.",
@@ -11352,7 +11359,7 @@ var rivalries_default = {
 				"origin": "La falaise",
 				"line": "Les doigts dans la magnésie, la tête dans le vide.",
 				"quip": "Team escalade : de la magnésie plein les doigts, la tête dans le vide. Tu adores.",
-				"giphyIds": [],
+				"giphyIds": ["AQAmaajPiNbk4"],
 				"giphyQuery": "rock climbing"
 			},
 			"b": {
@@ -11360,7 +11367,7 @@ var rivalries_default = {
 				"origin": "Le sentier",
 				"line": "Un sac, des chaussures, et un sandwich au sommet.",
 				"quip": "Team randonnée : le sandwich au sommet, c’est la seule raison de monter. Et c’est une bonne raison.",
-				"giphyIds": [],
+				"giphyIds": ["cTb1GjhxgQCdH2WhHg"],
 				"giphyQuery": "hiking"
 			},
 			"bothQuip": "Les deux. La montagne, tu la grimpes et tu la marches.",
@@ -11374,7 +11381,7 @@ var rivalries_default = {
 				"origin": "42,195 km",
 				"line": "Des ampoules, et une médaille.",
 				"quip": "Team marathon : 42,195 km. Et tu en parles encore, des années après.",
-				"giphyIds": [],
+				"giphyIds": ["1TBjO30vdtEyEOoGKS"],
 				"giphyQuery": "marathon finish"
 			},
 			"b": {
@@ -11382,7 +11389,7 @@ var rivalries_default = {
 				"origin": "21,1 km",
 				"line": "La moitié de la souffrance.",
 				"quip": "Team semi-marathon : la moitié de la souffrance, une médaille entière. Malin.",
-				"giphyIds": [],
+				"giphyIds": ["BDagLpxFIm3SM"],
 				"giphyQuery": "running race"
 			},
 			"bothQuip": "Les deux. Tu cours beaucoup. On est fier de toi.",
@@ -11396,7 +11403,7 @@ var rivalries_default = {
 				"origin": "Le canapé",
 				"line": "Expert en tactique, sans se lever.",
 				"quip": "Team sport à la télé : expert en tactique, sans jamais quitter le canapé.",
-				"giphyIds": [],
+				"giphyIds": ["tAngvOEDHsSSIGxiu3"],
 				"giphyQuery": "armchair coach"
 			},
 			"b": {
@@ -11404,7 +11411,7 @@ var rivalries_default = {
 				"origin": "Le terrain",
 				"line": "Moins d’opinions, plus de courbatures.",
 				"quip": "Team sport en vrai : moins d’opinions, plus de courbatures. Respect.",
-				"giphyIds": [],
+				"giphyIds": ["9x30lvmJyFKZhNCFe5"],
 				"giphyQuery": "sore muscles"
 			},
 			"bothQuip": "Les deux. Tu fais du sport, puis tu le regardes. L’équilibre.",
@@ -11418,7 +11425,7 @@ var rivalries_default = {
 				"origin": "Le ring",
 				"line": "Des gants, des rounds, et un protège-dents.",
 				"quip": "Team boxe : tu as un protège-dents dans un tiroir. Au cas où.",
-				"giphyIds": [],
+				"giphyIds": ["GWjUw6yjJcGME"],
 				"giphyQuery": "boxing"
 			},
 			"b": {
@@ -11426,7 +11433,7 @@ var rivalries_default = {
 				"origin": "Le tatami",
 				"line": "Un kimono, une ceinture, et des chutes maîtrisées.",
 				"quip": "Team judo : tu sais tomber sans te faire mal. Très utile sur le verglas.",
-				"giphyIds": [],
+				"giphyIds": ["zfc7EvHUeKoR5J6aSA"],
 				"giphyQuery": "judo"
 			},
 			"bothQuip": "Les deux. Les sports de combat, tu les respectes. Et tu les évites.",
@@ -11440,7 +11447,7 @@ var rivalries_default = {
 				"origin": "Le Tour de France",
 				"line": "Deux cents kilomètres par jour, à quarante à l’heure.",
 				"quip": "Team peloton : deux cents kilomètres par jour. Toi, tu admires depuis le canapé.",
-				"giphyIds": [],
+				"giphyIds": ["2w6Nwbr5RFA800e9KX"],
 				"giphyQuery": "peloton"
 			},
 			"b": {
@@ -11448,7 +11455,7 @@ var rivalries_default = {
 				"origin": "La campagne",
 				"line": "Vingt kilomètres, et une pause à la boulangerie.",
 				"quip": "Team vélo du dimanche : vingt kilomètres et une pause à la boulangerie. La vraie raison du vélo.",
-				"giphyIds": [],
+				"giphyIds": ["HOsWJaTFf0PzG"],
 				"giphyQuery": "sunday bike ride"
 			},
 			"bothQuip": "Les deux. Tu regardes le Tour, puis tu sors ton vélo. Pour aller à la boulangerie.",
@@ -11462,7 +11469,7 @@ var rivalries_default = {
 				"origin": "La cage",
 				"line": "Tout le monde t’oublie, sauf quand tu rates.",
 				"quip": "Team gardien : tout le monde t’oublie, sauf quand tu rates. Courage.",
-				"giphyIds": [],
+				"giphyIds": ["z814KHJuoNck0"],
 				"giphyQuery": "goalkeeper"
 			},
 			"b": {
@@ -11470,7 +11477,7 @@ var rivalries_default = {
 				"origin": "La surface",
 				"line": "Tout le monde t’aime, surtout quand tu marques.",
 				"quip": "Team attaquant : tout le monde t’aime, surtout quand tu marques. Et tu marques.",
-				"giphyIds": [],
+				"giphyIds": ["am7KaB8eqp1w1sJo6g"],
 				"giphyQuery": "striker goal celebration"
 			},
 			"bothQuip": "Les deux. Marquer et arrêter les tirs : tu veux tout faire, comme d’habitude.",
@@ -11484,7 +11491,7 @@ var rivalries_default = {
 				"origin": "États-Unis · 1926",
 				"line": "Du basket, et des tours de magie avec le ballon.",
 				"quip": "Team Globetrotters : tu fais tourner un ballon sur ton doigt. Ou une assiette.",
-				"giphyIds": [],
+				"giphyIds": ["1qdfUHwZFHA5QpeEAs"],
 				"giphyQuery": "Harlem Globetrotters"
 			},
 			"b": {
@@ -11492,7 +11499,7 @@ var rivalries_default = {
 				"origin": "États-Unis · 1952",
 				"line": "L’équipe qui perd tous ses matchs depuis des décennies.",
 				"quip": "Team Washington Generals : tu perds tous tes matchs depuis des années, et tu reviens quand même. Admirable.",
-				"giphyIds": [],
+				"giphyIds": ["1qdfUHwZFHA5QpeEAs"],
 				"giphyQuery": "losing team"
 			},
 			"bothQuip": "Les deux. Les gagnants et les perdants, tu les aimes tous.",
@@ -11506,7 +11513,7 @@ var rivalries_default = {
 				"origin": "Le stade",
 				"line": "Tout le stade se lève, puis se rassoit.",
 				"quip": "Team ola : tu te lèves, tu te rassois, et tu adores ça. Même au cinéma.",
-				"giphyIds": [],
+				"giphyIds": ["dUHk6kDsj4JK5e6yox"],
 				"giphyQuery": "stadium wave"
 			},
 			"b": {
@@ -11514,7 +11521,7 @@ var rivalries_default = {
 				"origin": "L’Islande · 2016",
 				"line": "Un « hou ! », un clap, et l’Euro 2016.",
 				"quip": "Team clapping viking : un « hou ! », un clap, et toute la tribune avec toi.",
-				"giphyIds": [],
+				"giphyIds": ["kBOC36K1DFcpD4qGWE"],
 				"giphyQuery": "Iceland thunderclap"
 			},
 			"bothQuip": "Les deux. Dans un stade, tu animes toute la tribune.",
@@ -11529,7 +11536,7 @@ var rivalries_default = {
 				"origin": "Les vrais supporters",
 				"line": "L’avant-dernier défenseur, le ballon, le moment de la passe. Facile.",
 				"quip": "Team je comprends : tu as expliqué le hors-jeu avec des salières à table. Personne n’a suivi.",
-				"giphyIds": [],
+				"giphyIds": ["3pZbeEkuUzDYUCyJGs"],
 				"giphyQuery": "referee flag"
 			},
 			"b": {
@@ -11537,7 +11544,7 @@ var rivalries_default = {
 				"origin": "Le reste du monde",
 				"line": "On hoche la tête, et on dit « ah oui, clairement ».",
 				"quip": "Team je fais semblant : tu cries « hors-jeu ! » au hasard. Tu as raison une fois sur deux.",
-				"giphyIds": [],
+				"giphyIds": ["Fh79jxFnwpHTZnyi84"],
 				"giphyQuery": "confused"
 			},
 			"bothQuip": "Les deux. Tu comprends à moitié, et tu fais semblant pour l’autre moitié.",
@@ -11551,7 +11558,7 @@ var rivalries_default = {
 				"origin": "Les écouteurs",
 				"line": "Une playlist motivante, et le rythme dans les jambes.",
 				"quip": "Team musique : ta playlist de course s’appelle « Rocky ». Ou presque.",
-				"giphyIds": [],
+				"giphyIds": ["OM7wK6cjDalcvdM4bj"],
 				"giphyQuery": "running headphones"
 			},
 			"b": {
@@ -11559,7 +11566,7 @@ var rivalries_default = {
 				"origin": "Le silence",
 				"line": "Ta respiration, tes pas, et tes pensées.",
 				"quip": "Team sans musique : tu cours avec tes pensées. Elles vont plus vite que toi.",
-				"giphyIds": [],
+				"giphyIds": ["7kn27lnYSAE9O"],
 				"giphyQuery": "running"
 			},
 			"bothQuip": "Les deux. La musique pour démarrer, le silence pour finir.",
@@ -11573,7 +11580,7 @@ var rivalries_default = {
 				"origin": "Le bord du terrain",
 				"line": "Dix minutes d’étirements, et des muscles prêts.",
 				"quip": "Team échauffement : tu t’étires dix minutes avant de courir trois minutes. Prudence.",
-				"giphyIds": [],
+				"giphyIds": ["xUNd9Ljg37yeVcCHyE"],
 				"giphyQuery": "stretching"
 			},
 			"b": {
@@ -11581,7 +11588,7 @@ var rivalries_default = {
 				"origin": "Le terrain",
 				"line": "Pas le temps. On commence, on verra bien.",
 				"quip": "Team direct : pas d’échauffement, et une petite douleur à la cuisse. Tous les dimanches.",
-				"giphyIds": [],
+				"giphyIds": ["111GaZJtUrzC4o"],
 				"giphyQuery": "sprint"
 			},
 			"bothQuip": "Les deux. Tu t’échauffes après t’être fait mal. L’ordre est inversé, mais l’idée est là.",
@@ -11595,7 +11602,7 @@ var rivalries_default = {
 				"origin": "6 h, avant le travail",
 				"line": "Réveil aux aurores, et une journée qui commence en héros.",
 				"quip": "Team matin : tu as fait ton sport avant que les autres soient réveillés. Et tu le leur dis.",
-				"giphyIds": [],
+				"giphyIds": ["dvmNZRNCMiVi4swhxN"],
 				"giphyQuery": "morning workout"
 			},
 			"b": {
@@ -11603,7 +11610,7 @@ var rivalries_default = {
 				"origin": "Après le travail",
 				"line": "Pour évacuer la journée, et dormir comme un bébé.",
 				"quip": "Team soir : tu évacues ta journée de travail à coups de baskets. Ton chef ne sait pas ce qu’il te doit.",
-				"giphyIds": [],
+				"giphyIds": ["v7498ObY2GsqQ"],
 				"giphyQuery": "evening workout"
 			},
 			"bothQuip": "Les deux, matin et soir ? Tu nous fatigues rien qu’à te lire.",
@@ -11618,7 +11625,7 @@ var rivalries_default = {
 				"origin": "Depuis toujours",
 				"line": "Dans la victoire comme dans la défaite. Surtout la défaite.",
 				"quip": "Team fidèle : ton club perd depuis dix ans, et tu as encore ton écharpe. Respect.",
-				"giphyIds": [],
+				"giphyIds": ["bS6awDTWVIdkrTB0M9"],
 				"giphyQuery": "loyal fan"
 			},
 			"b": {
@@ -11626,7 +11633,7 @@ var rivalries_default = {
 				"origin": "Selon la saison",
 				"line": "Un maillot différent chaque année.",
 				"quip": "Team celui qui gagne : cinq maillots de cinq clubs différents. Toujours dans le bon camp.",
-				"giphyIds": [],
+				"giphyIds": ["drVgFswZcqwIIbDkvr"],
 				"giphyQuery": "bandwagon"
 			},
 			"bothQuip": "Les deux. Ton club dans le cœur, et un autre en secours pour les finales.",
@@ -11640,7 +11647,7 @@ var rivalries_default = {
 				"origin": "Le club, depuis peu",
 				"line": "Des murs, une raquette pleine, et tout le monde s’y met.",
 				"quip": "Team padel : tu as commencé l’an dernier, et tu en parles comme d’une religion.",
-				"giphyIds": [],
+				"giphyIds": ["jBhfumgH1zvkwdr07F"],
 				"giphyQuery": "padel"
 			},
 			"b": {
@@ -11648,7 +11655,7 @@ var rivalries_default = {
 				"origin": "Le club, depuis toujours",
 				"line": "Quatre murs, une balle qui file, et beaucoup de sueur.",
 				"quip": "Team squash : tu jouais entre quatre murs bien avant que ce soit à la mode.",
-				"giphyIds": [],
+				"giphyIds": ["WOB1vJQE4DqaQLfWgg"],
 				"giphyQuery": "squash"
 			},
 			"bothQuip": "Les deux. Les raquettes entre quatre murs, c’est ton truc.",
@@ -11663,7 +11670,7 @@ var rivalries_default = {
 				"origin": "Le leader du Tour",
 				"line": "Le premier du classement, et la gloire.",
 				"quip": "Team maillot jaune : tu vises la première place. Même au Monopoly. Surtout au Monopoly.",
-				"giphyIds": [],
+				"giphyIds": ["2n59ktXmSkujHHkkzN"],
 				"giphyQuery": "yellow jersey"
 			},
 			"b": {
@@ -11672,7 +11679,8 @@ var rivalries_default = {
 				"line": "Les cols, les lacets, et un style inimitable.",
 				"quip": "Team maillot à pois : tu préfères les montées. Et les pois rouges.",
 				"giphyIds": [],
-				"giphyQuery": "polka dot"
+				"giphyQuery": "polka dot",
+				"gifUrls": ["https://media.tenor.com/o0sCm1_Ne-sAAAAC/ide-schelling-cycling.gif"]
 			},
 			"bothQuip": "Les deux. Leader et grimpeur : tu veux tout.",
 			"noneQuip": "Ni l’un ni l’autre. Team maillot vert, le sprinteur."
@@ -11686,7 +11694,7 @@ var rivalries_default = {
 				"origin": "Le match continue",
 				"line": "Trente minutes de plus, et des crampes partout.",
 				"quip": "Team prolongations : tu aimes que ça dure. Même quand tes nerfs lâchent.",
-				"giphyIds": [],
+				"giphyIds": ["qY6jdCdxf8rF017t5d"],
 				"giphyQuery": "extra time"
 			},
 			"b": {
@@ -11694,7 +11702,7 @@ var rivalries_default = {
 				"origin": "La loterie",
 				"line": "Un face-à-face, et le cœur qui s’arrête.",
 				"quip": "Team tirs au but : tu regardes les penalties entre tes doigts. Et tu cries à chaque fois.",
-				"giphyIds": [],
+				"giphyIds": ["3HGcGXfiA2GWqtmIxR"],
 				"giphyQuery": "penalty shootout"
 			},
 			"bothQuip": "Les deux. Prolongations puis tirs au but : ton cœur ne s’en remet jamais.",
@@ -11708,7 +11716,7 @@ var rivalries_default = {
 				"origin": "Le visage",
 				"line": "Trois semaines de patience et un peigne.",
 				"quip": "Team barbe : tu la caresses en réfléchissant. Ou tu aimerais en avoir une pour le faire.",
-				"giphyIds": [],
+				"giphyIds": ["14vxcRZWhmBWJq"],
 				"giphyQuery": "beard"
 			},
 			"b": {
@@ -11716,7 +11724,7 @@ var rivalries_default = {
 				"origin": "La salle de bains",
 				"line": "Lisse, net, et sans miettes de pain.",
 				"quip": "Team rasé de près : lisse, net, et zéro miette de croissant coincée.",
-				"giphyIds": [],
+				"giphyIds": ["kZKO5XTIhlOaCOMAss"],
 				"giphyQuery": "shaving"
 			},
 			"bothQuip": "Les deux. Barbe en hiver, rasé en été. Les saisons, c’est important.",
@@ -11730,7 +11738,7 @@ var rivalries_default = {
 				"origin": "Colorado · 2002",
 				"line": "Moches, confortables, et parfaitement assumées.",
 				"quip": "Team Crocs : moches, confortables, et tu as mis les petits badges. Assume.",
-				"giphyIds": [],
+				"giphyIds": ["HCz3crCbSxGozTrYN9"],
 				"giphyQuery": "Crocs shoes"
 			},
 			"b": {
@@ -11738,7 +11746,7 @@ var rivalries_default = {
 				"origin": "Allemagne · 1774",
 				"line": "Des sandales orthopédiques, devenues cool.",
 				"quip": "Team Birkenstock : des sandales orthopédiques, et un air très cool. Le miracle.",
-				"giphyIds": [],
+				"giphyIds": ["dpU0Aj0OyCz8HdoRWo"],
 				"giphyQuery": "Birkenstock"
 			},
 			"bothQuip": "Les deux. Ton confort passe avant tout. Même avant ta dignité.",
@@ -11752,7 +11760,7 @@ var rivalries_default = {
 				"origin": "Le canapé",
 				"line": "Confortable, élastique, et sans jugement.",
 				"quip": "Team jogging : confortable, élastique, et sans jugement. Même pour aller dîner.",
-				"giphyIds": [],
+				"giphyIds": ["26yxPYfr3flgGKVhe"],
 				"giphyQuery": "sweatpants"
 			},
 			"b": {
@@ -11760,7 +11768,7 @@ var rivalries_default = {
 				"origin": "La garde-robe",
 				"line": "Il va avec tout, sauf avec un deuxième jean.",
 				"quip": "Team jean : il va avec tout. Sauf avec un deuxième jean.",
-				"giphyIds": [],
+				"giphyIds": ["rrnrVJ6SLR6Xm"],
 				"giphyQuery": "denim jeans"
 			},
 			"bothQuip": "Les deux. Le jean dehors, le jogging trois secondes après avoir passé la porte.",
@@ -11775,7 +11783,7 @@ var rivalries_default = {
 				"origin": "Les audacieux",
 				"line": "Des chaussettes, et des sandales. Le confort avant tout.",
 				"quip": "Team pour : le confort avant tout. Le regard des autres, tu t’en fiches.",
-				"giphyIds": [],
+				"giphyIds": ["dw9GKYN5PxIoPcKpr7"],
 				"giphyQuery": "socks and sandals"
 			},
 			"b": {
@@ -11783,7 +11791,7 @@ var rivalries_default = {
 				"origin": "Les gardiens du style",
 				"line": "Il y a des règles. Celle-ci en est une.",
 				"quip": "Team contre : il y a des règles. Celle-ci est sacrée.",
-				"giphyIds": [],
+				"giphyIds": ["xTiTnkTIE0ioXhWcko"],
 				"giphyQuery": "fashion police"
 			},
 			"bothQuip": "Les deux. Chaussettes et sandales chez toi, jamais dehors. Un compromis.",
@@ -11797,7 +11805,7 @@ var rivalries_default = {
 				"origin": "La crinière",
 				"line": "Libres, au vent, et dans la soupe.",
 				"quip": "Team cheveux longs : libres, au vent, et dans la soupe. Régulièrement.",
-				"giphyIds": [],
+				"giphyIds": ["l41lGEr4EsOSY676w"],
 				"giphyQuery": "long hair flip"
 			},
 			"b": {
@@ -11805,7 +11813,7 @@ var rivalries_default = {
 				"origin": "Le coiffeur",
 				"line": "Trois minutes de séchage, et c’est réglé.",
 				"quip": "Team cheveux courts : trois minutes de séchage. Le reste du temps, tu vis.",
-				"giphyIds": [],
+				"giphyIds": ["c58XNjQJk87uCZyzen"],
 				"giphyQuery": "short haircut"
 			},
 			"bothQuip": "Les deux. Tu changes de coupe à chaque crise existentielle.",
@@ -11819,7 +11827,7 @@ var rivalries_default = {
 				"origin": "Le nez",
 				"line": "On voit bien, sauf quand il pleut.",
 				"quip": "Team lunettes : tu vois bien, sauf quand il pleut. Et quand tu ouvres le four.",
-				"giphyIds": [],
+				"giphyIds": ["5geS15GQH4rmM"],
 				"giphyQuery": "glasses"
 			},
 			"b": {
@@ -11827,7 +11835,7 @@ var rivalries_default = {
 				"origin": "Les yeux",
 				"line": "On voit bien, et on les cherche sur le lavabo.",
 				"quip": "Team lentilles : tu as déjà cherché une lentille sur le lavabo. Pendant vingt minutes.",
-				"giphyIds": [],
+				"giphyIds": ["AWQtUOGmuC1Dq"],
 				"giphyQuery": "contact lenses"
 			},
 			"bothQuip": "Les deux. Les lentilles le jour, les lunettes le soir. Tes yeux ont deux vies.",
@@ -11841,7 +11849,7 @@ var rivalries_default = {
 				"origin": "Les pieds",
 				"line": "Confort absolu, pour toutes les occasions.",
 				"quip": "Team baskets : confort absolu, même aux mariages. Surtout aux mariages.",
-				"giphyIds": [],
+				"giphyIds": ["48MM7VisgkKmk"],
 				"giphyQuery": "sneakers"
 			},
 			"b": {
@@ -11849,7 +11857,7 @@ var rivalries_default = {
 				"origin": "Les pieds, le lundi",
 				"line": "Élégantes, et des ampoules en prime.",
 				"quip": "Team chaussures de ville : élégantes, et des ampoules en prime. La beauté a un prix.",
-				"giphyIds": [],
+				"giphyIds": ["pwol73oiXbGFnxrZvq"],
 				"giphyQuery": "dress shoes"
 			},
 			"bothQuip": "Les deux. Les chaussures de ville aux pieds, les baskets dans le sac. Jusqu’à 22 h.",
@@ -11863,7 +11871,7 @@ var rivalries_default = {
 				"origin": "Le bureau",
 				"line": "Sérieux, cravaté, et un peu serré.",
 				"quip": "Team costume : sérieux, cravaté, un peu serré. Mais tu as l’air de tout savoir.",
-				"giphyIds": [],
+				"giphyIds": ["ZbekHqvSa91633c6u1"],
 				"giphyQuery": "business suit"
 			},
 			"b": {
@@ -11871,7 +11879,7 @@ var rivalries_default = {
 				"origin": "Le bureau aussi",
 				"line": "Un sweat, et des idées.",
 				"quip": "Team décontracté : un sweat, et des idées. Les meilleures idées viennent en sweat.",
-				"giphyIds": [],
+				"giphyIds": ["14cAzyjGR8rmHS"],
 				"giphyQuery": "casual friday"
 			},
 			"bothQuip": "Les deux. Le costume en haut pour la visio, le jogging en bas.",
@@ -11886,7 +11894,7 @@ var rivalries_default = {
 				"origin": "La chambre",
 				"line": "Un vrai pyjama, assorti, et repassé.",
 				"quip": "Team pyjama : assorti, repassé. Tu dors comme dans un catalogue.",
-				"giphyIds": [],
+				"giphyIds": ["L3gHm3v6VqgDe"],
 				"giphyQuery": "pajamas"
 			},
 			"b": {
@@ -11895,7 +11903,8 @@ var rivalries_default = {
 				"line": "Un vieux t-shirt de concert, trois tailles trop grand.",
 				"quip": "Team t-shirt XXL : un vieux t-shirt de concert, trois tailles trop grand. Le confort absolu.",
 				"giphyIds": [],
-				"giphyQuery": "oversized t-shirt"
+				"giphyQuery": "oversized t-shirt",
+				"gifUrls": ["https://media.tenor.com/YoW2pzpg7lMAAAAC/druski-dance-gansta-dance.gif"]
 			},
 			"bothQuip": "Les deux. Pyjama l’hiver, t-shirt l’été. La sagesse des saisons.",
 			"noneQuip": "Ni l’un ni l’autre. On ne posera pas plus de questions."
@@ -11908,7 +11917,7 @@ var rivalries_default = {
 				"origin": "La lèvre du haut",
 				"line": "Un accessoire, et un caractère.",
 				"quip": "Team moustache : un accessoire, et un caractère. Tu la lisses en réfléchissant.",
-				"giphyIds": [],
+				"giphyIds": ["cbe5PQWW4vol2"],
 				"giphyQuery": "mustache"
 			},
 			"b": {
@@ -11916,7 +11925,7 @@ var rivalries_default = {
 				"origin": "Le menton",
 				"line": "Une petite touche, juste en bas.",
 				"quip": "Team bouc : une petite touche au menton. Le minimum syndical.",
-				"giphyIds": [],
+				"giphyIds": ["lqAF4nHxpTYZn9XN6Q"],
 				"giphyQuery": "goatee"
 			},
 			"bothQuip": "Les deux. Moustache et bouc : le combo des mousquetaires.",
@@ -11930,7 +11939,7 @@ var rivalries_default = {
 				"origin": "La peau",
 				"line": "Une histoire gravée pour toujours.",
 				"quip": "Team tatouage : chaque dessin a une histoire. Même celui que tu regrettes un peu.",
-				"giphyIds": [],
+				"giphyIds": ["nNX3JmdgFnjCoc9ToV"],
 				"giphyQuery": "tattoo"
 			},
 			"b": {
@@ -11938,7 +11947,7 @@ var rivalries_default = {
 				"origin": "La peau aussi",
 				"line": "Une toile vierge, et aucun regret.",
 				"quip": "Team peau nature : une toile vierge, et aucun regret. Jamais.",
-				"giphyIds": [],
+				"giphyIds": ["v0ggJpnz8SbHJS9RDl"],
 				"giphyQuery": "clean skin"
 			},
 			"bothQuip": "Les deux. Un seul petit tatouage, bien caché. Ça compte à moitié.",
@@ -11952,7 +11961,7 @@ var rivalries_default = {
 				"origin": "La tête, en hiver",
 				"line": "Chaud, mais adieu le brushing.",
 				"quip": "Team bonnet : chaud, mais adieu le brushing. Tu as fait ton choix.",
-				"giphyIds": [],
+				"giphyIds": ["1yldusVtwRA9r9EUan"],
 				"giphyQuery": "beanie"
 			},
 			"b": {
@@ -11960,7 +11969,7 @@ var rivalries_default = {
 				"origin": "La tête, en été",
 				"line": "Protège du soleil, et des mauvais jours de cheveux.",
 				"quip": "Team casquette : elle cache les mauvais jours de cheveux. Et il y en a beaucoup.",
-				"giphyIds": [],
+				"giphyIds": ["YtFLJApER0HhNDYlEh"],
 				"giphyQuery": "cap"
 			},
 			"bothQuip": "Les deux. Le bonnet en hiver, la casquette en été. Tu ne sors jamais tête nue.",
@@ -11974,7 +11983,7 @@ var rivalries_default = {
 				"origin": "Le cou",
 				"line": "Trois tours, et on ne voit plus le menton.",
 				"quip": "Team écharpe : trois tours, et on ne voit plus ton menton. L’hiver est là.",
-				"giphyIds": [],
+				"giphyIds": ["8cryeowqTlIs0"],
 				"giphyQuery": "scarf"
 			},
 			"b": {
@@ -11982,7 +11991,7 @@ var rivalries_default = {
 				"origin": "Le cou aussi",
 				"line": "L’écharpe intégrée, version philosophe.",
 				"quip": "Team col roulé : l’écharpe intégrée, version philosophe. Tu as l’air profond.",
-				"giphyIds": [],
+				"giphyIds": ["OiGF1x09Tf3LLG4ruI"],
 				"giphyQuery": "turtleneck"
 			},
 			"bothQuip": "Les deux. Col roulé et écharpe : ton cou n’a jamais vu le soleil.",
@@ -11996,7 +12005,7 @@ var rivalries_default = {
 				"origin": "Le dos",
 				"line": "Les deux bretelles, la posture parfaite.",
 				"quip": "Team sac à dos : deux bretelles, la posture parfaite. Ton dos te remercie.",
-				"giphyIds": [],
+				"giphyIds": ["DQ8fT85PAQxwAMLOI9"],
 				"giphyQuery": "backpack"
 			},
 			"b": {
@@ -12005,7 +12014,8 @@ var rivalries_default = {
 				"line": "Une seule bretelle, et le style.",
 				"quip": "Team bandoulière : une seule bretelle, et le style. Ton épaule, un peu moins.",
 				"giphyIds": [],
-				"giphyQuery": "crossbody bag"
+				"giphyQuery": "crossbody bag",
+				"gifUrls": ["https://media.tenor.com/4lsm42sfO30AAAAC/manbag-murse.gif"]
 			},
 			"bothQuip": "Les deux. Le sac à dos pour la rando, la bandoulière pour la ville.",
 			"noneQuip": "Ni l’un ni l’autre. Tout dans les poches. Elles débordent."
@@ -12019,7 +12029,7 @@ var rivalries_default = {
 				"origin": "Le poignet",
 				"line": "Pour savoir l’heure, et pour le style.",
 				"quip": "Team montre : tu regardes l’heure sans te faire happer par tes messages. Le contrôle.",
-				"giphyIds": [],
+				"giphyIds": ["KPPS9YOCBGU5G"],
 				"giphyQuery": "wristwatch"
 			},
 			"b": {
@@ -12027,7 +12037,7 @@ var rivalries_default = {
 				"origin": "La poche",
 				"line": "Pour savoir l’heure, et regarder ses messages au passage.",
 				"quip": "Team téléphone : tu regardes l’heure, puis tes messages, et vingt minutes passent.",
-				"giphyIds": [],
+				"giphyIds": ["88f7fj2mYQo1hNPJMy"],
 				"giphyQuery": "checking phone time"
 			},
 			"bothQuip": "Les deux. Tu regardes ta montre, puis ton téléphone pour vérifier.",
@@ -12041,7 +12051,7 @@ var rivalries_default = {
 				"origin": "Les grandes occasions",
 				"line": "Dix centimètres de plus, et de la prestance.",
 				"quip": "Team talons : dix centimètres de plus, et de la prestance. Jusqu’à minuit.",
-				"giphyIds": [],
+				"giphyIds": ["UysrBqXuOS6TC"],
 				"giphyQuery": "high heels"
 			},
 			"b": {
