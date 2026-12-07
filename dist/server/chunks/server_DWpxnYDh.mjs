@@ -12946,7 +12946,7 @@ var rivalries_default = {
 				"origin": "Turin · 1957",
 				"line": "Minuscule, ronde, italienne.",
 				"quip": "Team Fiat 500 : tu te gares dans des places qui n’existent pas. En marche avant.",
-				"giphyIds": [],
+				"giphyIds": ["6yk6fkQTWJKkq0YDAK"],
 				"giphyQuery": "Fiat 500"
 			},
 			"b": {
@@ -12954,7 +12954,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 1959",
 				"line": "Minuscule, carrée, britannique.",
 				"quip": "Team Mini : tu conduis comme dans un film de braquage. Pour aller à la boulangerie.",
-				"giphyIds": [],
+				"giphyIds": ["esIjA1qIf39za"],
 				"giphyQuery": "Mini Cooper"
 			},
 			"bothQuip": "Les deux. Ronde ou carrée, tant que ça tient dans une place de moto.",
@@ -12968,7 +12968,7 @@ var rivalries_default = {
 				"origin": "États-Unis · 1941",
 				"line": "Partout, même là où il n’y a pas de route.",
 				"quip": "Team Jeep : tu n’as jamais quitté le bitume. Mais tu pourrais. Et c’est ce qui compte.",
-				"giphyIds": [],
+				"giphyIds": ["13rSzsEn0ERftC"],
 				"giphyQuery": "Jeep offroad"
 			},
 			"b": {
@@ -12976,7 +12976,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 1948",
 				"line": "Le Defender, indestructible et anglais.",
 				"quip": "Team Land Rover : ton Defender a traversé l’Afrique. Toi, la cour de l’école.",
-				"giphyIds": [],
+				"giphyIds": ["3Iw7RFmb3iRgc"],
 				"giphyQuery": "Land Rover Defender"
 			},
 			"bothQuip": "Les deux. Le 4x4, les bottes et le treuil. Il ne manque plus qu’un chemin.",
@@ -12990,7 +12990,7 @@ var rivalries_default = {
 				"origin": "Roumanie · 1966",
 				"line": "Pas chère, solide, et sans chichis.",
 				"quip": "Team Dacia : ta voiture t’a coûté le prix d’une moto, et tu le dis à tout le monde.",
-				"giphyIds": [],
+				"giphyIds": ["VzScrDm21suwmtVRcv"],
 				"giphyQuery": "Dacia"
 			},
 			"b": {
@@ -12998,7 +12998,7 @@ var rivalries_default = {
 				"origin": "Tchéquie · 1895",
 				"line": "Du sérieux, et une flèche à plumes sur le capot.",
 				"quip": "Team Škoda : la même voiture que ton voisin en Volkswagen, pour moins cher. Et tu souris.",
-				"giphyIds": [],
+				"giphyIds": ["GqG2XbywTHbhjACp2e"],
 				"giphyQuery": "Skoda"
 			},
 			"bothQuip": "Les deux. Le bon sens sur quatre roues. Ton banquier t’adore.",
@@ -13012,7 +13012,7 @@ var rivalries_default = {
 				"origin": "Dieppe · 1955",
 				"line": "Bleue, légère, et faite pour les virages.",
 				"quip": "Team Alpine : tu prends les lacets de montagne pour le plaisir. Tes passagers, moins.",
-				"giphyIds": [],
+				"giphyIds": ["7dqo4citDYP9GyCV8R"],
 				"giphyQuery": "Alpine A110"
 			},
 			"b": {
@@ -13020,7 +13020,7 @@ var rivalries_default = {
 				"origin": "Molsheim · 1909",
 				"line": "Plus de 400 km/h, et un prix à la hauteur.",
 				"quip": "Team Bugatti : 400 km/h possibles, 50 autorisés. La frustration de luxe.",
-				"giphyIds": [],
+				"giphyIds": ["1pJweMF8jbOMtmNz3m"],
 				"giphyQuery": "Bugatti"
 			},
 			"bothQuip": "Les deux. La légère pour les virages, la fusée pour les lignes droites. Et le loto pour payer.",
@@ -13034,7 +13034,7 @@ var rivalries_default = {
 				"origin": "Ford · 1964",
 				"line": "Le muscle car par excellence.",
 				"quip": "Team Mustang : tu te vois sur la Route 66. Ta route, c’est la N7, mais l’esprit est là.",
-				"giphyIds": [],
+				"giphyIds": ["lSar3eYBrz89cZwz97"],
 				"giphyQuery": "Ford Mustang"
 			},
 			"b": {
@@ -13042,7 +13042,7 @@ var rivalries_default = {
 				"origin": "Chevrolet · 1966",
 				"line": "Sa rivale de toujours.",
 				"quip": "Team Camaro : l’éternelle rivale, et tu adores ce rôle. Le meilleur personnage, c’est toujours le méchant.",
-				"giphyIds": [],
+				"giphyIds": ["8HHIvBCrQRlTy"],
 				"giphyQuery": "Chevrolet Camaro"
 			},
 			"bothQuip": "Les deux. Un V8, peu importe lequel. Tant que ça gronde.",
@@ -13056,7 +13056,7 @@ var rivalries_default = {
 				"origin": "Milwaukee · 1903",
 				"line": "Un V-twin, du chrome, et la route 66.",
 				"quip": "Team Harley : ta moto fait trembler les vitres de tout le quartier. Le dimanche à 9 h.",
-				"giphyIds": [],
+				"giphyIds": ["sBVv3HEPe5aJq"],
 				"giphyQuery": "Harley Davidson"
 			},
 			"b": {
@@ -13064,7 +13064,7 @@ var rivalries_default = {
 				"origin": "Bologne · 1926",
 				"line": "Rouge, italienne, et un bruit unique.",
 				"quip": "Team Ducati : le genou au sol dans chaque virage. Au moins dans ta tête.",
-				"giphyIds": [],
+				"giphyIds": ["t8l66dqgtQgYUT9rcX"],
 				"giphyQuery": "Ducati"
 			},
 			"bothQuip": "Les deux. Le blouson à franges et la combinaison en cuir rouge. Ton armoire déborde.",
@@ -13078,7 +13078,7 @@ var rivalries_default = {
 				"origin": "Japon · 1955",
 				"line": "Des diapasons sur le logo, et des motos sur la piste.",
 				"quip": "Team Yamaha : la marque fait aussi des pianos. Tu le glisses dans chaque conversation.",
-				"giphyIds": [],
+				"giphyIds": ["65VziYMfEj7QBdh1nq"],
 				"giphyQuery": "Yamaha motorcycle"
 			},
 			"b": {
@@ -13086,7 +13086,7 @@ var rivalries_default = {
 				"origin": "Japon · 1948",
 				"line": "Des millions de Super Cub, et la Goldwing.",
 				"quip": "Team Honda : ta moto démarre au quart de tour depuis 1997. Elle ne s’est jamais plainte.",
-				"giphyIds": [],
+				"giphyIds": ["BEW4uGmrblMQWCYZuW"],
 				"giphyQuery": "Honda motorcycle"
 			},
 			"bothQuip": "Les deux. Japonaises, fiables, et une rivalité qui se règle au feu rouge.",
@@ -13100,7 +13100,7 @@ var rivalries_default = {
 				"origin": "Japon · années 1950",
 				"line": "Vert, et une réputation de fusée.",
 				"quip": "Team Kawasaki : ta moto est verte, ton blouson est vert, ton casque est vert. La cohérence.",
-				"giphyIds": [],
+				"giphyIds": ["Y1SxoV7SFZqFv6qMf9"],
 				"giphyQuery": "Kawasaki Ninja"
 			},
 			"b": {
@@ -13108,7 +13108,7 @@ var rivalries_default = {
 				"origin": "Japon · 1952",
 				"line": "La Hayabusa, le faucon des autoroutes.",
 				"quip": "Team Suzuki : ta Hayabusa va plus vite que certains avions de tourisme. Tu y penses souvent.",
-				"giphyIds": [],
+				"giphyIds": ["5WlbDLqXazr8U3FZ9A"],
 				"giphyQuery": "Suzuki Hayabusa"
 			},
 			"bothQuip": "Les deux. Tu les compares sur les forums depuis 2004. Le débat n’est pas clos.",
@@ -13122,7 +13122,7 @@ var rivalries_default = {
 				"origin": "Autriche · 1953",
 				"line": "Orange, et ça grimpe partout.",
 				"quip": "Team KTM : tes balades se mesurent en kilos de boue rapportés à la maison.",
-				"giphyIds": [],
+				"giphyIds": ["VYITvlkxomAih4gM8H"],
 				"giphyQuery": "KTM dirt bike"
 			},
 			"b": {
@@ -13130,7 +13130,7 @@ var rivalries_default = {
 				"origin": "Suède · 1903",
 				"line": "Un nom que l’on retrouve aussi sur des tronçonneuses.",
 				"quip": "Team Husqvarna : tu as une moto et une tronçonneuse de la même marque. Pour voir.",
-				"giphyIds": [],
+				"giphyIds": ["Q0sEIoiqi79FCzsrg2"],
 				"giphyQuery": "Husqvarna motocross"
 			},
 			"bothQuip": "Les deux. Orange ou blanche, le terrain reste le même : la colline derrière chez toi.",
@@ -13144,7 +13144,7 @@ var rivalries_default = {
 				"origin": "Italie · 1946",
 				"line": "Rome, deux roues, et l’élégance.",
 				"quip": "Team Vespa : tu te vois dans Vacances romaines. Tu traverses le pont du périphérique.",
-				"giphyIds": [],
+				"giphyIds": ["H5BaE188AFntxVEHHS"],
 				"giphyQuery": "Vespa"
 			},
 			"b": {
@@ -13152,7 +13152,7 @@ var rivalries_default = {
 				"origin": "Italie · 1947",
 				"line": "L’autre scooter italien, et les mods.",
 				"quip": "Team Lambretta : tu as une parka et dix rétroviseurs en trop. Les mods te saluent.",
-				"giphyIds": [],
+				"giphyIds": ["le8zSLUaEG3DMDbN7J"],
 				"giphyQuery": "Lambretta scooter"
 			},
 			"bothQuip": "Les deux. Italiens, élégants, et une soirée entière à comparer les selles.",
@@ -13166,7 +13166,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 1902",
 				"line": "La Bonneville, et la classe anglaise.",
 				"quip": "Team Triumph : tu portes des gants en cuir pour aller chercher le pain. Il faut ce qu’il faut.",
-				"giphyIds": [],
+				"giphyIds": ["jowadChJpsL5tY7WpA"],
 				"giphyQuery": "Triumph motorcycle"
 			},
 			"b": {
@@ -13174,7 +13174,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni puis Inde · 1901",
 				"line": "L’une des plus anciennes marques de moto encore en vie.",
 				"quip": "Team Royal Enfield : ta moto a traversé l’Himalaya. Dans les vidéos que tu regardes le soir.",
-				"giphyIds": [],
+				"giphyIds": ["z0pxuUpEYtMMVmaLXL"],
 				"giphyQuery": "Royal Enfield"
 			},
 			"bothQuip": "Les deux. L’Angleterre et l’Inde, le thé et le chai. La moto la plus diplomate.",
@@ -13188,7 +13188,7 @@ var rivalries_default = {
 				"origin": "Munich · 1923",
 				"line": "Le flat-twin, et des GS qui font le tour du monde.",
 				"quip": "Team BMW Motorrad : tu as fait le tour du monde en GS. Ou regardé tous les documentaires.",
-				"giphyIds": [],
+				"giphyIds": ["kwn9tok3991VxFEF2f"],
 				"giphyQuery": "BMW GS adventure"
 			},
 			"b": {
@@ -13196,7 +13196,7 @@ var rivalries_default = {
 				"origin": "Italie · 1921",
 				"line": "Un V-twin en travers, et un aigle.",
 				"quip": "Team Moto Guzzi : ta moto penche un peu à droite quand tu accélères. Tu appelles ça du caractère.",
-				"giphyIds": [],
+				"giphyIds": ["yeOzawngZvShMoKs1b"],
 				"giphyQuery": "Moto Guzzi"
 			},
 			"bothQuip": "Les deux. Des cylindres qui dépassent sur les côtés, et des genoux qui s’en souviennent.",
@@ -13210,7 +13210,7 @@ var rivalries_default = {
 				"origin": "Peugeot · 1984",
 				"line": "La GTI que tout le monde voulait.",
 				"quip": "Team 205 GTI : tu en rêvais à 18 ans. Aujourd’hui, elle coûte plus cher qu’une neuve.",
-				"giphyIds": [],
+				"giphyIds": ["SMdVtiW21wcgeUxrdW"],
 				"giphyQuery": "Peugeot 205 GTI"
 			},
 			"b": {
@@ -13218,7 +13218,7 @@ var rivalries_default = {
 				"origin": "Volkswagen · 1976",
 				"line": "L’inventrice de la sportive compacte.",
 				"quip": "Team Golf GTI : la première, la vraie. Et tu as un avis sur le pommeau en balle de golf.",
-				"giphyIds": [],
+				"giphyIds": ["9AWVO6TzTIS6Zw3kRz"],
 				"giphyQuery": "Golf GTI"
 			},
 			"bothQuip": "Les deux. Les années 80 dans un garage, et des jantes qui brillent chaque dimanche.",
@@ -13232,7 +13232,7 @@ var rivalries_default = {
 				"origin": "Renault · 1972",
 				"line": "La petite citadine, revenue en électrique.",
 				"quip": "Team Renault 5 : tu as connu la première, et la nouvelle électrique te donne la larme à l’œil.",
-				"giphyIds": [],
+				"giphyIds": ["1NX3S9KngGbXS4pTHw"],
 				"giphyQuery": "Renault 5"
 			},
 			"b": {
@@ -13241,7 +13241,8 @@ var rivalries_default = {
 				"line": "Légère, sobre, et des records de consommation.",
 				"quip": "Team AX : 640 kilos. Quand elle calait, tu la poussais d’une main.",
 				"giphyIds": [],
-				"giphyQuery": "small car"
+				"giphyQuery": "small car",
+				"gifUrls": ["https://media.tenor.com/g6IEZ35yzvEAAAAC/vilebrequin-vilbrequin.gif"]
 			},
 			"bothQuip": "Les deux. Les petites des années 80, et des souvenirs de banquette arrière.",
 			"noneQuip": "Ni R5 ni AX. Tu es trop jeune pour ce débat, et ça se voit."
@@ -13254,7 +13255,7 @@ var rivalries_default = {
 				"origin": "Citroën · 1948",
 				"line": "Quatre roues sous un parapluie.",
 				"quip": "Team 2 CV : tu ouvres la capote dès qu’il fait 15 °C. Et tu la refermes à la première goutte.",
-				"giphyIds": [],
+				"giphyIds": ["Wn412ABfkOHdu"],
 				"giphyQuery": "Citroen 2CV"
 			},
 			"b": {
@@ -13263,7 +13264,8 @@ var rivalries_default = {
 				"line": "Indestructible, et pourtant tout le monde en a cassé une.",
 				"quip": "Team 4L : tu rêves du 4L Trophy. Ou tu l’as fait, et tu en parles encore.",
 				"giphyIds": [],
-				"giphyQuery": "Renault 4"
+				"giphyQuery": "Renault 4",
+				"gifUrls": ["https://media.tenor.com/TixnxbFz07EAAAAC/muy-bien-pablo-escobar.gif"]
 			},
 			"bothQuip": "Les deux. Les deux voitures de grand-père dans la même grange. Avec des poules dedans.",
 			"noneQuip": "Ni 2 CV ni 4L. Une voiture sans direction assistée, pour toi, c’est de la musculation."
@@ -13277,7 +13279,8 @@ var rivalries_default = {
 				"line": "La suspension hydropneumatique, et une ligne de soucoupe.",
 				"quip": "Team DS : la voiture se soulève quand tu démarres. Et à chaque fois, tu souris.",
 				"giphyIds": [],
-				"giphyQuery": "Citroen DS"
+				"giphyQuery": "Citroen DS",
+				"gifUrls": ["https://media.tenor.com/f1bd4ouA3KkAAAAC/forza-horizon-5-citroen-ds-23.gif"]
 			},
 			"b": {
 				"name": "Traction Avant",
@@ -13285,7 +13288,8 @@ var rivalries_default = {
 				"line": "La voiture des gangsters de cinéma.",
 				"quip": "Team Traction Avant : tu te vois en imper, sur le marchepied, dans un film en noir et blanc.",
 				"giphyIds": [],
-				"giphyQuery": "vintage car gangster"
+				"giphyQuery": "vintage car gangster",
+				"gifUrls": ["https://media.tenor.com/KmGMs_wVd2oAAAAC/rbd-inalcanzable.gif"]
 			},
 			"bothQuip": "Les deux. Les deux Citroën qui ont tout changé. Ton musée idéal tient dans un garage.",
 			"noneQuip": "Ni DS ni Traction. Les voitures de collection, c’est joli, mais il faut un mécanicien à demeure."
@@ -13298,7 +13302,7 @@ var rivalries_default = {
 				"origin": "Les circuits",
 				"line": "Des pneus changés en deux secondes.",
 				"quip": "Team F1 : réveil à 6 h pour le Grand Prix d’Australie, et sieste dès le 12e tour.",
-				"giphyIds": [],
+				"giphyIds": ["6IcNBPp1H79nO"],
 				"giphyQuery": "Formula 1 pit stop"
 			},
 			"b": {
@@ -13306,7 +13310,7 @@ var rivalries_default = {
 				"origin": "Les routes de terre",
 				"line": "De la neige, de la boue, et un copilote qui lit des notes.",
 				"quip": "Team rallye : tu as déjà annoncé « gauche 3, ne coupe pas » sur la route des vacances.",
-				"giphyIds": [],
+				"giphyIds": ["fIwWwTX9L1zhpgQuky"],
 				"giphyQuery": "rally car jump"
 			},
 			"bothQuip": "Les deux. Les circuits le dimanche, la boue le samedi. Ton canapé a vu toutes les courses.",
@@ -13320,7 +13324,7 @@ var rivalries_default = {
 				"origin": "Le Mans · 1923",
 				"line": "Rouler un jour entier, sans s’arrêter.",
 				"quip": "Team 24 Heures : ton record devant la télé, c’est la 19e heure. Respect.",
-				"giphyIds": [],
+				"giphyIds": ["zxgOHTax36gebeN7Z2"],
 				"giphyQuery": "Le Mans 24 hours"
 			},
 			"b": {
@@ -13328,7 +13332,7 @@ var rivalries_default = {
 				"origin": "Depuis 1978",
 				"line": "Le désert, des dunes, et le GPS qui hésite.",
 				"quip": "Team Dakar : tu rêves de dunes et de désert. Et tu te perds dans un parking souterrain.",
-				"giphyIds": [],
+				"giphyIds": ["6LJRxa6QsJVk2EgiTC"],
 				"giphyQuery": "Dakar rally"
 			},
 			"bothQuip": "Les deux. L’endurance, la vraie : un jour sur circuit, deux semaines de désert, et toi dans le canapé.",
@@ -13342,7 +13346,7 @@ var rivalries_default = {
 				"origin": "Le levier sur D",
 				"line": "On avance, on freine, c’est tout.",
 				"quip": "Team automatique : ta jambe gauche ne sert plus à rien. Elle se repose.",
-				"giphyIds": [],
+				"giphyIds": ["473WFEJwrjlqIXbdNb"],
 				"giphyQuery": "automatic car"
 			},
 			"b": {
@@ -13350,7 +13354,7 @@ var rivalries_default = {
 				"origin": "Le levier et l’embrayage",
 				"line": "Le plaisir de passer les vitesses. Et de caler.",
 				"quip": "Team manuelle : tu cales au feu rouge et tu dis « c’est la voiture ». Ce n’est pas la voiture.",
-				"giphyIds": [],
+				"giphyIds": ["is1phHwLNTFXq"],
 				"giphyQuery": "manual gear shift"
 			},
 			"bothQuip": "Les deux. Automatique en ville, manuelle à la montagne. Ta jambe gauche ne sait plus où elle en est.",
@@ -13364,7 +13368,7 @@ var rivalries_default = {
 				"origin": "La pompe noire",
 				"line": "Du couple, et des kilomètres à la pelle.",
 				"quip": "Team diesel : tu parles de couple à bas régime. Les gens hochent la tête sans comprendre.",
-				"giphyIds": [],
+				"giphyIds": ["b7UDt0Yd5xMCPp90G2"],
 				"giphyQuery": "diesel engine"
 			},
 			"b": {
@@ -13372,7 +13376,7 @@ var rivalries_default = {
 				"origin": "La pompe verte",
 				"line": "Plus de nervosité, et plus de passages à la pompe.",
 				"quip": "Team essence : tu aimes le moteur qui monte dans les tours. Ton porte-monnaie, moins.",
-				"giphyIds": [],
+				"giphyIds": ["EMjiLpk7ijcXyaQoIG"],
 				"giphyQuery": "gas station"
 			},
 			"bothQuip": "Les deux. Tu as déjà mis le mauvais carburant. Une fois. Plus jamais.",
@@ -13386,7 +13390,7 @@ var rivalries_default = {
 				"origin": "La borne",
 				"line": "Silencieuse, et la course aux bornes de recharge.",
 				"quip": "Team électrique : tu connais toutes les bornes de France. Et celles qui sont en panne aussi.",
-				"giphyIds": [],
+				"giphyIds": ["j3KXsNKY5ANLgz33pu"],
 				"giphyQuery": "electric car charging"
 			},
 			"b": {
@@ -13394,7 +13398,7 @@ var rivalries_default = {
 				"origin": "La station-service",
 				"line": "Du bruit, de l’odeur, et le plein en trois minutes.",
 				"quip": "Team thermique : le bruit du moteur, c’est de la musique. Ton voisin n’est pas d’accord.",
-				"giphyIds": [],
+				"giphyIds": ["xH7bU4gqqq7S1Bri1v"],
 				"giphyQuery": "engine revving"
 			},
 			"bothQuip": "Les deux. Hybride. Tu ne choisis pas, et tu as bien raison.",
@@ -13408,7 +13412,7 @@ var rivalries_default = {
 				"origin": "Le toit ouvert",
 				"line": "Les cheveux au vent, et les coups de soleil.",
 				"quip": "Team cabriolet : tu décapotes en novembre, avec un bonnet et le chauffage à fond.",
-				"giphyIds": [],
+				"giphyIds": ["LDBuYzAwu8L4I"],
 				"giphyQuery": "convertible car"
 			},
 			"b": {
@@ -13416,7 +13420,7 @@ var rivalries_default = {
 				"origin": "Le toit fermé",
 				"line": "La pluie dehors, la musique dedans.",
 				"quip": "Team toit fixe : un toit, c’est pratique. Pour la pluie, pour les pigeons, pour tout.",
-				"giphyIds": [],
+				"giphyIds": ["j6cvcVqIpekW4"],
 				"giphyQuery": "car rain"
 			},
 			"bothQuip": "Les deux. Le toit ouvrant : la moitié du plaisir, la moitié des pigeons.",
@@ -13430,7 +13434,7 @@ var rivalries_default = {
 				"origin": "La route",
 				"line": "Haut, large, et la vue sur tout le monde.",
 				"quip": "Team SUV : tu domines la circulation. Puis tu passes vingt minutes à te garer.",
-				"giphyIds": [],
+				"giphyIds": ["IzKv2KDcCMqt2Wosvi"],
 				"giphyQuery": "SUV"
 			},
 			"b": {
@@ -13438,7 +13442,7 @@ var rivalries_default = {
 				"origin": "La ville",
 				"line": "Petite, et elle se gare partout.",
 				"quip": "Team citadine : tu réussis ton créneau du premier coup, et tu attends les applaudissements.",
-				"giphyIds": [],
+				"giphyIds": ["XRzCqf5380YtG"],
 				"giphyQuery": "small car parking"
 			},
 			"bothQuip": "Les deux. Le petit SUV : une citadine montée sur des échasses.",
@@ -13452,7 +13456,7 @@ var rivalries_default = {
 				"origin": "Les vacances",
 				"line": "Le coffre géant et le chien à l’arrière.",
 				"quip": "Team break : le chien, les valises, le vélo. Et une seule personne qui sait tout ranger.",
-				"giphyIds": [],
+				"giphyIds": ["iWoNdUUxEnjVEH9Lhe"],
 				"giphyQuery": "station wagon"
 			},
 			"b": {
@@ -13460,7 +13464,7 @@ var rivalries_default = {
 				"origin": "Les vacances aussi",
 				"line": "Sept places, et un film sur la tablette.",
 				"quip": "Team monospace : sept places, quatre enfants, et pas une seconde de silence.",
-				"giphyIds": [],
+				"giphyIds": ["3owzWfooKL5CnhYCti"],
 				"giphyQuery": "minivan"
 			},
 			"bothQuip": "Les deux. Le break pour le chien, le monospace pour la famille. Le garage est plein.",
@@ -13474,7 +13478,7 @@ var rivalries_default = {
 				"origin": "La route",
 				"line": "Une vraie machine, et des vibrations.",
 				"quip": "Team moto : un blouson pour chaque saison. Et une bonne raison de rouler pour chacun.",
-				"giphyIds": [],
+				"giphyIds": ["o4VzgxyUP3VBe"],
 				"giphyQuery": "motorcycle ride"
 			},
 			"b": {
@@ -13482,7 +13486,7 @@ var rivalries_default = {
 				"origin": "La ville",
 				"line": "Un coffre sous la selle, et zéro bouchon.",
 				"quip": "Team scooter : ton casque, ton sac et tes courses tiennent sous la selle. Le génie italien.",
-				"giphyIds": [],
+				"giphyIds": ["kbiEnkP1ZpGkdmF9gp"],
 				"giphyQuery": "scooter city"
 			},
 			"bothQuip": "Les deux. Le scooter en semaine, la moto le dimanche. Ton garage est devenu un parking.",
@@ -13496,7 +13500,7 @@ var rivalries_default = {
 				"origin": "Le circuit",
 				"line": "Le genou au sol, en théorie.",
 				"quip": "Team sportive : ta moto se conduit à plat ventre sur le réservoir. Ton dos s’en souvient.",
-				"giphyIds": [],
+				"giphyIds": ["7PcvZ6erRekrC"],
 				"giphyQuery": "sport bike"
 			},
 			"b": {
@@ -13504,7 +13508,7 @@ var rivalries_default = {
 				"origin": "Le chemin",
 				"line": "Partir loin, même sans route.",
 				"quip": "Team trail : une moto taillée pour traverser la Mongolie. Tu vas au bureau avec.",
-				"giphyIds": [],
+				"giphyIds": ["Mtx9gUwsNxkgABUJmz"],
 				"giphyQuery": "adventure motorcycle"
 			},
 			"bothQuip": "Les deux. La sportive pour le circuit, le trail pour le reste. Ton banquier a besoin d’un café.",
@@ -13518,7 +13522,7 @@ var rivalries_default = {
 				"origin": "La route 66",
 				"line": "Les pieds en avant, et le temps de vivre.",
 				"quip": "Team custom : 70 km/h, les pieds devant, et tout ton temps.",
-				"giphyIds": [],
+				"giphyIds": ["7fz0JYGLzjR7oCPScX"],
 				"giphyQuery": "cruiser motorcycle"
 			},
 			"b": {
@@ -13526,7 +13530,7 @@ var rivalries_default = {
 				"origin": "La départementale",
 				"line": "Pas de carénage, et un vrai caractère.",
 				"quip": "Team roadster : tu prends la route des cols pour aller acheter du pain. Par principe.",
-				"giphyIds": [],
+				"giphyIds": ["QEpLPzkYSE36ohiQYT"],
 				"giphyQuery": "naked bike"
 			},
 			"bothQuip": "Les deux. Le gros cube le dimanche, la nerveuse en semaine. Avec le même blouson.",
@@ -13540,7 +13544,7 @@ var rivalries_default = {
 				"origin": "La France",
 				"line": "La voie de droite, comme presque partout.",
 				"quip": "Team conduite à droite : à Londres, tu as regardé du mauvais côté. Trois fois. Le bus a klaxonné.",
-				"giphyIds": [],
+				"giphyIds": ["TLPUp3PvlCfIcx2QPe"],
 				"giphyQuery": "driving car"
 			},
 			"b": {
@@ -13548,7 +13552,7 @@ var rivalries_default = {
 				"origin": "Le Royaume-Uni",
 				"line": "La voie de gauche, avec le flegme en prime.",
 				"quip": "Team conduite à gauche : les ronds-points dans l’autre sens ont plus de charme, d’après toi.",
-				"giphyIds": [],
+				"giphyIds": ["9MIJfGbIm7H1T23qSP"],
 				"giphyQuery": "british driving"
 			},
 			"bothQuip": "Les deux. Une voiture de location à Londres, et une crise de nerfs. Dans les deux sens.",
@@ -13562,7 +13566,7 @@ var rivalries_default = {
 				"origin": "Le tableau de bord",
 				"line": "« Faites demi-tour dès que possible. »",
 				"quip": "Team GPS : tu as suivi le GPS jusque dans un champ. Et tu lui as fait confiance jusqu’au bout.",
-				"giphyIds": [],
+				"giphyIds": ["3dpqyXQlylamKUNheg"],
 				"giphyQuery": "GPS navigation"
 			},
 			"b": {
@@ -13570,7 +13574,7 @@ var rivalries_default = {
 				"origin": "La boîte à gants",
 				"line": "Impossible à replier, et toujours là quand il n’y a plus de réseau.",
 				"quip": "Team carte routière : tu replies la carte comme un origami. Raté, à chaque fois.",
-				"giphyIds": [],
+				"giphyIds": ["5e7IgAQL94d6ooCi43"],
 				"giphyQuery": "road map"
 			},
 			"bothQuip": "Les deux. Le GPS, et la carte dans la boîte à gants pour le jour où il plante. Le plan B.",
@@ -13584,7 +13588,7 @@ var rivalries_default = {
 				"origin": "L’allée",
 				"line": "Un seau, une éponge, et le dimanche après-midi.",
 				"quip": "Team lavage à la main : le dimanche, ta voiture brille plus que ta maison.",
-				"giphyIds": [],
+				"giphyIds": ["dJEMs13SrsiuA"],
 				"giphyQuery": "washing car"
 			},
 			"b": {
@@ -13592,7 +13596,7 @@ var rivalries_default = {
 				"origin": "La sortie de ville",
 				"line": "Les rouleaux géants, et la peur de l’antenne.",
 				"quip": "Team station de lavage : tu restes dans la voiture pendant les rouleaux, comme dans un manège.",
-				"giphyIds": [],
+				"giphyIds": ["2L4KCQZiMQ89GF7QaI"],
 				"giphyQuery": "car wash"
 			},
 			"bothQuip": "Les deux. La station pour dégrossir, l’éponge pour les finitions. Ta voiture est une star.",
@@ -13606,7 +13610,7 @@ var rivalries_default = {
 				"origin": "Volkswagen · 1938",
 				"line": "La voiture du peuple, devenue icône.",
 				"quip": "Team Coccinelle : tu dis « Choupette ! » à chaque Coccinelle que tu croises.",
-				"giphyIds": [],
+				"giphyIds": ["qT8XPCy5dqjsc"],
 				"giphyQuery": "VW Beetle"
 			},
 			"b": {
@@ -13614,7 +13618,7 @@ var rivalries_default = {
 				"origin": "Volkswagen · 1950",
 				"line": "Le van des surfeurs et des hippies.",
 				"quip": "Team Combi : tu rêves de vivre dans un van. Le crédit immobilier te retient.",
-				"giphyIds": [],
+				"giphyIds": ["wKzd5NIHIPbPO"],
 				"giphyQuery": "VW camper van"
 			},
 			"bothQuip": "Les deux. Une Coccinelle pour la ville, un Combi pour l’été. Tes années 70 sont complètes.",
@@ -13628,7 +13632,7 @@ var rivalries_default = {
 				"origin": "URSS · 1977",
 				"line": "Rustique, et elle passe partout.",
 				"quip": "Team Lada Niva : ta voiture a le confort d’un tracteur et le moral d’un char d’assaut.",
-				"giphyIds": [],
+				"giphyIds": ["UxYj8W8coKjcY"],
 				"giphyQuery": "Lada Niva"
 			},
 			"b": {
@@ -13636,7 +13640,7 @@ var rivalries_default = {
 				"origin": "RDA · 1957",
 				"line": "Une carrosserie en plastique, et un moteur deux-temps.",
 				"quip": "Team Trabant : une voiture en plastique, et tu la trouves attachante. Comme tout le monde.",
-				"giphyIds": [],
+				"giphyIds": ["5AzQ053zta0OiyZ7Lt"],
 				"giphyQuery": "Trabant"
 			},
 			"bothQuip": "Les deux. L’automobile de l’Est, version rustique. Les pièces détachées, version mystère.",
@@ -13650,7 +13654,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 1904",
 				"line": "Le silence, et une statuette sur le capot.",
 				"quip": "Team Rolls-Royce : à 100 km/h, on n’entend que l’horloge. Tu as vérifié.",
-				"giphyIds": [],
+				"giphyIds": ["KGeoexFzKc5w5tQPgg"],
 				"giphyQuery": "Rolls Royce"
 			},
 			"b": {
@@ -13658,7 +13662,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 1919",
 				"line": "Le luxe, en plus sportif.",
 				"quip": "Team Bentley : le luxe, mais avec un peu de vitesse. Le majordome a bouclé sa ceinture.",
-				"giphyIds": [],
+				"giphyIds": ["11leP64sKAQmEo"],
 				"giphyQuery": "Bentley"
 			},
 			"bothQuip": "Les deux. Tu as un avis sur le cuir des sièges, et aucun moyen de les payer.",
@@ -13672,7 +13676,7 @@ var rivalries_default = {
 				"origin": "Bologne · 1914",
 				"line": "Un trident sur la calandre.",
 				"quip": "Team Maserati : le trident te va bien. Neptune approuverait.",
-				"giphyIds": [],
+				"giphyIds": ["RqW70WznwOzle"],
 				"giphyQuery": "Maserati"
 			},
 			"b": {
@@ -13680,7 +13684,7 @@ var rivalries_default = {
 				"origin": "Milan · 1910",
 				"line": "Un serpent, une croix, et du caractère.",
 				"quip": "Team Alfa Romeo : une voiture doit avoir une âme. Et un serpent qui avale un monsieur sur le logo.",
-				"giphyIds": [],
+				"giphyIds": ["gghgPAatwFGEg"],
 				"giphyQuery": "Alfa Romeo"
 			},
 			"bothQuip": "Les deux. L’Italie, la passion, et des week-ends entiers à parler moteur.",
@@ -13694,7 +13698,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 1963",
 				"line": "Orange papaye, et la Formule 1 dans le sang.",
 				"quip": "Team McLaren : tes vêtements sont orange papaye. Tous.",
-				"giphyIds": [],
+				"giphyIds": ["aA7WDclCy08hy"],
 				"giphyQuery": "McLaren"
 			},
 			"b": {
@@ -13702,7 +13706,7 @@ var rivalries_default = {
 				"origin": "Royaume-Uni · 1948",
 				"line": "La légèreté avant tout.",
 				"quip": "Team Lotus : tu as enlevé les tapis de sol de ta voiture pour gagner du poids.",
-				"giphyIds": [],
+				"giphyIds": ["dWewOGHAStZ0dc7qJH"],
 				"giphyQuery": "Lotus car"
 			},
 			"bothQuip": "Les deux. Les Anglaises de course, et tes week-ends devant les essais libres.",
@@ -13716,7 +13720,7 @@ var rivalries_default = {
 				"origin": "Japon · 1953",
 				"line": "Des Impreza bleues, et des rallyes.",
 				"quip": "Team Subaru : une Impreza bleue dans le cœur, et des jantes dorées en fond d’écran.",
-				"giphyIds": [],
+				"giphyIds": ["Ip2ioN5MoDmcnUE9NS"],
 				"giphyQuery": "Subaru Impreza rally"
 			},
 			"b": {
@@ -13724,7 +13728,7 @@ var rivalries_default = {
 				"origin": "Japon · 1970",
 				"line": "La Lancer Evolution, et des rallyes aussi.",
 				"quip": "Team Mitsubishi : la Lancer Evo, c’est ta jeunesse sur Gran Turismo. À la manette.",
-				"giphyIds": [],
+				"giphyIds": ["12hUjcUCTaMJiM"],
 				"giphyQuery": "Mitsubishi Lancer Evolution"
 			},
 			"bothQuip": "Les deux. Les rallyes des années 90, revus en boucle sur YouTube.",
@@ -13738,7 +13742,7 @@ var rivalries_default = {
 				"origin": "Nissan · 2007",
 				"line": "Surnommée Godzilla.",
 				"quip": "Team GT-R : Godzilla dort dans ton garage. Le voisin a vérifié, c’est bien une voiture.",
-				"giphyIds": [],
+				"giphyIds": ["QgjJPKB9TxK6IxI9Sr"],
 				"giphyQuery": "Nissan GT-R"
 			},
 			"b": {
@@ -13746,7 +13750,7 @@ var rivalries_default = {
 				"origin": "Toyota · 1978",
 				"line": "Une star de Fast and Furious.",
 				"quip": "Team Supra : tu as vu Fast and Furious onze fois. Pour l’intrigue, évidemment.",
-				"giphyIds": [],
+				"giphyIds": ["0zuvp9TuksUrfCQFXc"],
 				"giphyQuery": "Toyota Supra"
 			},
 			"bothQuip": "Les deux. Les japonaises de légende, et des posters plein le garage.",
@@ -13760,7 +13764,7 @@ var rivalries_default = {
 				"origin": "Springfield · 1901",
 				"line": "La plus ancienne marque de moto américaine.",
 				"quip": "Team Indian : la plus ancienne, et tu le rappelles à chaque rassemblement.",
-				"giphyIds": [],
+				"giphyIds": ["brrTSdpGeBPI8rdIOY"],
 				"giphyQuery": "Indian motorcycle"
 			},
 			"b": {
@@ -13768,7 +13772,7 @@ var rivalries_default = {
 				"origin": "Milwaukee · 1903",
 				"line": "La plus célèbre.",
 				"quip": "Team Harley : le bruit, le blouson et la barbe. Même sans barbe, l’esprit y est.",
-				"giphyIds": [],
+				"giphyIds": ["sBVv3HEPe5aJq"],
 				"giphyQuery": "Harley Davidson ride"
 			},
 			"bothQuip": "Les deux. Les deux américaines au garage, et un aigle brodé sur le blouson.",
@@ -13782,7 +13786,7 @@ var rivalries_default = {
 				"origin": "Le moteur qui chante",
 				"line": "Ça fume, ça hurle, et ça sent l’huile.",
 				"quip": "Team deux-temps : l’odeur du mélange, pour toi, c’est l’odeur de l’adolescence.",
-				"giphyIds": [],
+				"giphyIds": ["wnYv8F0UImTOkzWh6G"],
 				"giphyQuery": "two stroke dirt bike"
 			},
 			"b": {
@@ -13790,7 +13794,7 @@ var rivalries_default = {
 				"origin": "Le moteur sage",
 				"line": "Plus propre, plus coupleux, plus lourd.",
 				"quip": "Team quatre-temps : ta moto ne fume pas, ne hurle pas, et démarre au premier coup. Sage.",
-				"giphyIds": [],
+				"giphyIds": ["pe601YBO5hSOS3wnlL"],
 				"giphyQuery": "four stroke engine"
 			},
 			"bothQuip": "Les deux. Le deux-temps pour le bruit, le quatre-temps pour arriver. L’équilibre.",
@@ -13827,14 +13831,15 @@ var rivalries_default = {
 				"line": "Deux doigts tendus vers le bas, la fraternité.",
 				"quip": "Team V : tu fais le V aux scooters aussi. La fraternité n’a pas de cylindrée.",
 				"giphyIds": [],
-				"giphyQuery": "motorcycle wave"
+				"giphyQuery": "motorcycle wave",
+				"gifUrls": ["https://media.tenor.com/03CFZZOvXBkAAAAC/motorcycle-peace.gif"]
 			},
 			"b": {
 				"name": "Le hochement de tête",
 				"origin": "Les motards aussi",
 				"line": "Un petit signe du casque, la même fraternité.",
 				"quip": "Team hochement : un petit signe de tête dans le virage, et la route devient une confrérie.",
-				"giphyIds": [],
+				"giphyIds": ["xSM46ernAUN3y"],
 				"giphyQuery": "nod"
 			},
 			"bothQuip": "Les deux. Le V dans les lignes droites, le hochement dans les virages. La technique.",
@@ -13849,7 +13854,8 @@ var rivalries_default = {
 				"line": "Une voiture en plastique, faite pour la plage.",
 				"quip": "Team Méhari : une voiture qu’on lave au jet d’eau, à l’intérieur aussi. Le rêve.",
 				"giphyIds": [],
-				"giphyQuery": "Citroen Mehari"
+				"giphyQuery": "Citroen Mehari",
+				"gifUrls": ["https://media.tenor.com/E2IDmgNs82kAAAAC/car-plans.gif"]
 			},
 			"b": {
 				"name": "Mini Moke",
@@ -13857,7 +13863,8 @@ var rivalries_default = {
 				"line": "La jeep de plage britannique.",
 				"quip": "Team Mini Moke : tu te vois aux Caraïbes. Tu es au Touquet, mais l’intention est là.",
 				"giphyIds": [],
-				"giphyQuery": "Mini Moke"
+				"giphyQuery": "Mini Moke",
+				"gifUrls": ["https://media.tenor.com/zwlxebTAp74AAAAC/100villas-villas.gif"]
 			},
 			"bothQuip": "Les deux. Des voitures de plage, pour un été qui dure toute l’année. Dans ta tête.",
 			"noneQuip": "Ni Méhari ni Moke. Une voiture sans portières, ça ne te rassure pas du tout."
@@ -13870,7 +13877,7 @@ var rivalries_default = {
 				"origin": "New York",
 				"line": "Le klaxon, et un chauffeur pressé.",
 				"quip": "Team taxi jaune : tu as déjà levé le bras à Paris en criant « Taxi ! ». Ça n’a pas marché.",
-				"giphyIds": [],
+				"giphyIds": ["2ZXsHDuIhvu2yxMgFI"],
 				"giphyQuery": "New York taxi"
 			},
 			"b": {
@@ -13878,7 +13885,7 @@ var rivalries_default = {
 				"origin": "Londres",
 				"line": "Noir, rond, et le meilleur plan de la ville.",
 				"quip": "Team black cab : le chauffeur connaît 25 000 rues par cœur. Toi, tu cherches encore ta voiture au parking.",
-				"giphyIds": [],
+				"giphyIds": ["WzAvcFJK92FDkGuTD8"],
 				"giphyQuery": "London black cab"
 			},
 			"bothQuip": "Les deux. New York, Londres, et le taxi parisien qui ne prend pas la carte.",
@@ -13892,7 +13899,7 @@ var rivalries_default = {
 				"origin": "Le parking du supermarché",
 				"line": "On rentre tout droit. On verra bien pour ressortir.",
 				"quip": "Team marche avant : tu te gares en trois secondes, et tu ressors en douze manœuvres.",
-				"giphyIds": [],
+				"giphyIds": ["XRzCqf5380YtG"],
 				"giphyQuery": "parking car"
 			},
 			"b": {
