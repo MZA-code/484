@@ -15553,7 +15553,7 @@
         "origin": "Le ciel",
         "line": "Plus de bouchons, mais des moustiques dans les dents.",
         "quip": "Team voler : tu arrives au bureau avec une coiffure de tornade et un moucheron entre les dents.",
-        "giphyIds": [],
+        "giphyIds": ["MxZBuBBPqdCQU"],
         "giphyQuery": "flying superhero"
       },
       "b": {
@@ -15561,7 +15561,7 @@
         "origin": "Partout",
         "line": "Personne ne te voit. Même quand tu as besoin d’aide.",
         "quip": "Team invisible : autour de toi, les frites disparaissent des assiettes. Mystère.",
-        "giphyIds": [],
+        "giphyIds": ["a3BfRpeKYLcgxBw8z5"],
         "giphyQuery": "invisible"
       },
       "bothQuip": "Les deux. Un avion invisible. Le contrôle aérien a démissionné.",
@@ -15575,7 +15575,7 @@
         "origin": "Les autres",
         "line": "Tu sais tout. Même ce que tu n’aurais pas voulu savoir.",
         "quip": "Team pensées : tu sais enfin à quoi pense ton collègue en réunion. C’est « pizza ».",
-        "giphyIds": [],
+        "giphyIds": ["it8307a0XxlVS"],
         "giphyQuery": "mind reading"
       },
       "b": {
@@ -15583,7 +15583,7 @@
         "origin": "Demain",
         "line": "Tu sais tout ce qui va arriver. Plus aucune surprise.",
         "quip": "Team avenir : tu connais la fin de chaque match. Les soirées foot entre amis sont devenues tendues.",
-        "giphyIds": [],
+        "giphyIds": ["l2JJu8U8SoHhQEnoQ"],
         "giphyQuery": "crystal ball future"
       },
       "bothQuip": "Les deux. Tu sais ce qu’on pense et ce qui va arriver. Plus personne ne joue aux cartes avec toi.",
@@ -15597,7 +15597,7 @@
         "origin": "N’importe où",
         "line": "Paris-Tokyo en une seconde. Adieu les avions.",
         "quip": "Team téléportation : un croissant à Paris, des ramen à Tokyo, et retour pour la sieste.",
-        "giphyIds": [],
+        "giphyIds": ["cW55zyF7dJAf6"],
         "giphyQuery": "teleport"
       },
       "b": {
@@ -15605,7 +15605,7 @@
         "origin": "N’importe quand",
         "line": "Tout s’arrête, sauf toi. La sieste éternelle.",
         "quip": "Team arrêter le temps : la réunion est figée. Toi, tu as dormi trois heures.",
-        "giphyIds": [],
+        "giphyIds": ["26gs7qldtp7F6v1Ty"],
         "giphyQuery": "time freeze"
       },
       "bothQuip": "Les deux. Tu figes le temps, tu pars au Japon, tu reviens. Personne n’a rien vu.",
@@ -15619,7 +15619,7 @@
         "origin": "Tes bras",
         "line": "Soulever une voiture, ouvrir tous les bocaux.",
         "quip": "Team super-force : tous les bocaux de la famille passent par toi. Les déménagements aussi.",
-        "giphyIds": [],
+        "giphyIds": ["rr5rKkjiGxI5de5y8s"],
         "giphyQuery": "super strength"
       },
       "b": {
@@ -15627,7 +15627,7 @@
         "origin": "Tes jambes",
         "line": "Arriver avant même d’être parti.",
         "quip": "Team super-vitesse : ménage, vaisselle et courses en trois secondes. Le reste de la journée : sieste.",
-        "giphyIds": [],
+        "giphyIds": ["PJiqz1RHkdtGE"],
         "giphyQuery": "super speed"
       },
       "bothQuip": "Les deux. Tu soulèves la voiture et tu cours avec. Les dépanneuses te craignent.",
@@ -15641,7 +15641,7 @@
         "origin": "L’océan",
         "line": "Explorer les fonds marins, sans bouteille.",
         "quip": "Team respirer sous l’eau : tu fais la conversation aux poissons. Ils ne répondent pas.",
-        "giphyIds": [],
+        "giphyIds": ["9PpAxND37n0pJzEe6k"],
         "giphyQuery": "breathing underwater"
       },
       "b": {
@@ -15649,7 +15649,7 @@
         "origin": "La banquise",
         "line": "Le pôle Nord en t-shirt.",
         "quip": "Team jamais froid : t-shirt en janvier, et tout le monde te tend son pull. Non merci.",
-        "giphyIds": [],
+        "giphyIds": ["6fEId3xLGuS89yttzv"],
         "giphyQuery": "snow t-shirt"
       },
       "bothQuip": "Les deux. Plongée sous la banquise, en maillot de bain. Les phoques sont impressionnés.",
@@ -15663,7 +15663,7 @@
         "origin": "La nature",
         "line": "Enfin savoir ce que pense ton chat.",
         "quip": "Team animaux : tu as enfin compris ton chat. Pour lui, tu fais partie du personnel.",
-        "giphyIds": [],
+        "giphyIds": ["7dSZwl3gRE1ji"],
         "giphyQuery": "talking to animals"
       },
       "b": {
@@ -15671,7 +15671,7 @@
         "origin": "Le monde",
         "line": "Enfin comprendre ce que disent les touristes.",
         "quip": "Team toutes les langues : en vacances, tu écoutes ce que disent les touristes. Et tu ris en douce.",
-        "giphyIds": [],
+        "giphyIds": ["FVZoYkTx3cuVCkEavD"],
         "giphyQuery": "translator languages"
       },
       "bothQuip": "Les deux. Tu traduis le chat pour les touristes. Ils repartent avec des étoiles dans les yeux.",
@@ -15685,7 +15685,7 @@
         "origin": "Tes mains",
         "line": "Un rhume, une fracture, un cœur brisé.",
         "quip": "Team guérir les autres : ton salon est devenu une salle d’attente. Le dimanche aussi.",
-        "giphyIds": [],
+        "giphyIds": ["H2Klmtq2e2dvTUnSFC"],
         "giphyQuery": "healing hands"
       },
       "b": {
@@ -15693,7 +15693,7 @@
         "origin": "Ton corps",
         "line": "Plus jamais de rhume, plus jamais de vaccin raté.",
         "quip": "Team jamais malade : tout le bureau tousse. Toi, tu fredonnes.",
-        "giphyIds": [],
+        "giphyIds": ["7kbEhOfZzxNPTerRRz"],
         "giphyQuery": "healthy strong"
       },
       "bothQuip": "Les deux. Tu soignes tout le monde sans jamais rien attraper. Le médecin du quartier te boude.",
@@ -15707,7 +15707,7 @@
         "origin": "Le ciel",
         "line": "Du soleil pour tes vacances, de la neige pour Noël.",
         "quip": "Team météo : grand soleil pour ton mariage, averse sur le barbecue du voisin qui fait trop de bruit.",
-        "giphyIds": [],
+        "giphyIds": ["uC6hTPYD8utkA5r49D"],
         "giphyQuery": "weather control"
       },
       "b": {
@@ -15715,7 +15715,7 @@
         "origin": "La ville",
         "line": "Vert, à chaque fois, partout.",
         "quip": "Team feux rouges : tu traverses la ville au vert. Les autres conducteurs te soupçonnent.",
-        "giphyIds": [],
+        "giphyIds": ["l3aGg4bjKproAsUYlN"],
         "giphyQuery": "green traffic light"
       },
       "bothQuip": "Les deux. Soleil et feux verts : la plus belle route des vacances du monde.",
@@ -15729,7 +15729,7 @@
         "origin": "Hier, et avant",
         "line": "Voir les dinosaures, et éviter tes erreurs.",
         "quip": "Team passé : tu retournes au collège revoir ta coupe de cheveux. Tu reviens tout de suite.",
-        "giphyIds": [],
+        "giphyIds": ["fRm4hhcT7y3wEUgzlo"],
         "giphyQuery": "time travel past"
       },
       "b": {
@@ -15737,7 +15737,7 @@
         "origin": "Demain, et après",
         "line": "Voir les voitures volantes, et les résultats du loto.",
         "quip": "Team futur : tu rapportes les résultats du loto. Et une trottinette volante.",
-        "giphyIds": [],
+        "giphyIds": ["AEfnicwkWOcntGEKDy"],
         "giphyQuery": "futuristic city"
       },
       "bothQuip": "Les deux. Un aller-retour dans le temps chaque week-end. Ton agenda est un casse-tête.",
@@ -15751,7 +15751,7 @@
         "origin": "Les autres héros",
         "line": "Tous les pouvoirs, à condition de les toucher.",
         "quip": "Team copier : tu serres la main de tout le monde. Absolument tout le monde.",
-        "giphyIds": [],
+        "giphyIds": ["YsyTMQMGTIq8A6ggYL"],
         "giphyQuery": "copy powers"
       },
       "b": {
@@ -15759,7 +15759,7 @@
         "origin": "Les autres héros",
         "line": "Plus personne n’a de pouvoir. Sauf toi.",
         "quip": "Team effacer : plus de super-héros, plus de méchants. Toi, tu gardes ton pouvoir. C’est louche.",
-        "giphyIds": [],
+        "giphyIds": ["FR2ktVe8rNofZmnxIt"],
         "giphyQuery": "power absorb"
       },
       "bothQuip": "Les deux. Tu copies, puis tu effaces. Le méchant le plus efficace de l’histoire.",
@@ -15773,7 +15773,7 @@
         "origin": "La taille d’une fourmi",
         "line": "Passer sous les portes, et rester en vie.",
         "quip": "Team rétrécir : tu vis dans une maison de poupée. Le loyer est imbattable.",
-        "giphyIds": [],
+        "giphyIds": ["xUOwFZAYt391yoYAuc"],
         "giphyQuery": "Ant-Man"
       },
       "b": {
@@ -15781,7 +15781,7 @@
         "origin": "La taille d’un immeuble",
         "line": "Voir par-dessus les foules, et les toits.",
         "quip": "Team grandir : aux concerts, tu vois tout. Les gens derrière toi, rien.",
-        "giphyIds": [],
+        "giphyIds": ["xT5LMLMASVaUd4uCfm"],
         "giphyQuery": "giant"
       },
       "bothQuip": "Les deux. Minuscule au cinéma, immense au concert. Le placement idéal.",
@@ -15795,7 +15795,7 @@
         "origin": "Ton visage",
         "line": "Devenir n’importe qui, en un instant.",
         "quip": "Team apparence : tu te présentes trois fois au même entretien, avec trois têtes différentes.",
-        "giphyIds": [],
+        "giphyIds": ["iAENKkUoau4TE59Ubs"],
         "giphyQuery": "shapeshifter"
       },
       "b": {
@@ -15803,7 +15803,7 @@
         "origin": "Ta gorge",
         "line": "Imiter n’importe qui, à la perfection.",
         "quip": "Team voix : tu appelles ton patron avec la voix de ta mère pour excuser ton retard.",
-        "giphyIds": [],
+        "giphyIds": ["l2Je717qrJ0E88O64"],
         "giphyQuery": "voice impression"
       },
       "bothQuip": "Les deux. Devenir n’importe qui, et parler comme lui. Une agence d’espionnage complète, et c’est toi.",
@@ -15817,7 +15817,7 @@
         "origin": "Ton esprit",
         "line": "Déplacer les objets par la pensée. La télécommande vient toute seule.",
         "quip": "Team télékinésie : la télécommande arrive toute seule. Ton canapé et toi ne vous quittez plus.",
-        "giphyIds": [],
+        "giphyIds": ["MNSMJHZTlv7TVAObMc"],
         "giphyQuery": "telekinesis"
       },
       "b": {
@@ -15825,7 +15825,7 @@
         "origin": "Tes mains",
         "line": "Allumer le barbecue d’un regard.",
         "quip": "Team feu : le barbecue s’allume en une seconde. Les saucisses, elles, brûlent toujours.",
-        "giphyIds": [],
+        "giphyIds": ["kgyLlpe3YCkmI"],
         "giphyQuery": "fire powers"
       },
       "bothQuip": "Les deux. Les saucisses volent jusqu’au barbecue. Les voisins filment.",
@@ -15839,7 +15839,7 @@
         "origin": "Les océans",
         "line": "Faire des vagues, littéralement.",
         "quip": "Team eau : tu arroses les plantes d’un geste. Et le voisin qui tond le dimanche.",
-        "giphyIds": [],
+        "giphyIds": ["5fiHGcQ7mQC9DekqqO"],
         "giphyQuery": "water bending"
       },
       "b": {
@@ -15847,7 +15847,7 @@
         "origin": "Le vent",
         "line": "Sécher tes cheveux, et voler les chapeaux.",
         "quip": "Team air : tes cheveux sèchent en deux secondes. Ta coiffure, en revanche…",
-        "giphyIds": [],
+        "giphyIds": ["okbsitekSglmZyuriF"],
         "giphyQuery": "air bending"
       },
       "bothQuip": "Les deux. La pluie et le vent : la météo de Brest, c’est toi.",
@@ -15861,7 +15861,7 @@
         "origin": "Tes yeux",
         "line": "Découper n’importe quoi, d’un regard.",
         "quip": "Team laser : tu découpes la pizza d’un regard. Des parts parfaites, à chaque fois.",
-        "giphyIds": [],
+        "giphyIds": ["XL6G3Ss3zLcxd1vYSM"],
         "giphyQuery": "laser eyes"
       },
       "b": {
@@ -15869,7 +15869,7 @@
         "origin": "Tes yeux aussi",
         "line": "Voir à travers les murs, et dans les cadeaux de Noël.",
         "quip": "Team rayons X : tu sais ce qu’il y a dans tes cadeaux. Noël a perdu tout son charme.",
-        "giphyIds": [],
+        "giphyIds": ["xT5LMFggMgSSWN8hI4"],
         "giphyQuery": "x-ray vision"
       },
       "bothQuip": "Les deux. Tu regardes à travers le mur, puis tu fais un trou dedans. Le voisin n’a pas apprécié.",
@@ -15883,7 +15883,7 @@
         "origin": "Tes oreilles",
         "line": "Entendre tous les secrets, même au fond de la salle.",
         "quip": "Team super-ouïe : tu entends ce que disent les voisins. C’est surtout à ton sujet.",
-        "giphyIds": [],
+        "giphyIds": ["1nc2DHFC0zhYV7IYWL"],
         "giphyQuery": "super hearing"
       },
       "b": {
@@ -15891,7 +15891,7 @@
         "origin": "Ton nez",
         "line": "Sentir les croissants à trois kilomètres.",
         "quip": "Team super-odorat : tu sais ce que mange tout l’immeuble. Le mardi, c’est chou-fleur.",
-        "giphyIds": [],
+        "giphyIds": ["chJ1qEmY3Okl2bqjBy"],
         "giphyQuery": "smelling"
       },
       "bothQuip": "Les deux. Tu entends tout, tu sens tout. Le métro est devenu ton pire cauchemar.",
@@ -15905,7 +15905,7 @@
         "origin": "Ton cerveau",
         "line": "Tu te souviens de tout. Même de ce que tu voudrais oublier.",
         "quip": "Team mémoire photographique : chaque gaffe depuis 1998, en haute définition. Surtout à 3 h du matin.",
-        "giphyIds": [],
+        "giphyIds": ["A1oBMukTqFfkoY1HiH"],
         "giphyQuery": "photographic memory"
       },
       "b": {
@@ -15913,7 +15913,7 @@
         "origin": "Ton oreiller",
         "line": "Un livre sous l’oreiller, et tu le sais par cœur.",
         "quip": "Team une nuit : un dictionnaire sous l’oreiller. Au réveil, un torticolis et le mot « zygomatique ».",
-        "giphyIds": [],
+        "giphyIds": ["IPbS5R4fSUl5S"],
         "giphyQuery": "learning fast"
       },
       "bothQuip": "Les deux. Tu apprends tout et tu retiens tout. Les jeux télévisés ont peur de toi.",
@@ -15927,7 +15927,7 @@
         "origin": "Le temps",
         "line": "Toujours le même âge, toujours la même tête.",
         "quip": "Team jamais vieillir : à 60 ans, on te demande encore ta carte d’identité à la caisse.",
-        "giphyIds": [],
+        "giphyIds": ["g5swcOYfSN1TTMn23E"],
         "giphyQuery": "forever young"
       },
       "b": {
@@ -15935,7 +15935,7 @@
         "origin": "Ton corps",
         "line": "Toutes les blessures disparaissent en une seconde.",
         "quip": "Team guérir de tout : le petit orteil contre le meuble ? Une seconde, et c’est passé. Le rêve.",
-        "giphyIds": [],
+        "giphyIds": ["74MLruEFGOjqGMBhzG"],
         "giphyQuery": "Wolverine healing"
       },
       "bothQuip": "Les deux. Pas de rides, pas de bobos. Les crèmes de jour ont fait faillite.",
@@ -15957,7 +15957,7 @@
         "origin": "Ta main verte",
         "line": "Une forêt en dix minutes.",
         "quip": "Team faire pousser : une forêt dans ton salon. Le bail ne l’interdisait pas.",
-        "giphyIds": [],
+        "giphyIds": ["7vPSMFdu3aWOs"],
         "giphyQuery": "growing plants fast"
       },
       "bothQuip": "Les deux. Un potager qui pousse en dix minutes et qui fait la conversation. Le plus bavard du quartier.",
@@ -15979,7 +15979,7 @@
         "origin": "Le supermarché",
         "line": "Toujours la bonne file, toujours la première.",
         "quip": "Team caisse rapide : tu arrives, une caisse ouvre. Les autres clients ont des soupçons.",
-        "giphyIds": [],
+        "giphyIds": ["3o6MbbiUsH3El8WywE"],
         "giphyQuery": "supermarket checkout"
       },
       "bothQuip": "Les deux. La place devant la porte et la caisse vide. Les courses en quatre minutes chrono.",
@@ -16023,7 +16023,7 @@
         "origin": "Toi",
         "line": "Tu es un routeur ambulant.",
         "quip": "Team Wi-Fi partout : tout le monde veut s’asseoir à côté de toi. Pour le réseau, pas pour toi.",
-        "giphyIds": [],
+        "giphyIds": ["8cH8I4uGzRtlS6qKHV"],
         "giphyQuery": "wifi"
       },
       "bothQuip": "Les deux. Prise humaine et routeur ambulant. Les festivals te paient pour venir.",
@@ -16067,7 +16067,7 @@
         "origin": "Le lac",
         "line": "Traverser la rivière sans se mouiller.",
         "quip": "Team marcher sur l’eau : tu traverses la piscine municipale à pied. Le maître-nageur siffle.",
-        "giphyIds": [],
+        "giphyIds": ["xv7X4klTt9MIcenIIy"],
         "giphyQuery": "walking on water"
       },
       "bothQuip": "Les deux. Tu traverses la digue, puis tu marches sur le lac. Les pêcheurs ont du mal à suivre.",
@@ -16103,7 +16103,7 @@
         "origin": "Les fourmis",
         "line": "Une armée de fourmis à tes ordres.",
         "quip": "Team insectes : les fourmis rangent ta cuisine. Les moustiques piquent le voisin.",
-        "giphyIds": [],
+        "giphyIds": ["iQ7ptPWCastKxjezsS"],
         "giphyQuery": "ant army"
       },
       "b": {
@@ -16111,7 +16111,7 @@
         "origin": "Les pigeons",
         "line": "Une escadrille de pigeons à tes ordres.",
         "quip": "Team oiseaux : les pigeons livrent ton courrier. Et ils visent les voitures mal garées.",
-        "giphyIds": [],
+        "giphyIds": ["jZfHuStqs1DzO"],
         "giphyQuery": "flock of birds"
       },
       "bothQuip": "Les deux. Une armée qui vole et qui rampe. Hitchcock serait fier de toi.",
@@ -16133,7 +16133,7 @@
         "origin": "Le magnétisme",
         "line": "Plier les voitures, et retrouver tes clés.",
         "quip": "Team métal : tes clés reviennent à toi. Avec toutes les cuillères de la cuisine.",
-        "giphyIds": [],
+        "giphyIds": ["m1f4dtsN7hWbC"],
         "giphyQuery": "Magneto"
       },
       "bothQuip": "Les deux. Tu soulèves les voitures et tu les recharges au passage. La dépanneuse du futur.",
@@ -16147,7 +16147,7 @@
         "origin": "Toi, en double",
         "line": "Un toi au travail, un toi à la sieste.",
         "quip": "Team se dupliquer : un toi au travail, un toi à la sieste. Ils se disputent pour la sieste.",
-        "giphyIds": [],
+        "giphyIds": ["9vk7uNCSJaOqI"],
         "giphyQuery": "clones"
       },
       "b": {
@@ -16155,7 +16155,7 @@
         "origin": "Ton torse",
         "line": "Tout faire en même temps, et bien.",
         "quip": "Team quatre bras : tu manges, tu bois, tu écris un message et tu applaudis. En même temps.",
-        "giphyIds": [],
+        "giphyIds": ["v82c7PfBPw9sc4XfRI"],
         "giphyQuery": "four arms"
       },
       "bothQuip": "Les deux. Deux toi, quatre bras chacun. Le déménagement le plus rapide de l’histoire.",
@@ -16170,7 +16170,7 @@
         "origin": "Ton GPS intérieur",
         "line": "Ne jamais te perdre, nulle part.",
         "quip": "Team orientation : tu retrouves ta voiture dans le parking de l’aéroport. Du premier coup.",
-        "giphyIds": [],
+        "giphyIds": ["lWSFOPwzd2JuE"],
         "giphyQuery": "compass"
       },
       "b": {
@@ -16200,7 +16200,7 @@
         "origin": "Ta montre aussi",
         "line": "Le temps de trouver la réplique parfaite.",
         "quip": "Team pause : une minute pour trouver la réplique parfaite. Et tu reviens avec « Ah oui ? ». Bravo.",
-        "giphyIds": [],
+        "giphyIds": ["tB8Wl0JABkSkQa7vGE"],
         "giphyQuery": "pause time"
       },
       "bothQuip": "Les deux. Pause, réflexion, rembobinage. Plus une seule conversation ratée.",
@@ -16222,7 +16222,7 @@
         "origin": "Tes yeux, le jour",
         "line": "Lire le panneau de l’autoroute depuis la maison.",
         "quip": "Team voir loin : tu lis le menu du restaurant d’en face. Depuis ton canapé.",
-        "giphyIds": [],
+        "giphyIds": ["l378b59fSuMV12tzO"],
         "giphyQuery": "binoculars"
       },
       "bothQuip": "Les deux. Tu vois loin, même la nuit. Les hiboux sont jaloux.",
@@ -16244,7 +16244,7 @@
         "origin": "Tes mains",
         "line": "Un orage personnel, sur commande.",
         "quip": "Team éclairs : un orage sur commande. Pratique pour annuler un pique-nique gênant.",
-        "giphyIds": [],
+        "giphyIds": ["3o7qE4opCd6f1NJeuY"],
         "giphyQuery": "lightning hands"
       },
       "bothQuip": "Les deux. Spider-Man et Thor dans le même costume. Tu ferais un malheur au carnaval.",
@@ -16258,7 +16258,7 @@
         "origin": "Ta table",
         "line": "Une raclette, en été, en deux secondes.",
         "quip": "Team plats : une raclette au sommet du mont Blanc. Pourquoi pas ?",
-        "giphyIds": [],
+        "giphyIds": ["CuesCcVxx4XcQEiK6v"],
         "giphyQuery": "food appearing"
       },
       "b": {
@@ -16266,7 +16266,7 @@
         "origin": "Ton verre",
         "line": "Un chocolat chaud, en randonnée, en deux secondes.",
         "quip": "Team boissons : un chocolat chaud en plein désert. Toute la caravane veut voyager avec toi.",
-        "giphyIds": [],
+        "giphyIds": ["AEz5EI53CrZ6e8hFQ3"],
         "giphyQuery": "drink appearing"
       },
       "bothQuip": "Les deux. Un repas complet, boisson comprise, partout. Les restaurants ont fermé.",
@@ -16280,7 +16280,7 @@
         "origin": "Le loto",
         "line": "Gagner à tous les jeux de hasard.",
         "quip": "Team chance : tu as gagné au loto, au tiercé et au Monopoly. Le même jour.",
-        "giphyIds": [],
+        "giphyIds": ["S3iECKEUmFXBvRaGbB"],
         "giphyQuery": "winning lottery"
       },
       "b": {
@@ -16302,7 +16302,7 @@
         "origin": "La forêt",
         "line": "Devenir loup, aigle, ou chat de canapé.",
         "quip": "Team animal : loup les soirs de pleine lune, chat de canapé tous les autres soirs.",
-        "giphyIds": [],
+        "giphyIds": ["26Bu56vqo1MeN1wMo"],
         "giphyQuery": "animal transformation"
       },
       "b": {
@@ -16324,7 +16324,7 @@
         "origin": "Ton corps",
         "line": "S’étirer, s’enrouler, passer partout.",
         "quip": "Team élasticité : tu attrapes la télécommande sous le canapé sans te lever.",
-        "giphyIds": [],
+        "giphyIds": ["ZHo5cnrfH5XSnHvkkf"],
         "giphyQuery": "elastic powers"
       },
       "b": {
@@ -16332,7 +16332,7 @@
         "origin": "Ton corps aussi",
         "line": "Rien ne te blesse. Même pas les pièces de Lego.",
         "quip": "Team peau d’acier : tu marches pieds nus sur les Lego. Et tu ris.",
-        "giphyIds": [],
+        "giphyIds": ["9Y3Kw86ap00dltSDSf"],
         "giphyQuery": "steel skin"
       },
       "bothQuip": "Les deux. Élastique et indestructible : le saut à l’élastique, sans élastique.",
@@ -16368,7 +16368,7 @@
         "origin": "Les yeux des autres",
         "line": "Faire voir n’importe quoi à n’importe qui.",
         "quip": "Team illusions : tu fais croire à ton chat que sa gamelle est pleine. Il n’y croit pas.",
-        "giphyIds": [],
+        "giphyIds": ["S5talOH1sXluytrudb"],
         "giphyQuery": "illusion magic"
       },
       "b": {
@@ -16390,7 +16390,7 @@
         "origin": "Ta bouche",
         "line": "Du feu, quand tu veux. Attention aux bougies.",
         "quip": "Team souffle de dragon : tu souffles les bougies d’anniversaire. Et le gâteau avec.",
-        "giphyIds": [],
+        "giphyIds": ["DYWl99j1LFF2o"],
         "giphyQuery": "fire breathing"
       },
       "b": {
@@ -16398,7 +16398,7 @@
         "origin": "Tes mains",
         "line": "Tout ce que tu touches gèle. Pratique pour les boissons.",
         "quip": "Team toucher glacé : boissons fraîches à volonté. Les poignées de main, beaucoup moins populaires.",
-        "giphyIds": [],
+        "giphyIds": ["JpVnWXqn2hwZ2"],
         "giphyQuery": "ice powers"
       },
       "bothQuip": "Les deux. Le chaud et le froid, sans prévenir. Tu es une douche d’hôtel.",
@@ -16412,7 +16412,7 @@
         "origin": "Le ciel",
         "line": "Comme Superman, les bras en avant.",
         "quip": "Team cape : les bras en avant, la cape au vent. Et le vent qui te la colle sur la figure.",
-        "giphyIds": [],
+        "giphyIds": ["MxZBuBBPqdCQU"],
         "giphyQuery": "Superman flying"
       },
       "b": {
@@ -16420,7 +16420,7 @@
         "origin": "Le ciel aussi",
         "line": "Comme Iron Man, avec du bruit.",
         "quip": "Team réacteurs : tu décolles à 7 h du matin, et tout le quartier le sait.",
-        "giphyIds": [],
+        "giphyIds": ["L82zFFHcJqww0"],
         "giphyQuery": "Iron Man flying"
       },
       "bothQuip": "Les deux. Une cape et des réacteurs. La cape a pris feu.",
@@ -16434,7 +16434,7 @@
         "origin": "L’au-delà",
         "line": "Des conversations très, très anciennes.",
         "quip": "Team fantômes : ton arrière-arrière-grand-oncle te raconte 1870. Pendant des heures.",
-        "giphyIds": [],
+        "giphyIds": ["TWViwVSWC1yNT9dMs1"],
         "giphyQuery": "ghosts"
       },
       "b": {
@@ -16456,7 +16456,7 @@
         "origin": "Les balles",
         "line": "Le monde au ralenti, comme dans Matrix.",
         "quip": "Team ralentir : tu évites les balles comme Neo. Surtout les éclaboussures de sauce tomate.",
-        "giphyIds": [],
+        "giphyIds": ["cZAnraLb4r4li"],
         "giphyQuery": "bullet time"
       },
       "b": {
@@ -16464,7 +16464,7 @@
         "origin": "Les files d’attente",
         "line": "Les réunions passent en dix secondes.",
         "quip": "Team accélérer : la réunion du lundi dure dix secondes. Les vacances, tu n’y touches pas.",
-        "giphyIds": [],
+        "giphyIds": ["l4EpcRvRrqeaDwW5O"],
         "giphyQuery": "fast forward"
       },
       "bothQuip": "Les deux. Accélérer le travail, ralentir le week-end. La semaine idéale.",
@@ -16486,7 +16486,7 @@
         "origin": "Le canapé",
         "line": "Enfin savoir pourquoi il renverse ton verre.",
         "quip": "Team chats : il renverse ton verre « pour voir ». C’est tout. Il n’y a rien de plus profond.",
-        "giphyIds": [],
+        "giphyIds": ["1iu8uG2cjYFZS6wTxv"],
         "giphyQuery": "cat pushing glass"
       },
       "bothQuip": "Les deux. Tu fais l’interprète entre le bébé et le chat. Ils complotent.",
@@ -16500,7 +16500,7 @@
         "origin": "Les serrures",
         "line": "Plus besoin de clés, nulle part.",
         "quip": "Team portes : plus de clés, plus de serrurier. Plus jamais à la porte en pyjama.",
-        "giphyIds": [],
+        "giphyIds": ["McJ3mvWeAQLiKLVIbo"],
         "giphyQuery": "unlocking door"
       },
       "b": {
@@ -16545,7 +16545,7 @@
         "origin": "Krypton",
         "line": "Voler, la force, les yeux laser.",
         "quip": "Team Superman : voler, la force, les yeux laser. Et une paire de lunettes comme seul déguisement.",
-        "giphyIds": [],
+        "giphyIds": ["FiBzv5FRE85PO"],
         "giphyQuery": "Superman"
       },
       "b": {
@@ -16589,7 +16589,7 @@
         "origin": "Poudlard",
         "line": "Tous les sorts, à condition de bien prononcer.",
         "quip": "Team baguette : « Wingardium Leviosa ». Raté. La télécommande a pris feu.",
-        "giphyIds": [],
+        "giphyIds": ["fkG8iikX3nZRu"],
         "giphyQuery": "magic wand"
       },
       "b": {
@@ -17603,7 +17603,7 @@
         "origin": "Le Hobbit · 1937",
         "line": "Un dragon allongé sur une montagne d’or.",
         "quip": "Team Smaug : tu dors sur ton trésor, et tu sais exactement combien de pièces il contient.",
-        "giphyIds": [],
+        "giphyIds": ["2JTJ3jA3N6rDy"],
         "giphyQuery": "Smaug"
       },
       "b": {
@@ -17713,7 +17713,7 @@
         "origin": "Le pôle Nord",
         "line": "Ils fabriquent les jouets du père Noël.",
         "quip": "Team lutins : tu emballes les cadeaux en un temps record. Avec un chapeau pointu.",
-        "giphyIds": [],
+        "giphyIds": ["kcrPLLeGJjgswu47h9"],
         "giphyQuery": "elves christmas"
       },
       "b": {
@@ -17810,7 +17810,7 @@
         "origin": "Disney · 1937",
         "line": "« Miroir, mon beau miroir… »",
         "quip": "Team Reine : « Miroir, mon beau miroir… » Tu le dis à ton téléphone, en mode selfie.",
-        "giphyIds": [],
+        "giphyIds": ["uElxuHGtIuK0o"],
         "giphyQuery": "Evil Queen Snow White"
       },
       "bothQuip": "Les deux. Une maison qui marche et un miroir qui parle. Ton intérieur est très connecté.",
@@ -25970,7 +25970,7 @@
         "origin": "Le quai",
         "line": "Vingt minutes à attendre, et l’esprit tranquille.",
         "quip": "Team en avance : tu connais le numéro du quai avant que le panneau l’affiche.",
-        "giphyIds": [],
+        "giphyIds": ["irBNQ1kU5Nuhy"],
         "giphyQuery": "waiting train"
       },
       "b": {
@@ -25992,7 +25992,7 @@
         "origin": "Le matin",
         "line": "Une chambre nette, et une journée qui commence bien.",
         "quip": "Team faire son lit : ton oreiller a des angles. Comment, personne ne le sait.",
-        "giphyIds": [],
+        "giphyIds": ["W8BTuc8V8GV8s"],
         "giphyQuery": "making bed"
       },
       "b": {
@@ -26000,7 +26000,7 @@
         "origin": "Le matin aussi",
         "line": "À quoi bon, on y retourne ce soir.",
         "quip": "Team jamais : ta couette garde la forme exacte de ta nuit.",
-        "giphyIds": [],
+        "giphyIds": ["dKvFW0s4ei3ub59Ga2"],
         "giphyQuery": "messy bed"
       },
       "bothQuip": "Les deux. Tu fais ton lit… quand quelqu’un vient à la maison.",
@@ -26015,7 +26015,7 @@
         "origin": "Le thermostat",
         "line": "Un pull, et la planète qui te remercie.",
         "quip": "Team 19 °C : tu dis « mets un pull » à tout le monde. Et tu en portes deux.",
-        "giphyIds": [],
+        "giphyIds": ["QOKrI2RAfc6ZWa0OU0"],
         "giphyQuery": "sweater cozy"
       },
       "b": {
@@ -26023,7 +26023,7 @@
         "origin": "Le thermostat aussi",
         "line": "Un t-shirt en plein hiver.",
         "quip": "Team 23 °C : tu as monté le thermostat en douce. Encore.",
-        "giphyIds": [],
+        "giphyIds": ["69DlS9yQ3TmHgiKbDW"],
         "giphyQuery": "warm home"
       },
       "bothQuip": "Les deux. 19 °C pour la planète, une bouillotte pour toi. Tout le monde est content.",
@@ -26111,7 +26111,7 @@
         "origin": "La politesse à la française",
         "line": "Arriver à l’heure chez quelqu’un ? Ça ne se fait pas.",
         "quip": "Team quart d’heure : chez toi, « j’arrive » veut dire que tu cherches encore tes clés.",
-        "giphyIds": [],
+        "giphyIds": ["7kn27lnYSAE9O"],
         "giphyQuery": "running late"
       },
       "bothQuip": "Les deux. À l’heure au travail, en retard chez les amis. La ponctualité à géométrie variable.",
@@ -26155,7 +26155,7 @@
         "origin": "Les notifications",
         "line": "Une alerte quinze minutes avant. Puis une autre cinq minutes avant.",
         "quip": "Team téléphone : tu as programmé un rappel pour penser à lire tes rappels.",
-        "giphyIds": [],
+        "giphyIds": ["LO2rz1Aq7dnSZ3eYSg"],
         "giphyQuery": "phone calendar"
       },
       "bothQuip": "Les deux. Tout est noté deux fois, et aucune des deux versions n’est à jour.",
@@ -26169,7 +26169,7 @@
         "origin": "La planche de la buanderie",
         "line": "Des plis nets, et une chemise impeccable.",
         "quip": "Team repasser : tu repasses les torchons. Et les tee-shirts. Et, parfois, les chaussettes.",
-        "giphyIds": [],
+        "giphyIds": ["l4EphLa7hTn6R9Vn2"],
         "giphyQuery": "ironing"
       },
       "b": {
@@ -26177,7 +26177,7 @@
         "origin": "Le cintre magique",
         "line": "Ça se défroisse en le portant. Il paraît.",
         "quip": "Team jamais : ton fer à repasser est encore dans son carton. Depuis le déménagement.",
-        "giphyIds": [],
+        "giphyIds": ["0LxLpU1HIBgc45Z68b"],
         "giphyQuery": "wrinkled shirt"
       },
       "bothQuip": "Les deux. Tu repasses le col et les poignets. Le reste est caché sous le pull.",
@@ -26191,7 +26191,7 @@
         "origin": "La boîte aux lettres",
         "line": "Tout est lu, trié, classé. Le jour même.",
         "quip": "Team courrier ouvert : tu as un classeur par sorte de papiers. Avec des intercalaires.",
-        "giphyIds": [],
+        "giphyIds": ["l2JhJmZxibUVOMAPm"],
         "giphyQuery": "opening mail"
       },
       "b": {
@@ -26199,7 +26199,7 @@
         "origin": "Le meuble de l’entrée",
         "line": "Elle grandit. Personne n’ose y toucher.",
         "quip": "Team pile de courrier : quelque part dans ta pile dort une lettre urgente de 2022.",
-        "giphyIds": [],
+        "giphyIds": ["dRxirBajXuwurFdiLT"],
         "giphyQuery": "pile of mail"
       },
       "bothQuip": "Les deux. Les colis, tout de suite. Les lettres des impôts, beaucoup moins.",
