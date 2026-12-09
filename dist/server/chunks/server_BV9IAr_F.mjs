@@ -26613,6 +26613,14 @@ var ui_texts_fr_default = {
 	},
 	projects: [
 		{
+			"kind": "EMOJIS SVG · 2026",
+			"title": "Gros Trait",
+			"text": "234 emojis dessinés au gros trait noir, avec des aplats de couleur francs. Gratuits, en SVG, faits pour être affichés en grand.",
+			"url": "https://gros-trait.fr/",
+			"cta": "gros-trait.fr",
+			"repo": "https://github.com/MZA-code/gros-trait"
+		},
+		{
 			"kind": "JEU · 2026",
 			"title": "LATENCE",
 			"text": "Escape game de plus d’une heure, joué sur un Minitel recréé dans le navigateur, quelque part entre la Terre et Mars.",
@@ -27359,7 +27367,8 @@ var UiTextsSchema = z.object({
 		title: text,
 		text,
 		url: z.url(),
-		cta: text
+		cta: text,
+		repo: z.url().optional()
 	}))
 });
 // src/data/parse.ts
