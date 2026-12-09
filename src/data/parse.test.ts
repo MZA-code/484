@@ -19,6 +19,7 @@ describe('UI texts file', () => {
     for (const project of ui.projects) {
       expect(project.url.startsWith('https://')).toBe(true);
       expect(project.url).not.toContain(NARROW_NBSP);
+      if (project.repo) expect(project.repo.startsWith('https://')).toBe(true);
     }
   });
 

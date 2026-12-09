@@ -507,7 +507,9 @@ export const UiTextsSchema = z.object({
     related: template('category'),
     categoryLink: template('n', 'category'),
   }),
-  projects: z.array(z.object({ kind: text, title: text, text, url: z.url(), cta: text })),
+  projects: z.array(
+    z.object({ kind: text, title: text, text, url: z.url(), cta: text, repo: z.url().optional() }),
+  ),
 });
 
 export type Theme = z.infer<typeof ThemeSchema>;
