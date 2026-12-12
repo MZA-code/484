@@ -18106,7 +18106,7 @@ var rivalries_default = {
 				"origin": "L’Asie",
 				"line": "Le plus grand de tous les félins.",
 				"quip": "Team tigre : des rayures, de la classe, et tu sais nager. Le lion, non.",
-				"giphyIds": [],
+				"giphyIds": ["oj3ikZnoJBp2Oq7yBX"],
 				"giphyQuery": "tiger"
 			},
 			"bothQuip": "Les deux. Le ligre, croisement du lion et du tigre. Il existe, vraiment.",
@@ -18120,7 +18120,7 @@ var rivalries_default = {
 				"origin": "L’océan",
 				"line": "Intelligent, joueur, et toujours souriant.",
 				"quip": "Team dauphin : toujours le sourire, même le lundi. On se demande comment.",
-				"giphyIds": [],
+				"giphyIds": ["t64o8WukSJwqY"],
 				"giphyQuery": "dolphin"
 			},
 			"b": {
@@ -18150,7 +18150,7 @@ var rivalries_default = {
 				"origin": "La forêt aussi",
 				"line": "Elle n’en a pas. C’est tout.",
 				"quip": "Team chouette : pas d’aigrettes. Juste la classe. Et un nom qui veut dire « super ».",
-				"giphyIds": [],
+				"giphyIds": ["pP9mqMOj2eY5a"],
 				"giphyQuery": "barn owl"
 			},
 			"bothQuip": "Les deux. Tu ne sais pas les distinguer, mais tu les aimes tous.",
@@ -18164,7 +18164,7 @@ var rivalries_default = {
 				"origin": "Le clapier",
 				"line": "Des oreilles, des carottes, et des sauts de joie.",
 				"quip": "Team lapin : une carotte, et tu fais des petits bonds de joie. Au sens figuré, on espère.",
-				"giphyIds": [],
+				"giphyIds": ["AXmgkbAArNg6A"],
 				"giphyQuery": "bunny"
 			},
 			"b": {
@@ -18186,7 +18186,7 @@ var rivalries_default = {
 				"origin": "La canopée",
 				"line": "Descend de son arbre une fois par semaine.",
 				"quip": "Team paresseux : tu descends de ton lit une fois par semaine. Pour les courses.",
-				"giphyIds": [],
+				"giphyIds": ["1xkMJIvxeKiDS"],
 				"giphyQuery": "sloth"
 			},
 			"b": {
@@ -18194,7 +18194,7 @@ var rivalries_default = {
 				"origin": "Le jardin",
 				"line": "Elle a tout son temps. Vraiment tout.",
 				"quip": "Team tortue : tu as tout ton temps. Ton entourage, beaucoup moins.",
-				"giphyIds": [],
+				"giphyIds": ["cYpV2OjeIyBRu5GpHQ"],
 				"giphyQuery": "tortoise"
 			},
 			"bothQuip": "Les deux. Tu finiras de lire cette phrase dans trois jours.",
@@ -18208,7 +18208,7 @@ var rivalries_default = {
 				"origin": "La savane",
 				"line": "Un cou immense, avec seulement sept vertèbres.",
 				"quip": "Team girafe : en concert, tu vois tout. Les gens derrière toi, rien du tout.",
-				"giphyIds": [],
+				"giphyIds": ["HnYWNVA412Qd75WY49"],
 				"giphyQuery": "giraffe"
 			},
 			"b": {
@@ -18230,7 +18230,7 @@ var rivalries_default = {
 				"origin": "Les fonds marins",
 				"line": "Huit bras, trois cœurs, du sang bleu.",
 				"quip": "Team pieuvre : huit bras pour faire huit choses à la fois. Et trois cœurs pour tout ressentir.",
-				"giphyIds": [],
+				"giphyIds": ["ZA1RFjPsYTVbOpI5dk"],
 				"giphyQuery": "octopus"
 			},
 			"b": {
@@ -18252,7 +18252,7 @@ var rivalries_default = {
 				"origin": "La ruche",
 				"line": "Elle danse pour indiquer les fleurs.",
 				"quip": "Team abeille : tu danses pour indiquer le bon restaurant. Tes amis ne comprennent pas toujours.",
-				"giphyIds": [],
+				"giphyIds": ["8shyTgbZKKLzW"],
 				"giphyQuery": "bee"
 			},
 			"b": {
@@ -18274,7 +18274,7 @@ var rivalries_default = {
 				"origin": "La place de la mairie",
 				"line": "Il connaît la ville mieux que toi.",
 				"quip": "Team pigeon : tu connais tous les raccourcis de la ville. Et toutes les boulangeries.",
-				"giphyIds": [],
+				"giphyIds": ["WeVICbDhEE7IrDveJu"],
 				"giphyQuery": "pigeon"
 			},
 			"b": {
@@ -18282,7 +18282,7 @@ var rivalries_default = {
 				"origin": "Le port",
 				"line": "Elle te vole tes frites, sans remords.",
 				"quip": "Team mouette : tu voles les frites des autres sans remords. Au moins, tu assumes.",
-				"giphyIds": [],
+				"giphyIds": ["n70Rihf3QrZZHNy3JF"],
 				"giphyQuery": "seagull stealing fries"
 			},
 			"bothQuip": "Les deux. La ville, la plage, et des frites partout. Tu as compris l’essentiel.",
@@ -18296,7 +18296,7 @@ var rivalries_default = {
 				"origin": "La poubelle",
 				"line": "Il lave sa nourriture, et fouille tes poubelles.",
 				"quip": "Team raton laveur : tu laves tout avant de manger, et tu fouilles les poubelles. Contradictoire.",
-				"giphyIds": [],
+				"giphyIds": ["5K7cWu5Am8Feo"],
 				"giphyQuery": "raccoon"
 			},
 			"b": {
@@ -18304,7 +18304,7 @@ var rivalries_default = {
 				"origin": "La route",
 				"line": "Il fait le mort quand il a peur.",
 				"quip": "Team opossum : au moindre problème, tu fais le mort. Même en réunion.",
-				"giphyIds": [],
+				"giphyIds": ["MFVI64gIopnOTDeeO9"],
 				"giphyQuery": "opossum"
 			},
 			"bothQuip": "Les deux. Tu fouilles les poubelles, et si on te surprend, tu fais le mort. Génial.",
@@ -18326,7 +18326,7 @@ var rivalries_default = {
 				"origin": "Le canapé",
 				"line": "Une seule cellule grise, selon Internet.",
 				"quip": "Team chat roux : une seule cellule grise, mais quelle cellule. Elle enchaîne les bêtises.",
-				"giphyIds": [],
+				"giphyIds": ["X7Bckr1JaJS1opWTzO"],
 				"giphyQuery": "orange cat"
 			},
 			"bothQuip": "Les deux. Un chat noir et un chat roux : l’un réfléchit, l’autre fait tomber les verres.",
@@ -18340,7 +18340,7 @@ var rivalries_default = {
 				"origin": "Le jardin",
 				"line": "Aime absolument tout le monde.",
 				"quip": "Team golden : tu aimes absolument tout le monde. Même le facteur. Surtout le facteur.",
-				"giphyIds": [],
+				"giphyIds": ["L0YxUosFg4JCDeOKRm"],
 				"giphyQuery": "golden retriever"
 			},
 			"b": {
@@ -18348,7 +18348,7 @@ var rivalries_default = {
 				"origin": "Le canapé",
 				"line": "Un saucisson sur pattes, très fier.",
 				"quip": "Team teckel : la taille d’une saucisse, l’ego d’un loup. Tu ne lâches rien.",
-				"giphyIds": [],
+				"giphyIds": ["12tlvn0RTEcmha"],
 				"giphyQuery": "dachshund"
 			},
 			"bothQuip": "Les deux. L’amour universel dans un petit corps très fier. Le chien parfait.",
@@ -18362,7 +18362,7 @@ var rivalries_default = {
 				"origin": "Les Andes",
 				"line": "Il crache quand il n’est pas content.",
 				"quip": "Team lama : quand tu n’es pas d’accord, tout le monde le sait. Parfois, ça éclabousse.",
-				"giphyIds": [],
+				"giphyIds": ["zxt9AHjMEOtGM"],
 				"giphyQuery": "llama"
 			},
 			"b": {
@@ -18392,7 +18392,7 @@ var rivalries_default = {
 				"origin": "Le Mexique",
 				"line": "Il fait repousser ses membres, et il sourit tout le temps.",
 				"quip": "Team axolotl : tu souris tout le temps, et rien ne t’abîme vraiment. Une résilience rose.",
-				"giphyIds": [],
+				"giphyIds": ["2L0ThQZlraJKE"],
 				"giphyQuery": "axolotl"
 			},
 			"bothQuip": "Les deux. Les deux animaux les plus bizarres de la planète. Ton aquarium est une curiosité.",
@@ -18406,7 +18406,7 @@ var rivalries_default = {
 				"origin": "La banquise",
 				"line": "Une fourrure blanche sur une peau noire.",
 				"quip": "Team ours polaire : une fourrure blanche sur une peau noire. Un look qui demande de l’assurance.",
-				"giphyIds": [],
+				"giphyIds": ["ChZZlt1XhuPYI"],
 				"giphyQuery": "polar bear"
 			},
 			"b": {
@@ -18428,7 +18428,7 @@ var rivalries_default = {
 				"origin": "La Fontaine · 1668",
 				"line": "Elle travaille tout l’été.",
 				"quip": "Team fourmi : tes réserves sont faites depuis juillet. Ton congélateur est plein.",
-				"giphyIds": [],
+				"giphyIds": ["2fUIcKlqMJRiU"],
 				"giphyQuery": "ant working"
 			},
 			"b": {
@@ -18437,7 +18437,8 @@ var rivalries_default = {
 				"line": "Elle chante tout l’été.",
 				"quip": "Team cigale : tu as chanté tout l’été. En hiver, tu dînes chez la fourmi.",
 				"giphyIds": [],
-				"giphyQuery": "cicada singing"
+				"giphyQuery": "cicada singing",
+				"gifUrls": ["https://media.tenor.com/QEQ2MwylJq0AAAAC/cicada-mushroom.gif"]
 			},
 			"bothQuip": "Les deux. Tu travailles en chantant. Souvent faux.",
 			"noneQuip": "Ni l’une ni l’autre. Toi, La Fontaine, tu l’as lu en diagonale."
