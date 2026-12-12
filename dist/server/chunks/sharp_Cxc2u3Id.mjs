@@ -1,5 +1,5 @@
-import { Y as UnsupportedImageFormat, j as NoImageMetadata, k as MissingSharp, t as AstroError } from "./errors_C8IpSo8v.mjs";
-import { a as resolveDefaultOutputFormat, i as detector, n as baseService, r as parseQuality } from "./node_DM6Fydbb.mjs";
+import { A as MissingSharp, M as NoImageMetadata, X as UnsupportedImageFormat, t as AstroError } from "./errors_KO625AOd.mjs";
+import { a as resolveDefaultOutputFormat, i as detector, n as baseService, r as parseQuality } from "./node_DySG2yuV.mjs";
 // node_modules/astro/dist/assets/services/sharp.js
 var sharp;
 var qualityTable = {

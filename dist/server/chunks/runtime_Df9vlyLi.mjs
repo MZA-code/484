@@ -1,10 +1,77 @@
-import { a as universes, n as categories, r as rivalries, t as getSecret } from "./server_CNhLrPfF.mjs";
+import { t as getSecret } from "./server_BTK3Nrfw.mjs";
+import { c as addDays, d as nextDayStart, f as parisDay, i as universes, n as rivalries, t as categories, u as firstDay } from "./content_B_wshW54.mjs";
+import { n as dailySchedule, t as dailyPick } from "./daily_BBpHO9d-.mjs";
 import { t as isAutomatedAgent } from "./automated-agent_6WsPvBxx.mjs";
 import { mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { z } from "zod";
 import { createHash, timingSafeEqual } from "node:crypto";
 import { DatabaseSync } from "node:sqlite";
+// src/server/votes/guard.ts
+/**
+* Filtre des requêtes qui écrivent (les votes), avant même la limite de débit.
+*
+* Il écarte les abus les plus simples : formulaire posté depuis un autre site, script qui
+* n'imite pas un navigateur, en-tête X-Forwarded-For inventé pour changer d'adresse IP.
+* Un robot déterminé peut imiter un navigateur : la vraie protection reste la limite par
+* visiteur (empreinte d'IP) et le « un vote par rivalité et par jour ».
+*/
+/** L'hôte demandé par le navigateur (Host, ou X-Forwarded-Host derrière un proxy). */
+function requestedHost(headers, requestUrl) {
+	return headers.get("x-forwarded-host") ?? headers.get("host") ?? new URL(requestUrl).host;
+}
+function isSameSite(origin, headers, requestUrl) {
+	if (origin === null) return false;
+	try {
+		return new URL(origin).host === requestedHost(headers, requestUrl);
+	} catch {
+		return false;
+	}
+}
+/**
+* null si la requête peut passer, sinon le refus à renvoyer.
+* - Origin obligatoire et identique au site : tous les navigateurs l'envoient sur un POST.
+* - Corps JSON : un formulaire HTML d'un autre site ne peut pas en envoyer sans autorisation.
+* - Navigateur : User-Agent présent, et pas celui d'un outil d'automatisation connu.
+*/
+function checkWriteRequest(headers, requestUrl) {
+	if (!isSameSite(headers.get("origin"), headers, requestUrl)) return {
+		status: 403,
+		error: "forbidden-origin"
+	};
+	if (!(headers.get("content-type")?.toLowerCase() ?? "").startsWith("application/json")) return {
+		status: 415,
+		error: "json-required"
+	};
+	if (isAutomatedAgent(headers.get("user-agent"))) return {
+		status: 403,
+		error: "automated-client"
+	};
+	return null;
+}
+/**
+* Nombre de proxys de confiance devant le serveur, depuis TRUST_PROXY :
+* « true » = 1, un nombre = ce nombre, autre chose = 0 (pas de proxy).
+*/
+function trustedHops(setting) {
+	if (setting === "true") return 1;
+	const n = Number(setting);
+	return Number.isInteger(n) && n > 0 ? n : 0;
+}
+/**
+* Adresse réelle du visiteur.
+*
+* Chaque proxy AJOUTE à droite de X-Forwarded-For l'adresse de qui lui parle. Les adresses de
+* gauche viennent donc du visiteur lui-même, qui peut en inventer autant qu'il veut. Avec
+* `hops` proxys de confiance, la bonne adresse est la `hops`-ième en partant de la droite :
+* c'est celle qu'a écrite notre propre proxy, impossible à falsifier.
+*/
+function pickClientIp(forwardedFor, direct, hops) {
+	if (hops <= 0) return direct;
+	const chain = (forwardedFor ?? "").split(",").map((part) => part.trim()).filter(Boolean);
+	if (chain.length === 0) return direct;
+	return chain[Math.max(0, chain.length - hops)] ?? direct;
+}
 var ranked = (r) => {
 	const total = r.aVotes + r.bVotes + r.noneVotes + r.bothVotes;
 	if (!total) return {
@@ -114,7 +181,11 @@ var VoteBody = z.object({
 		"none",
 		"both"
 	]),
-	category: z.string().min(1).max(60)
+	category: z.string().min(1).max(60),
+	/** Vote au débat du jour. */
+	daily: z.literal(true).optional(),
+	/** false : débat déjà tranché par ce visiteur, à ne pas recompter au total du débat. */
+	global: z.literal(false).optional()
 });
 /** Comparaison en temps constant : la durée ne trahit pas le jeton attendu. */
 function sameToken(given, expected) {
@@ -122,7 +193,21 @@ function sameToken(given, expected) {
 	const b = Buffer.from(expected);
 	return a.length === b.length && timingSafeEqual(a, b);
 }
-function createVoteService({ store, salt, rivalries, categoryIds, universes = [], now = Date.now }) {
+var NO_VOTES = {
+	aVotes: 0,
+	bVotes: 0,
+	noneVotes: 0,
+	bothVotes: 0,
+	totalVotes: 0
+};
+var countsOf = (row) => row ? {
+	aVotes: row.aVotes,
+	bVotes: row.bVotes,
+	noneVotes: row.noneVotes,
+	bothVotes: row.bothVotes,
+	totalVotes: row.totalVotes
+} : NO_VOTES;
+function createVoteService({ store, salt, rivalries, categoryIds, universes = [], daily, now = Date.now }) {
 	const categoryOf = new Map(rivalries.map((r) => [r.id, r.category]));
 	/** Catégories couvertes par chaque filtre possible : une catégorie, un univers, ou tout. */
 	const scopes = new Map([
@@ -139,7 +224,7 @@ function createVoteService({ store, salt, rivalries, categoryIds, universes = []
 				status: 400,
 				body: { error: "invalid-body" }
 			};
-			const { rivalryId, team, category } = parsed.data;
+			const { rivalryId, team, category, global } = parsed.data;
 			const rivalryCategory = categoryOf.get(rivalryId);
 			if (!rivalryCategory) return {
 				status: 400,
@@ -155,18 +240,38 @@ function createVoteService({ store, salt, rivalries, categoryIds, universes = []
 			};
 			const nowMs = now();
 			const day = dayOf(nowMs);
+			let dailyInput;
+			if (parsed.data.daily) {
+				const today = parisDay(nowMs);
+				const dailyDay = (parisDay(nowMs - 6e5) === today ? [today] : [today, addDays(today, -1)]).find((d) => daily?.pick(d).rivalryId === rivalryId);
+				if (!dailyDay) return {
+					status: 409,
+					body: { error: "daily-over" }
+				};
+				dailyInput = {
+					day: dailyDay,
+					ipHash: hashIp(ip, salt, `daily|${dailyDay}`)
+				};
+			}
 			const outcome = store.recordVote({
 				rivalryId,
 				team,
 				ipHash: hashIp(ip, salt, day),
 				day,
-				nowMs
+				nowMs,
+				global: global ?? true,
+				daily: dailyInput
 			});
+			const extra = outcome.daily ? { daily: {
+				counted: outcome.daily.counted,
+				...outcome.daily.counts
+			} } : {};
 			if (outcome.status === "counted") return {
 				status: 200,
 				body: {
 					counted: true,
-					...outcome.pair
+					...outcome.pair,
+					...extra
 				}
 			};
 			if (outcome.status === "duplicate") return {
@@ -174,7 +279,8 @@ function createVoteService({ store, salt, rivalries, categoryIds, universes = []
 				body: {
 					counted: false,
 					reason: "duplicate",
-					...outcome.pair
+					...outcome.pair,
+					...extra
 				}
 			};
 			return {
@@ -182,8 +288,29 @@ function createVoteService({ store, salt, rivalries, categoryIds, universes = []
 				body: {
 					counted: false,
 					reason: outcome.reason,
-					...outcome.pair
+					...outcome.pair,
+					...extra
 				}
+			};
+		},
+		/** Débat du jour : lequel, ses votes en direct, et le verdict d'hier. null sans calendrier. */
+		daily() {
+			if (!daily) return null;
+			const nowMs = now();
+			const today = daily.pick(parisDay(nowMs));
+			const yesterdayDay = addDays(today.day, -1);
+			const hasYesterday = daily.start !== null && yesterdayDay >= daily.start;
+			const yesterdayRow = hasYesterday ? store.dailyCounts(yesterdayDay) : null;
+			const todayRow = store.dailyCounts(today.day);
+			return {
+				...today,
+				nextAt: nextDayStart(nowMs),
+				today: countsOf(todayRow?.rivalryId === today.rivalryId ? todayRow : null),
+				yesterday: hasYesterday ? {
+					...daily.pick(yesterdayDay),
+					...yesterdayRow ? { rivalryId: yesterdayRow.rivalryId } : {},
+					...countsOf(yesterdayRow)
+				} : null
 			};
 		},
 		hallOfFame(categoryParam) {
@@ -220,71 +347,6 @@ function createVoteService({ store, salt, rivalries, categoryIds, universes = []
 		}
 	};
 }
-// src/server/votes/guard.ts
-/**
-* Filtre des requêtes qui écrivent (les votes), avant même la limite de débit.
-*
-* Il écarte les abus les plus simples : formulaire posté depuis un autre site, script qui
-* n'imite pas un navigateur, en-tête X-Forwarded-For inventé pour changer d'adresse IP.
-* Un robot déterminé peut imiter un navigateur : la vraie protection reste la limite par
-* visiteur (empreinte d'IP) et le « un vote par rivalité et par jour ».
-*/
-/** L'hôte demandé par le navigateur (Host, ou X-Forwarded-Host derrière un proxy). */
-function requestedHost(headers, requestUrl) {
-	return headers.get("x-forwarded-host") ?? headers.get("host") ?? new URL(requestUrl).host;
-}
-function isSameSite(origin, headers, requestUrl) {
-	if (origin === null) return false;
-	try {
-		return new URL(origin).host === requestedHost(headers, requestUrl);
-	} catch {
-		return false;
-	}
-}
-/**
-* null si la requête peut passer, sinon le refus à renvoyer.
-* - Origin obligatoire et identique au site : tous les navigateurs l'envoient sur un POST.
-* - Corps JSON : un formulaire HTML d'un autre site ne peut pas en envoyer sans autorisation.
-* - Navigateur : User-Agent présent, et pas celui d'un outil d'automatisation connu.
-*/
-function checkWriteRequest(headers, requestUrl) {
-	if (!isSameSite(headers.get("origin"), headers, requestUrl)) return {
-		status: 403,
-		error: "forbidden-origin"
-	};
-	if (!(headers.get("content-type")?.toLowerCase() ?? "").startsWith("application/json")) return {
-		status: 415,
-		error: "json-required"
-	};
-	if (isAutomatedAgent(headers.get("user-agent"))) return {
-		status: 403,
-		error: "automated-client"
-	};
-	return null;
-}
-/**
-* Nombre de proxys de confiance devant le serveur, depuis TRUST_PROXY :
-* « true » = 1, un nombre = ce nombre, autre chose = 0 (pas de proxy).
-*/
-function trustedHops(setting) {
-	if (setting === "true") return 1;
-	const n = Number(setting);
-	return Number.isInteger(n) && n > 0 ? n : 0;
-}
-/**
-* Adresse réelle du visiteur.
-*
-* Chaque proxy AJOUTE à droite de X-Forwarded-For l'adresse de qui lui parle. Les adresses de
-* gauche viennent donc du visiteur lui-même, qui peut en inventer autant qu'il veut. Avec
-* `hops` proxys de confiance, la bonne adresse est la `hops`-ième en partant de la droite :
-* c'est celle qu'a écrite notre propre proxy, impossible à falsifier.
-*/
-function pickClientIp(forwardedFor, direct, hops) {
-	if (hops <= 0) return direct;
-	const chain = (forwardedFor ?? "").split(",").map((part) => part.trim()).filter(Boolean);
-	if (chain.length === 0) return direct;
-	return chain[Math.max(0, chain.length - hops)] ?? direct;
-}
 // src/server/votes/store.ts
 /**
 * Stockage des votes dans SQLite (module `node:sqlite` intégré à Node, rien à installer).
@@ -295,6 +357,8 @@ function pickClientIp(forwardedFor, direct, hops) {
 * - rate_limits(ip_hash, day, tokens, updated_ms, count) : empreintes d'IP, jamais d'IP en clair
 * - vote_seen : qui (empreinte du jour) a déjà voté pour une rivalité aujourd'hui ; un visiteur
 *   ne compte qu'une fois par jour. Effacée chaque jour.
+* - daily_votes(day, rivalry_id, …) : les votes du débat du jour, une ligne par jour (heure de Paris)
+* - daily_seen : qui (empreinte du jour) a déjà voté au débat du jour ; effacée au bout de 2 jours.
 * Les tables des signalements « Mauvais GIF ? » (migrations 3 et 4) ont été supprimées (migration 7).
 *
 * L'interface `VoteStore` isole le reste du code de SQLite (passage à MySQL possible).
@@ -365,7 +429,20 @@ var MIGRATIONS = [
 	`ALTER TABLE rivalry_votes ADD COLUMN both_votes INTEGER NOT NULL DEFAULT 0;`,
 	`DROP TABLE IF EXISTS gif_reports;
    DROP TABLE IF EXISTS report_limits;
-   DROP TABLE IF EXISTS gif_report_seen;`
+   DROP TABLE IF EXISTS gif_report_seen;`,
+	`CREATE TABLE daily_votes (
+     day TEXT PRIMARY KEY,
+     rivalry_id TEXT NOT NULL,
+     a_votes INTEGER NOT NULL DEFAULT 0,
+     b_votes INTEGER NOT NULL DEFAULT 0,
+     none_votes INTEGER NOT NULL DEFAULT 0,
+     both_votes INTEGER NOT NULL DEFAULT 0
+   ) STRICT;
+   CREATE TABLE daily_seen (
+     day TEXT NOT NULL,
+     ip_hash TEXT NOT NULL,
+     PRIMARY KEY (day, ip_hash)
+   ) STRICT;`
 ];
 /** Échappe `%` et `_` pour un LIKE sur préfixe. */
 var likePrefix = (prefix) => `${prefix.replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
@@ -401,11 +478,44 @@ function openSqliteStore(file) {
 		all: db.prepare(`SELECT rivalry_id AS id, a_votes AS aVotes, b_votes AS bVotes, none_votes AS noneVotes,
               both_votes AS bothVotes
        FROM rivalry_votes`),
+		seeDaily: db.prepare("INSERT OR IGNORE INTO daily_seen (day, ip_hash) VALUES (?, ?)"),
+		purgeDailySeen: db.prepare("DELETE FROM daily_seen WHERE day < ?"),
+		dailyRow: db.prepare(`INSERT INTO daily_votes (day, rivalry_id) VALUES (?, ?) ON CONFLICT(day) DO NOTHING`),
+		dailyA: db.prepare("UPDATE daily_votes SET a_votes = a_votes + 1 WHERE day = ?"),
+		dailyB: db.prepare("UPDATE daily_votes SET b_votes = b_votes + 1 WHERE day = ?"),
+		dailyNone: db.prepare("UPDATE daily_votes SET none_votes = none_votes + 1 WHERE day = ?"),
+		dailyBoth: db.prepare("UPDATE daily_votes SET both_votes = both_votes + 1 WHERE day = ?"),
+		dailyOne: db.prepare(`SELECT day, rivalry_id AS rivalryId, a_votes AS aVotes, b_votes AS bVotes,
+              none_votes AS noneVotes, both_votes AS bothVotes
+       FROM daily_votes WHERE day = ?`),
 		prefix: db.prepare(`SELECT rivalry_id AS id, a_votes AS aVotes, b_votes AS bVotes, none_votes AS noneVotes,
               both_votes AS bothVotes
        FROM rivalry_votes WHERE rivalry_id LIKE ? ESCAPE '\\'`)
 	};
 	let lastPurgeDay = "";
+	let lastDailyPurgeDay = "";
+	function dailyRow(day) {
+		const row = q.dailyOne.get(day);
+		if (!row) return null;
+		return {
+			...row,
+			totalVotes: row.aVotes + row.bVotes + row.noneVotes + row.bothVotes
+		};
+	}
+	const emptyDaily = {
+		aVotes: 0,
+		bVotes: 0,
+		noneVotes: 0,
+		bothVotes: 0,
+		totalVotes: 0
+	};
+	const counts = ({ aVotes, bVotes, noneVotes, bothVotes, totalVotes }) => ({
+		aVotes,
+		bVotes,
+		noneVotes,
+		bothVotes,
+		totalVotes
+	});
 	function pairResult(rivalryId, choice) {
 		const counts = q.one.get(rivalryId) ?? {
 			aVotes: 0,
@@ -430,8 +540,14 @@ function openSqliteStore(file) {
 		none: q.voteNone,
 		both: q.voteBoth
 	};
+	const dailyFor = {
+		a: q.dailyA,
+		b: q.dailyB,
+		none: q.dailyNone,
+		both: q.dailyBoth
+	};
 	return {
-		recordVote({ rivalryId, team, ipHash, day, nowMs }) {
+		recordVote({ rivalryId, team, ipHash, day, nowMs, global = true, daily }) {
 			db.exec("BEGIN IMMEDIATE");
 			try {
 				if (lastPurgeDay !== day) {
@@ -441,21 +557,42 @@ function openSqliteStore(file) {
 				}
 				const taken = takeToken(q.getBucket.get(ipHash), nowMs);
 				q.putBucket.run(ipHash, day, taken.next.tokens, taken.next.updatedMs, taken.next.count);
-				const first = taken.allowed && Number(q.seeVote.run(rivalryId, ipHash, day).changes) > 0;
+				const first = taken.allowed && global && Number(q.seeVote.run(rivalryId, ipHash, day).changes) > 0;
 				if (first) voteFor[team].run(rivalryId);
 				const pair = pairResult(rivalryId, team);
+				let dailyOutcome;
+				if (daily) {
+					if (lastDailyPurgeDay !== daily.day) {
+						q.purgeDailySeen.run(addDays(daily.day, -1));
+						lastDailyPurgeDay = daily.day;
+					}
+					const firstDaily = taken.allowed && Number(q.seeDaily.run(daily.day, daily.ipHash).changes) > 0;
+					if (firstDaily) {
+						q.dailyRow.run(daily.day, rivalryId);
+						dailyFor[team].run(daily.day);
+					}
+					const row = dailyRow(daily.day);
+					dailyOutcome = {
+						counted: firstDaily,
+						counts: row ? counts(row) : emptyDaily
+					};
+				}
 				db.exec("COMMIT");
+				const extra = dailyOutcome ? { daily: dailyOutcome } : {};
 				if (!taken.allowed) return {
 					status: "rate-limited",
 					reason: taken.reason,
-					pair
+					pair,
+					...extra
 				};
-				return first ? {
+				return first || !global && dailyOutcome?.counted ? {
 					status: "counted",
-					pair
+					pair,
+					...extra
 				} : {
 					status: "duplicate",
-					pair
+					pair,
+					...extra
 				};
 			} catch (error) {
 				db.exec("ROLLBACK");
@@ -464,6 +601,9 @@ function openSqliteStore(file) {
 		},
 		rivalryCounts(idPrefix) {
 			return idPrefix ? q.prefix.all(likePrefix(idPrefix)) : q.all.all();
+		},
+		dailyCounts(day) {
+			return dailyRow(day);
 		},
 		close() {
 			db.close();
@@ -490,7 +630,11 @@ function getVoteService() {
 		salt,
 		rivalries,
 		categoryIds: categories.map((c) => c.id),
-		universes
+		universes,
+		daily: {
+			pick: dailyPick,
+			start: firstDay(dailySchedule)
+		}
 	});
 	return service;
 }

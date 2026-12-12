@@ -288,6 +288,20 @@ var NoMatchingImport = {
 };
 /**
 * @docs
+* @message
+* **Example error messages:**<br/>
+* InvalidComponentArgs: Invalid arguments passed to `<MyAstroComponent>` component.
+* @description
+* Astro components cannot be rendered manually via a function call, such as `Component()` or `{items.map(Component)}`. Prefer the component syntax `<Component />` or `{items.map(item => <Component {...item} />)}`.
+*/
+var InvalidComponentArgs = {
+	name: "InvalidComponentArgs",
+	title: "Invalid component arguments.",
+	message: (name) => `Invalid arguments passed to${name ? ` <${name}>` : ""} component.`,
+	hint: "Astro components cannot be rendered directly via function call, such as `Component()` or `{items.map(Component)}`."
+};
+/**
+* @docs
 * @see
 * - [Pagination](https://docs.astro.build/en/guides/routing/#pagination)
 * @description
@@ -864,4 +878,4 @@ var AstroError = class extends Error {
 		return err?.type === "AstroError";
 	}
 };
-export { NoClientOnlyHint as A, RemoteImageNotAllowed as B, LocalsReassigned as C, MissingImageDimension as D, MissingGetFontFileRequestUrl as E, NoMatchingStaticPathFound as F, SessionStorageSaveError as G, ResponseSentError as H, OnlyResponseCanBeReturned as I, UnsupportedImageConversion as J, StaticClientAddressNotAvailable as K, PageNumberParamNotFound as L, NoManifestAvailable as M, NoMatchingImport as N, MissingMediaQueryDirective as O, NoMatchingRenderer as P, PrerenderClientAddressNotAvailable as R, LocalsNotAnObject as S, MiddlewareNotAResponse as T, RewriteWithBodyUsed as U, ReservedSlotName as V, SessionStorageInitError as W, UnsupportedImageFormat as Y, IncompatibleDescriptorOptions as _, AstroResponseHeadersReassigned as a, InvalidImageService as b, EndpointDidNotReturnAResponse as c, FailedToFetchRemoteImageDimensions as d, FontFileUrlNotFound as f, GetStaticPathsRequired as g, GetStaticPathsInvalidRouteParam as h, ActionsReturnedInvalidDataError as i, NoImageMetadata as j, MissingSharp as k, EnvInvalidVariables as l, GetStaticPathsExpectedParams as m, isAstroError as n, CacheNotEnabled as o, ForbiddenRewrite as p, UnavailableAstroGlobal as q, ActionNotFoundError as r, ClientAddressNotAvailable as s, AstroError as t, ExpectedImage as u, InvalidGetStaticPathsEntry as v, MiddlewareNoDataOrNextCalled as w, LocalImageUsedWrongly as x, InvalidGetStaticPathsReturn as y, PrerenderDynamicEndpointPathCollide as z };
+export { MissingSharp as A, PrerenderDynamicEndpointPathCollide as B, LocalsNotAnObject as C, MissingGetFontFileRequestUrl as D, MiddlewareNotAResponse as E, NoMatchingRenderer as F, SessionStorageInitError as G, ReservedSlotName as H, NoMatchingStaticPathFound as I, UnavailableAstroGlobal as J, SessionStorageSaveError as K, OnlyResponseCanBeReturned as L, NoImageMetadata as M, NoManifestAvailable as N, MissingImageDimension as O, NoMatchingImport as P, PageNumberParamNotFound as R, LocalImageUsedWrongly as S, MiddlewareNoDataOrNextCalled as T, ResponseSentError as U, RemoteImageNotAllowed as V, RewriteWithBodyUsed as W, UnsupportedImageFormat as X, UnsupportedImageConversion as Y, IncompatibleDescriptorOptions as _, AstroResponseHeadersReassigned as a, InvalidGetStaticPathsReturn as b, EndpointDidNotReturnAResponse as c, FailedToFetchRemoteImageDimensions as d, FontFileUrlNotFound as f, GetStaticPathsRequired as g, GetStaticPathsInvalidRouteParam as h, ActionsReturnedInvalidDataError as i, NoClientOnlyHint as j, MissingMediaQueryDirective as k, EnvInvalidVariables as l, GetStaticPathsExpectedParams as m, isAstroError as n, CacheNotEnabled as o, ForbiddenRewrite as p, StaticClientAddressNotAvailable as q, ActionNotFoundError as r, ClientAddressNotAvailable as s, AstroError as t, ExpectedImage as u, InvalidComponentArgs as v, LocalsReassigned as w, InvalidImageService as x, InvalidGetStaticPathsEntry as y, PrerenderClientAddressNotAvailable as z };

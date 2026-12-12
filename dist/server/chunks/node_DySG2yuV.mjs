@@ -1,7 +1,8 @@
 import { t as __exportAll } from "./rolldown-runtime_BJohB4LM.mjs";
-import { t as createConsoleLogger } from "./console_Br-FubNz.mjs";
-import { B as RemoteImageNotAllowed, D as MissingImageDimension, E as MissingGetFontFileRequestUrl, J as UnsupportedImageConversion, Y as UnsupportedImageFormat, _ as IncompatibleDescriptorOptions, b as InvalidImageService, d as FailedToFetchRemoteImageDimensions, j as NoImageMetadata, t as AstroError, u as ExpectedImage, x as LocalImageUsedWrongly } from "./errors_C8IpSo8v.mjs";
+import { t as createConsoleLogger } from "./console_ClfCadOL.mjs";
+import { D as MissingGetFontFileRequestUrl, M as NoImageMetadata, O as MissingImageDimension, S as LocalImageUsedWrongly, V as RemoteImageNotAllowed, X as UnsupportedImageFormat, Y as UnsupportedImageConversion, _ as IncompatibleDescriptorOptions, d as FailedToFetchRemoteImageDimensions, t as AstroError, u as ExpectedImage, x as InvalidImageService } from "./errors_KO625AOd.mjs";
 import { d as isRemotePath, f as joinPaths, h as removeQueryString, t as isRemoteAllowed, u as isParentDirectory } from "./remote_BjQo-dgj.mjs";
+import { t as createAstro } from "./compiler_BA8xTRUe.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as mime from "mrmime";
@@ -1360,7 +1361,7 @@ Function.prototype.toString.call(Object);
 var configuredImageService;
 async function getConfiguredImageService() {
 	if (!configuredImageService) {
-		const { default: service } = await import("./sharp_ObdEBLGv.mjs").catch((e) => {
+		const { default: service } = await import("./sharp_Cxc2u3Id.mjs").catch((e) => {
 			const error = new AstroError(InvalidImageService);
 			error.cause = e;
 			throw error;
@@ -1369,6 +1370,12 @@ async function getConfiguredImageService() {
 	}
 	return configuredImageService;
 }
+// node_modules/astro/components/Image.astro
+createAstro("https://team484.fr");
+// node_modules/astro/components/Picture.astro
+createAstro("https://team484.fr");
+// node_modules/astro/components/Font.astro
+createAstro("https://team484.fr");
 // node_modules/astro/dist/assets/fonts/infra/ssr-runtime-font-file-url-resolver.js
 /**
 * During SSR, we don't know ahead of time where the server is located.

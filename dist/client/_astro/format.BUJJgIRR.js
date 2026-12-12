@@ -1,0 +1,1 @@
+function e(e,t){return e.replace(/\{(\w+)\}/g,(e,n)=>n in t?String(t[n]):e)}function t(t,n){return e(Math.abs(n)<2?t.one:t.other,{n})}export{t as n,e as t};

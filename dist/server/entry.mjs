@@ -1,8 +1,12 @@
 import { t as __exportAll } from "./chunks/rolldown-runtime_BJohB4LM.mjs";
-import { C as LocalsReassigned, F as NoMatchingStaticPathFound, G as SessionStorageSaveError, H as ResponseSentError, K as StaticClientAddressNotAvailable, L as PageNumberParamNotFound, M as NoManifestAvailable, R as PrerenderClientAddressNotAvailable, S as LocalsNotAnObject, T as MiddlewareNotAResponse, U as RewriteWithBodyUsed, V as ReservedSlotName, W as SessionStorageInitError, a as AstroResponseHeadersReassigned, c as EndpointDidNotReturnAResponse, g as GetStaticPathsRequired, h as GetStaticPathsInvalidRouteParam, i as ActionsReturnedInvalidDataError, m as GetStaticPathsExpectedParams, n as isAstroError, o as CacheNotEnabled, p as ForbiddenRewrite, r as ActionNotFoundError, s as ClientAddressNotAvailable, t as AstroError, v as InvalidGetStaticPathsEntry, w as MiddlewareNoDataOrNextCalled, y as InvalidGetStaticPathsReturn, z as PrerenderDynamicEndpointPathCollide } from "./chunks/errors_C8IpSo8v.mjs";
-import { _ as isRoute500, a as renderJSX, b as generateCspDigest, c as createSlotValueFromString, d as renderTemplate, f as isRenderInstruction, g as isRoute404, h as isRoute3xx, i as renderPage, l as renderSlotToString, m as markHTMLString, n as AstroIntegrationLogger, o as renderComponent, p as isAstroComponentFactory, r as astroToRuntimeLogger, s as chunkToString, t as createConsoleLogger, u as isRenderTemplateResult, v as decodeKey, x as normalizeCspResourceEntry, y as decryptString } from "./chunks/console_Br-FubNz.mjs";
+import { B as PrerenderDynamicEndpointPathCollide, C as LocalsNotAnObject, E as MiddlewareNotAResponse, G as SessionStorageInitError, H as ReservedSlotName, I as NoMatchingStaticPathFound, K as SessionStorageSaveError, N as NoManifestAvailable, R as PageNumberParamNotFound, T as MiddlewareNoDataOrNextCalled, U as ResponseSentError, W as RewriteWithBodyUsed, a as AstroResponseHeadersReassigned, b as InvalidGetStaticPathsReturn, c as EndpointDidNotReturnAResponse, g as GetStaticPathsRequired, h as GetStaticPathsInvalidRouteParam, i as ActionsReturnedInvalidDataError, m as GetStaticPathsExpectedParams, n as isAstroError, o as CacheNotEnabled, p as ForbiddenRewrite, q as StaticClientAddressNotAvailable, r as ActionNotFoundError, s as ClientAddressNotAvailable, t as AstroError, w as LocalsReassigned, y as InvalidGetStaticPathsEntry, z as PrerenderClientAddressNotAvailable } from "./chunks/errors_KO625AOd.mjs";
+import { C as generateCspDigest, S as decryptString, a as chunkToString, b as isRoute500, c as renderSlotToString, g as markHTMLString, l as isRenderTemplateResult, m as isAstroComponentFactory, n as renderJSX, o as createSlotValueFromString, p as isRenderInstruction, r as renderComponent, t as renderPage, u as renderTemplate, v as isRoute3xx, w as normalizeCspResourceEntry, x as decodeKey, y as isRoute404 } from "./chunks/server_BKb4ykuR.mjs";
 import { _ as slash, a as collapseDuplicateSlashes, c as hasFileExtension, f as joinPaths, g as removeTrailingForwardSlash, i as collapseDuplicateLeadingSlashes, l as isInternalPath, m as removeLeadingForwardSlash, n as matchHostname, o as collapseDuplicateTrailingSlashes, p as prependForwardSlash$1, r as appendForwardSlash, s as fileExtension, v as stripRequestBase, y as trimSlashes } from "./chunks/remote_BjQo-dgj.mjs";
-import { r as setGetEnv } from "./chunks/runtime_BNfvQd4R.mjs";
+import { n as AstroIntegrationLogger, r as astroToRuntimeLogger, t as createConsoleLogger } from "./chunks/console_ClfCadOL.mjs";
+import { r as setGetEnv } from "./chunks/runtime_DB3liTCS.mjs";
+import { Component, h } from "preact";
+import { renderToStringAsync } from "preact-render-to-string";
+import picomatch from "picomatch";
 import { parse, stringify, unflatten } from "devalue";
 import colors from "piccolore";
 import { parseCookie, stringifySetCookie } from "cookie";
@@ -91,8 +95,252 @@ function deserializeRouteInfo(rawRouteInfo) {
 		routeData: deserializeRouteData(rawRouteInfo.routeData)
 	};
 }
+// node_modules/@astrojs/preact-renderer/dist/context.js
+var contexts = /* @__PURE__ */ new WeakMap();
+function getContext(result) {
+	if (contexts.has(result)) return contexts.get(result);
+	let ctx = {
+		c: 0,
+		islandCount: 0,
+		get id() {
+			return "p" + this.c.toString();
+		},
+		signals: /* @__PURE__ */ new Map(),
+		propsToSignals: /* @__PURE__ */ new Map()
+	};
+	contexts.set(result, ctx);
+	return ctx;
+}
+function incrementId(ctx) {
+	let id = ctx.id;
+	ctx.c++;
+	return id;
+}
+function incrementIslandId(ctx) {
+	const islandId = ctx.islandCount;
+	ctx.islandCount++;
+	return islandId;
+}
+// node_modules/@astrojs/preact-renderer/dist/signals.js
+function isSignal(x) {
+	return x != null && typeof x === "object" && typeof x.peek === "function" && "value" in x;
+}
+function restoreSignalsOnProps(ctx, props) {
+	let propMap;
+	if (ctx.propsToSignals.has(props)) propMap = ctx.propsToSignals.get(props);
+	else {
+		propMap = /* @__PURE__ */ new Map();
+		ctx.propsToSignals.set(props, propMap);
+	}
+	for (const [key, signal] of propMap) props[key] = signal;
+	return propMap;
+}
+function serializeSignals(ctx, props, attrs, map) {
+	const signals = {};
+	for (const [key, value] of Object.entries(props)) {
+		const isPropArray = Array.isArray(value);
+		const isPropObject = !isSignal(value) && typeof props[key] === "object" && props[key] !== null && !isPropArray;
+		if (isPropObject || isPropArray) (isPropObject ? Object.keys(props[key]) : value).forEach((valueKey, valueIndex) => {
+			const signal = isPropObject ? props[key][valueKey] : valueKey;
+			if (isSignal(signal)) {
+				const keyOrIndex = isPropObject ? valueKey.toString() : valueIndex;
+				props[key] = isPropObject ? Object.assign({}, props[key], { [keyOrIndex]: signal.peek() }) : props[key].map((v, i) => i === valueIndex ? [signal.peek(), i] : v);
+				const currentMap = map.get(key) || [];
+				map.set(key, [...currentMap, [signal, keyOrIndex]]);
+				const currentSignals = signals[key] || [];
+				signals[key] = [...currentSignals, [getSignalId(ctx, signal), keyOrIndex]];
+			}
+		});
+		else if (isSignal(value)) {
+			props[key] = value.peek();
+			map.set(key, value);
+			signals[key] = getSignalId(ctx, value);
+		}
+	}
+	if (Object.keys(signals).length) attrs["data-preact-signals"] = JSON.stringify(signals);
+}
+function getSignalId(ctx, item) {
+	let id = ctx.signals.get(item);
+	if (!id) {
+		id = incrementId(ctx);
+		ctx.signals.set(item, id);
+	}
+	return id;
+}
+// node_modules/@astrojs/preact-renderer/dist/static-html.js
+/**
+* Astro passes `children` as a string of HTML, so we need
+* a wrapper `div` to render that content as VNodes.
+*
+* As a bonus, we can signal to Preact that this subtree is
+* entirely static and will never change via `shouldComponentUpdate`.
+*/
+var StaticHtml = ({ value, name, hydrate = true }) => {
+	if (!value) return null;
+	return h(hydrate ? "astro-slot" : "astro-static-slot", {
+		name,
+		dangerouslySetInnerHTML: { __html: value }
+	});
+};
+/**
+* This tells Preact to opt-out of re-rendering this subtree,
+* In addition to being a performance optimization,
+* this also allows other frameworks to attach to `children`.
+*
+* See https://preactjs.com/guide/v8/external-dom-mutations
+*/
+StaticHtml.shouldComponentUpdate = () => false;
+// node_modules/@astrojs/internal-helpers/dist/create-filter.js
+function ensureArray(thing) {
+	if (Array.isArray(thing)) return thing;
+	if (thing == null) return [];
+	return [thing];
+}
+function toMatcher(pattern) {
+	if (pattern instanceof RegExp) return pattern;
+	const normalized = slash(pattern);
+	const fn = picomatch(normalized, { dot: true });
+	return { test: (what) => fn(what) };
+}
+function createFilter(include, exclude) {
+	const includeMatchers = ensureArray(include).map(toMatcher);
+	const excludeMatchers = ensureArray(exclude).map(toMatcher);
+	if (!includeMatchers.length && !excludeMatchers.length) return (id) => typeof id === "string" && !id.includes("\0");
+	return function(id) {
+		if (typeof id !== "string") return false;
+		if (id.includes("\0")) return false;
+		const pathId = slash(id);
+		for (const matcher of excludeMatchers) {
+			if (matcher instanceof RegExp) matcher.lastIndex = 0;
+			if (matcher.test(pathId)) return false;
+		}
+		for (const matcher of includeMatchers) {
+			if (matcher instanceof RegExp) matcher.lastIndex = 0;
+			if (matcher.test(pathId)) return true;
+		}
+		return !includeMatchers.length;
+	};
+}
+// node_modules/@astrojs/preact-renderer/dist/server.js
+var slotName = (str) => str.trim().replace(/[-_]([a-z])/g, (_, w) => w.toUpperCase());
+var originalConsoleError;
+var consoleFilterRefs = 0;
+var filters = /* @__PURE__ */ new WeakMap();
+function getFilter(opts) {
+	if (!opts) return null;
+	let filter = filters.get(opts);
+	if (filter === void 0) {
+		filter = opts.include || opts.exclude ? createFilter(opts.include, opts.exclude) : null;
+		filters.set(opts, filter);
+	}
+	return filter;
+}
+function setVNodeMask(vNode, mask) {
+	vNode._mask = mask;
+	vNode.__m = mask;
+}
+async function check(Component$1, props, children, metadata) {
+	if (typeof Component$1 !== "function") return false;
+	if (Component$1.name === "QwikComponent") return false;
+	const componentUrl = metadata?.componentUrl;
+	const filter = getFilter(this?.options);
+	if (filter && componentUrl && !filter(componentUrl)) return false;
+	if (Component$1.prototype != null && typeof Component$1.prototype.render === "function") return Component.isPrototypeOf(Component$1);
+	useConsoleFilter();
+	try {
+		const { html } = await renderToStaticMarkup.call(this, Component$1, props, children, void 0);
+		if (typeof html !== "string") return false;
+		return html === "" ? false : !html.includes("<undefined>");
+	} catch {
+		return false;
+	} finally {
+		finishUsingConsoleFilter();
+	}
+}
+function shouldHydrate(metadata) {
+	return metadata?.astroStaticSlot ? !!metadata.hydrate : true;
+}
+async function renderToStaticMarkup(Component, props, { default: children, ...slotted }, metadata) {
+	const ctx = getContext(this.result);
+	const slots = {};
+	for (const [key, value] of Object.entries(slotted)) {
+		const name = slotName(key);
+		slots[name] = h(StaticHtml, {
+			hydrate: shouldHydrate(metadata),
+			value,
+			name
+		});
+	}
+	let propsMap = restoreSignalsOnProps(ctx, props);
+	const newProps = {
+		...props,
+		...slots
+	};
+	const attrs = {};
+	serializeSignals(ctx, props, attrs, propsMap);
+	const islandId = incrementIslandId(ctx);
+	attrs["data-preact-island-id"] = islandId.toString();
+	const vNode = h(Component, newProps, children != null ? h(StaticHtml, {
+		hydrate: shouldHydrate(metadata),
+		value: children
+	}) : children);
+	setVNodeMask(vNode, [islandId, 0]);
+	return {
+		attrs,
+		html: await renderToStringAsync(vNode)
+	};
+}
+/**
+* Reduces console noise by filtering known non-problematic errors.
+*
+* Performs reference counting to allow parallel usage from async code.
+*
+* To stop filtering, please ensure that there always is a matching call
+* to `finishUsingConsoleFilter` afterwards.
+*/
+function useConsoleFilter() {
+	consoleFilterRefs++;
+	if (!originalConsoleError) {
+		originalConsoleError = console.error;
+		try {
+			console.error = filteredConsoleError;
+		} catch {}
+	}
+}
+/**
+* Indicates that the filter installed by `useConsoleFilter`
+* is no longer needed by the calling code.
+*/
+function finishUsingConsoleFilter() {
+	consoleFilterRefs--;
+}
+/**
+* Hook/wrapper function for the global `console.error` function.
+*
+* Ignores known non-problematic errors while any code is using the console filter.
+* Otherwise, simply forwards all arguments to the original function.
+*/
+function filteredConsoleError(msg, ...rest) {
+	if (consoleFilterRefs > 0 && !process.env.ASTRO_INTERNAL_TEST_DISABLE_CONSOLE_FILTER && typeof msg === "string") {
+		if (msg.includes("Invalid hook call.") && (msg.includes("https://reactjs.org/link/invalid-hook-call") || msg.includes("https://react.dev/link/invalid-hook-call"))) return;
+	}
+	originalConsoleError(msg, ...rest);
+}
+var renderer = {
+	name: "@astrojs/preact",
+	check,
+	renderToStaticMarkup,
+	supportsAstroStaticSlot: true
+};
 // \0virtual:astro:renderers
-var renderers = [];
+var renderers = [Object.assign(Object.assign({
+	"name": "@astrojs/preact",
+	"clientEntrypoint": "@astrojs/preact/client.js",
+	"serverEntrypoint": "@astrojs/preact/server.js"
+}, { options: {
+	include: void 0,
+	exclude: void 0
+} }), { ssr: renderer })];
 [
 	{
 		"file": "",
@@ -169,6 +417,35 @@ var renderers = [];
 			"params": [],
 			"component": "src/pages/api/category-gifs.ts",
 			"pathname": "/api/category-gifs",
+			"prerender": false,
+			"fallbackRoutes": [],
+			"distURL": [],
+			"origin": "project",
+			"_meta": { "trailingSlash": "ignore" }
+		}
+	},
+	{
+		"file": "",
+		"links": [],
+		"scripts": [],
+		"styles": [],
+		"routeData": {
+			"route": "/api/daily",
+			"isIndex": false,
+			"type": "endpoint",
+			"pattern": "^\\/api\\/daily\\/?$",
+			"segments": [[{
+				"content": "api",
+				"dynamic": false,
+				"spread": false
+			}], [{
+				"content": "daily",
+				"dynamic": false,
+				"spread": false
+			}]],
+			"params": [],
+			"component": "src/pages/api/daily.ts",
+			"pathname": "/api/daily",
 			"prerender": false,
 			"fallbackRoutes": [],
 			"distURL": [],
@@ -334,6 +611,31 @@ var renderers = [];
 		"scripts": [],
 		"styles": [],
 		"routeData": {
+			"route": "/debat-du-jour",
+			"isIndex": false,
+			"type": "page",
+			"pattern": "^\\/debat-du-jour\\/?$",
+			"segments": [[{
+				"content": "debat-du-jour",
+				"dynamic": false,
+				"spread": false
+			}]],
+			"params": [],
+			"component": "src/pages/debat-du-jour.astro",
+			"pathname": "/debat-du-jour",
+			"prerender": false,
+			"fallbackRoutes": [],
+			"distURL": [],
+			"origin": "project",
+			"_meta": { "trailingSlash": "ignore" }
+		}
+	},
+	{
+		"file": "",
+		"links": [],
+		"scripts": [],
+		"styles": [],
+		"routeData": {
 			"route": "/og/[id].png",
 			"isIndex": false,
 			"type": "endpoint",
@@ -362,26 +664,30 @@ var renderers = [];
 	}
 ].map(deserializeRouteInfo);
 // \0virtual:astro:pages
-var _page0 = () => import("./chunks/node_DM6Fydbb.mjs").then((n) => n.t);
-var _page1 = () => import("./chunks/category-gifs_DNen06tN.mjs");
-var _page2 = () => import("./chunks/_id__C1v71HyF.mjs");
-var _page3 = () => import("./chunks/gif-plans_JgHAJhxO.mjs");
-var _page4 = () => import("./chunks/hall-of-fame_JQo5QBHD.mjs");
-var _page5 = () => import("./chunks/health_BnEu47BV.mjs");
-var _page6 = () => import("./chunks/vote_QNwWU9QS.mjs");
-var _page7 = () => import("./chunks/_id__CPc2LONs.mjs");
+var _page0 = () => import("./chunks/node_DySG2yuV.mjs").then((n) => n.t);
+var _page1 = () => import("./chunks/category-gifs_CK8IY-QJ.mjs");
+var _page2 = () => import("./chunks/daily_jTjqt3Ep.mjs");
+var _page3 = () => import("./chunks/_id__nt4AeGBz.mjs");
+var _page4 = () => import("./chunks/gif-plans_D40Qlp0s.mjs");
+var _page5 = () => import("./chunks/hall-of-fame_DAN1vMEl.mjs");
+var _page6 = () => import("./chunks/health_eXMLYs4Q.mjs");
+var _page7 = () => import("./chunks/vote_BMRAm8Ne.mjs");
+var _page8 = () => import("./chunks/debat-du-jour_Bxc8TVg4.mjs");
+var _page9 = () => import("./chunks/_id__CcsVY75n.mjs");
 var pageMap = /* @__PURE__ */ new Map([
 	["node_modules/astro/dist/assets/endpoint/node.js", _page0],
 	["src/pages/api/category-gifs.ts", _page1],
-	["src/pages/api/finish-gif/[id].ts", _page2],
-	["src/pages/api/gif-plans.ts", _page3],
-	["src/pages/api/hall-of-fame.ts", _page4],
-	["src/pages/api/health.ts", _page5],
-	["src/pages/api/vote.ts", _page6],
-	["src/pages/og/[id].png.ts", _page7]
+	["src/pages/api/daily.ts", _page2],
+	["src/pages/api/finish-gif/[id].ts", _page3],
+	["src/pages/api/gif-plans.ts", _page4],
+	["src/pages/api/hall-of-fame.ts", _page5],
+	["src/pages/api/health.ts", _page6],
+	["src/pages/api/vote.ts", _page7],
+	["src/pages/debat-du-jour.astro", _page8],
+	["src/pages/og/[id].png.ts", _page9]
 ]);
 // \0virtual:astro:manifest
-var _manifest = deserializeManifest({"rootDir":"file:///home/runner/work/484/484/","cacheDir":"file:///home/runner/work/484/484/node_modules/.astro/","outDir":"file:///home/runner/work/484/484/dist/","srcDir":"file:///home/runner/work/484/484/src/","publicDir":"file:///home/runner/work/484/484/public/","buildClientDir":"file:///home/runner/work/484/484/dist/client/","buildServerDir":"file:///home/runner/work/484/484/dist/server/","adapterName":"@astrojs/node","assetsDir":"_astro","routes":[{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"type":"page","component":"_server-islands.astro","params":["name"],"segments":[[{"content":"_server-islands","dynamic":false,"spread":false}],[{"content":"name","dynamic":true,"spread":false}]],"pattern":"^\\/_server-islands\\/([^/]+?)\\/?$","prerender":false,"isIndex":false,"fallbackRoutes":[],"route":"/_server-islands/[name]","origin":"internal","distURL":[],"_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/_image","component":"node_modules/astro/dist/assets/endpoint/node.js","params":[],"pathname":"/_image","pattern":"^\\/_image\\/?$","segments":[[{"content":"_image","dynamic":false,"spread":false}]],"type":"endpoint","prerender":false,"fallbackRoutes":[],"distURL":[],"isIndex":false,"origin":"internal","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/404","isIndex":false,"type":"page","pattern":"^\\/404\\/?$","segments":[[{"content":"404","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/404.astro","pathname":"/404","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/a-propos","isIndex":false,"type":"page","pattern":"^\\/a-propos\\/?$","segments":[[{"content":"a-propos","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/a-propos.astro","pathname":"/a-propos","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/accessibilite","isIndex":false,"type":"page","pattern":"^\\/accessibilite\\/?$","segments":[[{"content":"accessibilite","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/accessibilite.astro","pathname":"/accessibilite","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/category-gifs","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/category-gifs\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"category-gifs","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/category-gifs.ts","pathname":"/api/category-gifs","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/finish-gif/[id]","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/finish-gif\\/([^/]+?)\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"finish-gif","dynamic":false,"spread":false}],[{"content":"id","dynamic":true,"spread":false}]],"params":["id"],"component":"src/pages/api/finish-gif/[id].ts","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/gif-plans","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/gif-plans\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"gif-plans","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/gif-plans.ts","pathname":"/api/gif-plans","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/hall-of-fame","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/hall-of-fame\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"hall-of-fame","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/hall-of-fame.ts","pathname":"/api/hall-of-fame","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/health","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/health\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"health","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/health.ts","pathname":"/api/health","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/vote","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/vote\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"vote","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/vote.ts","pathname":"/api/vote","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/categorie/[id]","isIndex":false,"type":"page","pattern":"^\\/categorie\\/([^/]+?)\\/?$","segments":[[{"content":"categorie","dynamic":false,"spread":false}],[{"content":"id","dynamic":true,"spread":false}]],"params":["id"],"component":"src/pages/categorie/[id].astro","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/confidentialite","isIndex":false,"type":"page","pattern":"^\\/confidentialite\\/?$","segments":[[{"content":"confidentialite","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/confidentialite.astro","pathname":"/confidentialite","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/data/debate.json","isIndex":false,"type":"endpoint","pattern":"^\\/data\\/debate\\.json$","segments":[[{"content":"data","dynamic":false,"spread":false}],[{"content":"debate.json","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/data/debate.json.ts","pathname":"/data/debate.json","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/debat/[id]","isIndex":false,"type":"page","pattern":"^\\/debat\\/([^/]+?)\\/?$","segments":[[{"content":"debat","dynamic":false,"spread":false}],[{"content":"id","dynamic":true,"spread":false}]],"params":["id"],"component":"src/pages/debat/[id].astro","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/debats","isIndex":false,"type":"page","pattern":"^\\/debats\\/?$","segments":[[{"content":"debats","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/debats.astro","pathname":"/debats","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/hall-of-fame","isIndex":false,"type":"page","pattern":"^\\/hall-of-fame\\/?$","segments":[[{"content":"hall-of-fame","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/hall-of-fame.astro","pathname":"/hall-of-fame","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/jouer","isIndex":false,"type":"page","pattern":"^\\/jouer\\/?$","segments":[[{"content":"jouer","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/jouer.astro","pathname":"/jouer","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/llms-full.txt","isIndex":false,"type":"endpoint","pattern":"^\\/llms-full\\.txt$","segments":[[{"content":"llms-full.txt","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/llms-full.txt.ts","pathname":"/llms-full.txt","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/llms.txt","isIndex":false,"type":"endpoint","pattern":"^\\/llms\\.txt$","segments":[[{"content":"llms.txt","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/llms.txt.ts","pathname":"/llms.txt","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/mentions-legales","isIndex":false,"type":"page","pattern":"^\\/mentions-legales\\/?$","segments":[[{"content":"mentions-legales","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/mentions-legales.astro","pathname":"/mentions-legales","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/og/[id].png","isIndex":false,"type":"endpoint","pattern":"^\\/og\\/([^/]+?)\\.png$","segments":[[{"content":"og","dynamic":false,"spread":false}],[{"content":"id","dynamic":true,"spread":false},{"content":".png","dynamic":false,"spread":false}]],"params":["id"],"component":"src/pages/og/[id].png.ts","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/projets","isIndex":false,"type":"page","pattern":"^\\/projets\\/?$","segments":[[{"content":"projets","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/projets.astro","pathname":"/projets","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/robots.txt","isIndex":false,"type":"endpoint","pattern":"^\\/robots\\.txt$","segments":[[{"content":"robots.txt","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/robots.txt.ts","pathname":"/robots.txt","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/sitemap.xml","isIndex":false,"type":"endpoint","pattern":"^\\/sitemap\\.xml$","segments":[[{"content":"sitemap.xml","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/sitemap.xml.ts","pathname":"/sitemap.xml","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/","isIndex":true,"type":"page","pattern":"^\\/$","segments":[],"params":[],"component":"src/pages/index.astro","pathname":"/","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}}],"serverLike":true,"middlewareMode":"classic","site":"https://team484.fr","base":"/","trailingSlash":"ignore","compressHTML":"jsx","componentMetadata":[["/home/runner/work/484/484/src/pages/debat/[id].astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/jouer.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/a-propos.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/accessibilite.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/confidentialite.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/mentions-legales.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/404.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/categorie/[id].astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/debats.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/hall-of-fame.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/index.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/projets.astro",{"propagation":"none","containsHead":true}]],"renderers":[],"clientDirectives":[["idle","(function(){let e=(e,t)=>{let n=async()=>{await(await e())()},r=typeof t.value==`object`?t.value:void 0,i={timeout:r==null?void 0:r.timeout};`requestIdleCallback`in window?window.requestIdleCallback(n,i):setTimeout(n,i.timeout||200)};(self.Astro||(self.Astro={})).idle=e,window.dispatchEvent(new Event(`astro:idle`))})();"],["load","(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).load=e,window.dispatchEvent(new Event(`astro:load`))})();"],["media","(function(){let e=(e,t)=>{let n=async()=>{await(await e())()};if(t.value){let e=matchMedia(t.value);e.matches?n():e.addEventListener(`change`,n,{once:!0})}};(self.Astro||(self.Astro={})).media=e,window.dispatchEvent(new Event(`astro:media`))})();"],["only","(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).only=e,window.dispatchEvent(new Event(`astro:only`))})();"],["visible","(function(){let e=(e,t,n)=>{let r=async()=>{await(await e())()},i=typeof t.value==`object`?t.value:void 0,a={rootMargin:i==null?void 0:i.rootMargin},o=new IntersectionObserver(e=>{for(let t of e)if(t.isIntersecting){o.disconnect(),r();break}},a);for(let e of n.children)o.observe(e)};(self.Astro||(self.Astro={})).visible=e,window.dispatchEvent(new Event(`astro:visible`))})();"]],"entryModules":{"\u0000noop-middleware":"virtual_astro_middleware.mjs","\u0000virtual:astro:server-island-manifest":"chunks/_virtual_astro_server-island-manifest_BhTW5IeR.mjs","\u0000virtual:astro:session-driver":"chunks/_virtual_astro_session-driver_HzKX7Wn1.mjs","\u0000virtual:astro:actions/noop-entrypoint":"chunks/noop-entrypoint_CxXy0p4B.mjs","@astrojs/node/server.js":"entry.mjs","\u0000virtual:astro:page:src/pages/api/finish-gif/[id]@_@ts":"chunks/_id__C1v71HyF.mjs","\u0000virtual:astro:page:src/pages/og/[id].png@_@ts":"chunks/_id__CPc2LONs.mjs","\u0000virtual:astro:page:src/pages/api/category-gifs@_@ts":"chunks/category-gifs_DNen06tN.mjs","\u0000virtual:astro:page:src/pages/api/gif-plans@_@ts":"chunks/gif-plans_JgHAJhxO.mjs","\u0000virtual:astro:page:src/pages/api/hall-of-fame@_@ts":"chunks/hall-of-fame_JQo5QBHD.mjs","\u0000virtual:astro:page:src/pages/api/health@_@ts":"chunks/health_BnEu47BV.mjs","\u0000virtual:astro:page:node_modules/astro/dist/assets/endpoint/node@_@js":"chunks/node_DM6Fydbb.mjs","/home/runner/work/484/484/node_modules/astro/dist/assets/services/sharp.js":"chunks/sharp_ObdEBLGv.mjs","\u0000virtual:astro:page:src/pages/api/vote@_@ts":"chunks/vote_QNwWU9QS.mjs","/home/runner/work/484/484/src/islands/debate/DebateApp.tsx":"_astro/DebateApp.BH3AbZLK.js","/home/runner/work/484/484/src/islands/hall/HallOfFame.tsx":"_astro/HallOfFame.ClulavJj.js","@astrojs/preact/client.js":"_astro/client.CfGHf2wH.js","/home/runner/work/484/484/src/pages/index.astro?astro&type=script&index=0&lang.ts":"_astro/index.astro_astro_type_script_index_0_lang.kZPFH6fL.js","/home/runner/work/484/484/node_modules/@preact/signals/dist/signals.module.js":"_astro/signals.module.a3K5yibL.js","astro:scripts/before-hydration.js":""},"inlinedScripts":[],"assets":["/404.html","/_astro/BaseLayout.5rlXQ_JS.css","/_astro/DebateApp.BAM57RVL.css","/_astro/DebateApp.BH3AbZLK.js","/_astro/HallOfFame.ByhAzRkO.css","/_astro/HallOfFame.ClulavJj.js","/_astro/anton-latin-400-normal.AUNGEG_V.woff","/_astro/anton-latin-400-normal.Byf51wtH.woff2","/_astro/client.CfGHf2wH.js","/_astro/giphy.CZvcfSyT.js","/_astro/hooks.sQNduzdB.js","/_astro/index.BnW7rHQ6.css","/_astro/index.astro_astro_type_script_index_0_lang.kZPFH6fL.js","/_astro/jsxRuntime.DVy2cgGX.js","/_astro/preact.Cqu7G1k0.js","/_astro/signals.module.a3K5yibL.js","/_astro/space-grotesk-latin-400-normal.BnQMeOim.woff","/_astro/space-grotesk-latin-400-normal.CJ-V5oYT.woff2","/_astro/space-grotesk-latin-700-normal.CwsQ-cCU.woff","/_astro/space-grotesk-latin-700-normal.RjhwGPKo.woff2","/_astro/space-mono-latin-400-normal.Rg4St2Dn.woff2","/_astro/space-mono-latin-400-normal._3DlpgIW.woff","/_astro/space-mono-latin-700-normal.D7A851RN.woff","/_astro/space-mono-latin-700-normal.mWgeinG7.woff2","/a-propos/index.html","/accessibilite/index.html","/confidentialite/index.html","/data/debate.json","/debats/index.html","/favicon.svg","/hall-of-fame/index.html","/images/giphy/powered-by-giphy.gif","/images/giphy/powered-by-giphy.png","/images/teams/bi-bop-07da15c8.webp","/images/teams/bi-bop-c837a158.webp","/images/teams/fanfan-la-tulipe-8fad9ca3.webp","/images/teams/fun-radio-58690fa8.webp","/images/teams/l5-7b187086.anim.webp","/images/teams/l5-7b187086.webp","/images/teams/laure-manaudou-8bdc1e9a.anim.webp","/images/teams/laure-manaudou-8bdc1e9a.webp","/images/teams/molkky-2990717b.anim.webp","/images/teams/molkky-2990717b.webp","/images/teams/pin-s-e6b18715.webp","/images/teams/rebase-48d1d6c6.anim.webp","/images/teams/rebase-48d1d6c6.webp","/images/teams/skyrock-f75cbf39.webp","/images/teams/stylo-quatre-couleurs-512068f7.anim.webp","/images/teams/stylo-quatre-couleurs-512068f7.webp","/images/teams/surprise-sur-prise-c6607f64.webp","/images/teams/video-gag-5b753232.webp","/images/teams/wanadoo-76d93a06.webp","/images/tenor/powered-by-tenor.svg","/index.html","/jouer/index.html","/llms-full.txt","/llms.txt","/mentions-legales/index.html","/projets/index.html","/robots.txt","/sitemap.xml"],"buildFormat":"directory","checkOrigin":true,"actionBodySizeLimit":1048576,"serverIslandBodySizeLimit":1048576,"allowedDomains":[],"key":"wPL+1BxOaHZzLKkU+GQDQmuQgw2NAju/cHSgFvaW5Tk=","sessionConfig":{"driver":"unstorage/drivers/fs-lite","options":{"base":"/home/runner/work/484/484/node_modules/.astro/sessions"}},"image":{},"devToolbar":{"enabled":false,"debugInfoOutput":""},"logLevel":"info","shouldInjectCspMetaTags":false});
+var _manifest = deserializeManifest({"rootDir":"file:///home/runner/work/484/484/","cacheDir":"file:///home/runner/work/484/484/node_modules/.astro/","outDir":"file:///home/runner/work/484/484/dist/","srcDir":"file:///home/runner/work/484/484/src/","publicDir":"file:///home/runner/work/484/484/public/","buildClientDir":"file:///home/runner/work/484/484/dist/client/","buildServerDir":"file:///home/runner/work/484/484/dist/server/","adapterName":"@astrojs/node","assetsDir":"_astro","routes":[{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"type":"page","component":"_server-islands.astro","params":["name"],"segments":[[{"content":"_server-islands","dynamic":false,"spread":false}],[{"content":"name","dynamic":true,"spread":false}]],"pattern":"^\\/_server-islands\\/([^/]+?)\\/?$","prerender":false,"isIndex":false,"fallbackRoutes":[],"route":"/_server-islands/[name]","origin":"internal","distURL":[],"_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/_image","component":"node_modules/astro/dist/assets/endpoint/node.js","params":[],"pathname":"/_image","pattern":"^\\/_image\\/?$","segments":[[{"content":"_image","dynamic":false,"spread":false}]],"type":"endpoint","prerender":false,"fallbackRoutes":[],"distURL":[],"isIndex":false,"origin":"internal","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/404","isIndex":false,"type":"page","pattern":"^\\/404\\/?$","segments":[[{"content":"404","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/404.astro","pathname":"/404","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/a-propos","isIndex":false,"type":"page","pattern":"^\\/a-propos\\/?$","segments":[[{"content":"a-propos","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/a-propos.astro","pathname":"/a-propos","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/accessibilite","isIndex":false,"type":"page","pattern":"^\\/accessibilite\\/?$","segments":[[{"content":"accessibilite","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/accessibilite.astro","pathname":"/accessibilite","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/category-gifs","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/category-gifs\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"category-gifs","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/category-gifs.ts","pathname":"/api/category-gifs","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/daily","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/daily\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"daily","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/daily.ts","pathname":"/api/daily","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/finish-gif/[id]","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/finish-gif\\/([^/]+?)\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"finish-gif","dynamic":false,"spread":false}],[{"content":"id","dynamic":true,"spread":false}]],"params":["id"],"component":"src/pages/api/finish-gif/[id].ts","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/gif-plans","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/gif-plans\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"gif-plans","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/gif-plans.ts","pathname":"/api/gif-plans","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/hall-of-fame","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/hall-of-fame\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"hall-of-fame","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/hall-of-fame.ts","pathname":"/api/hall-of-fame","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/health","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/health\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"health","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/health.ts","pathname":"/api/health","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/api/vote","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/vote\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"vote","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/vote.ts","pathname":"/api/vote","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/categorie/[id]","isIndex":false,"type":"page","pattern":"^\\/categorie\\/([^/]+?)\\/?$","segments":[[{"content":"categorie","dynamic":false,"spread":false}],[{"content":"id","dynamic":true,"spread":false}]],"params":["id"],"component":"src/pages/categorie/[id].astro","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/confidentialite","isIndex":false,"type":"page","pattern":"^\\/confidentialite\\/?$","segments":[[{"content":"confidentialite","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/confidentialite.astro","pathname":"/confidentialite","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/data/debate.json","isIndex":false,"type":"endpoint","pattern":"^\\/data\\/debate\\.json$","segments":[[{"content":"data","dynamic":false,"spread":false}],[{"content":"debate.json","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/data/debate.json.ts","pathname":"/data/debate.json","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/debat/[id]","isIndex":false,"type":"page","pattern":"^\\/debat\\/([^/]+?)\\/?$","segments":[[{"content":"debat","dynamic":false,"spread":false}],[{"content":"id","dynamic":true,"spread":false}]],"params":["id"],"component":"src/pages/debat/[id].astro","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[{"type":"external","src":"_astro/debat-du-jour.CdhL4NY7.css"},{"type":"external","src":"_astro/debate.BAM57RVL.css"},{"type":"inline","content":".daily-new-day{background:var(--yellow);color:var(--ink);font-family:var(--font-mono);padding:14px 18px;font-size:.875rem;font-weight:700}.daily-new-day a{color:inherit;text-underline-offset:3px}.daily-verdict{border:2px solid var(--fg);width:min(100%,760px);box-shadow:8px 8px 0 var(--pink);animation:rise-in .5s var(--ease-out) backwards;background:#141414;flex-direction:column;gap:14px;margin-inline:auto;padding:24px;display:flex}.daily-quip{font-family:var(--font-display);text-transform:uppercase;font-size:clamp(1.375rem,2.6vw,2rem);line-height:1.1}.daily-verdict-title,.daily-yesterday-title{color:var(--yellow);font-family:var(--font-mono);text-transform:uppercase;font-size:.8125rem;font-weight:700}.daily-first{color:var(--fg-muted);font-size:.9375rem}.daily-split{flex-direction:column;gap:8px;display:flex}.daily-teams{grid-template-columns:1fr 1fr;align-items:end;gap:16px;display:grid}.daily-team{flex-direction:column;gap:2px;min-width:0;display:flex}.daily-team--b{text-align:right;align-items:flex-end}.daily-team-percent{font-family:var(--font-display);opacity:.6;font-size:clamp(2rem,5vw,3rem);line-height:1}.daily-team.is-lead .daily-team-percent{opacity:1}.daily-team-name{font-family:var(--font-mono);overflow-wrap:anywhere;align-items:center;gap:6px;font-size:.875rem;font-weight:700;display:flex}.daily-team--b .daily-team-name{flex-direction:row-reverse}.daily-team.is-picked .daily-team-name,.daily-votes .is-picked{text-underline-offset:4px;text-decoration:underline 2px}.daily-swatch{border:2px solid;flex:none;width:12px;height:12px}.daily-bar{transform-origin:0;height:16px;animation:daily-bar-grow .8s var(--ease-out) .15s backwards;background:#3a3a3a;display:flex}.daily-bar span{height:100%;display:block}@keyframes daily-bar-grow{0%{transform:scaleX(0)}}.daily-votes{color:var(--fg-muted);font-family:var(--font-mono);font-size:.8125rem}.daily-streak{border-top:1px solid #3a3a3a;flex-wrap:wrap;align-items:center;gap:4px 10px;padding-top:14px;display:flex}.daily-streak strong{font-family:var(--font-display);text-transform:uppercase;font-size:1.5rem;font-weight:400}.daily-streak span{color:var(--fg-muted);font-size:.9375rem}.daily-streak-icon{width:1.5rem;height:1.5rem;color:var(--orange)}.daily-achievement{background:var(--pink);color:var(--ink);animation:milestone-in .52s var(--ease-out) backwards;align-items:center;gap:14px;padding:16px 18px;display:flex}.daily-achievement-icon{flex:none;width:2rem;height:2rem}.daily-buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;display:grid}.daily-play{text-align:center;text-decoration:none}.daily-next{color:var(--fg-muted);font-family:var(--font-mono);text-align:center;font-size:.8125rem}.daily-yesterday{border:2px dashed #3a3a3a;flex-direction:column;gap:12px;width:min(100%,760px);margin:24px auto 0;padding:20px 24px;display:flex}.daily-yesterday-question{font-family:var(--font-display);text-transform:uppercase;font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.1}@media (width<=720px){.daily-verdict{box-shadow:4px 4px 0 var(--pink);padding:18px 16px}.daily-buttons{grid-template-columns:1fr}.daily-yesterday{padding:16px}}\n"}],"routeData":{"route":"/debat-du-jour","isIndex":false,"type":"page","pattern":"^\\/debat-du-jour\\/?$","segments":[[{"content":"debat-du-jour","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/debat-du-jour.astro","pathname":"/debat-du-jour","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/debats","isIndex":false,"type":"page","pattern":"^\\/debats\\/?$","segments":[[{"content":"debats","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/debats.astro","pathname":"/debats","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/hall-of-fame","isIndex":false,"type":"page","pattern":"^\\/hall-of-fame\\/?$","segments":[[{"content":"hall-of-fame","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/hall-of-fame.astro","pathname":"/hall-of-fame","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/jouer","isIndex":false,"type":"page","pattern":"^\\/jouer\\/?$","segments":[[{"content":"jouer","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/jouer.astro","pathname":"/jouer","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/llms-full.txt","isIndex":false,"type":"endpoint","pattern":"^\\/llms-full\\.txt$","segments":[[{"content":"llms-full.txt","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/llms-full.txt.ts","pathname":"/llms-full.txt","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/llms.txt","isIndex":false,"type":"endpoint","pattern":"^\\/llms\\.txt$","segments":[[{"content":"llms.txt","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/llms.txt.ts","pathname":"/llms.txt","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/mentions-legales","isIndex":false,"type":"page","pattern":"^\\/mentions-legales\\/?$","segments":[[{"content":"mentions-legales","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/mentions-legales.astro","pathname":"/mentions-legales","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/og/[id].png","isIndex":false,"type":"endpoint","pattern":"^\\/og\\/([^/]+?)\\.png$","segments":[[{"content":"og","dynamic":false,"spread":false}],[{"content":"id","dynamic":true,"spread":false},{"content":".png","dynamic":false,"spread":false}]],"params":["id"],"component":"src/pages/og/[id].png.ts","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/projets","isIndex":false,"type":"page","pattern":"^\\/projets\\/?$","segments":[[{"content":"projets","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/projets.astro","pathname":"/projets","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/robots.txt","isIndex":false,"type":"endpoint","pattern":"^\\/robots\\.txt$","segments":[[{"content":"robots.txt","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/robots.txt.ts","pathname":"/robots.txt","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/sitemap.xml","isIndex":false,"type":"endpoint","pattern":"^\\/sitemap\\.xml$","segments":[[{"content":"sitemap.xml","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/sitemap.xml.ts","pathname":"/sitemap.xml","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"route":"/","isIndex":true,"type":"page","pattern":"^\\/$","segments":[],"params":[],"component":"src/pages/index.astro","pathname":"/","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}}],"serverLike":true,"middlewareMode":"classic","site":"https://team484.fr","base":"/","trailingSlash":"ignore","compressHTML":"jsx","componentMetadata":[["/home/runner/work/484/484/src/pages/debat/[id].astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/jouer.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/a-propos.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/accessibilite.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/confidentialite.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/mentions-legales.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/404.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/categorie/[id].astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/debats.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/hall-of-fame.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/index.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/projets.astro",{"propagation":"none","containsHead":true}],["/home/runner/work/484/484/src/pages/debat-du-jour.astro",{"propagation":"none","containsHead":true}]],"renderers":[],"clientDirectives":[["idle","(function(){let e=(e,t)=>{let n=async()=>{await(await e())()},r=typeof t.value==`object`?t.value:void 0,i={timeout:r==null?void 0:r.timeout};`requestIdleCallback`in window?window.requestIdleCallback(n,i):setTimeout(n,i.timeout||200)};(self.Astro||(self.Astro={})).idle=e,window.dispatchEvent(new Event(`astro:idle`))})();"],["load","(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).load=e,window.dispatchEvent(new Event(`astro:load`))})();"],["media","(function(){let e=(e,t)=>{let n=async()=>{await(await e())()};if(t.value){let e=matchMedia(t.value);e.matches?n():e.addEventListener(`change`,n,{once:!0})}};(self.Astro||(self.Astro={})).media=e,window.dispatchEvent(new Event(`astro:media`))})();"],["only","(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).only=e,window.dispatchEvent(new Event(`astro:only`))})();"],["visible","(function(){let e=(e,t,n)=>{let r=async()=>{await(await e())()},i=typeof t.value==`object`?t.value:void 0,a={rootMargin:i==null?void 0:i.rootMargin},o=new IntersectionObserver(e=>{for(let t of e)if(t.isIntersecting){o.disconnect(),r();break}},a);for(let e of n.children)o.observe(e)};(self.Astro||(self.Astro={})).visible=e,window.dispatchEvent(new Event(`astro:visible`))})();"]],"entryModules":{"\u0000noop-middleware":"virtual_astro_middleware.mjs","\u0000virtual:astro:server-island-manifest":"chunks/_virtual_astro_server-island-manifest_BhTW5IeR.mjs","\u0000virtual:astro:session-driver":"chunks/_virtual_astro_session-driver_HzKX7Wn1.mjs","\u0000virtual:astro:actions/noop-entrypoint":"chunks/noop-entrypoint_CxXy0p4B.mjs","@astrojs/node/server.js":"entry.mjs","\u0000virtual:astro:page:src/pages/og/[id].png@_@ts":"chunks/_id__CcsVY75n.mjs","\u0000virtual:astro:page:src/pages/api/finish-gif/[id]@_@ts":"chunks/_id__nt4AeGBz.mjs","\u0000virtual:astro:page:src/pages/api/category-gifs@_@ts":"chunks/category-gifs_CK8IY-QJ.mjs","\u0000virtual:astro:page:src/pages/api/daily@_@ts":"chunks/daily_jTjqt3Ep.mjs","\u0000virtual:astro:page:src/pages/debat-du-jour@_@astro":"chunks/debat-du-jour_Bxc8TVg4.mjs","\u0000virtual:astro:page:src/pages/api/gif-plans@_@ts":"chunks/gif-plans_D40Qlp0s.mjs","\u0000virtual:astro:page:src/pages/api/hall-of-fame@_@ts":"chunks/hall-of-fame_DAN1vMEl.mjs","\u0000virtual:astro:page:src/pages/api/health@_@ts":"chunks/health_eXMLYs4Q.mjs","\u0000virtual:astro:page:node_modules/astro/dist/assets/endpoint/node@_@js":"chunks/node_DySG2yuV.mjs","/home/runner/work/484/484/node_modules/astro/dist/assets/services/sharp.js":"chunks/sharp_Cxc2u3Id.mjs","\u0000virtual:astro:page:src/pages/api/vote@_@ts":"chunks/vote_BMRAm8Ne.mjs","/home/runner/work/484/484/src/islands/daily/DailyApp.tsx":"_astro/DailyApp.CoGhfs0a.js","/home/runner/work/484/484/src/islands/debate/DebateApp.tsx":"_astro/DebateApp.CFsCS8ch.js","/home/runner/work/484/484/src/islands/hall/HallOfFame.tsx":"_astro/HallOfFame.DRF85k8U.js","@astrojs/preact/client.js":"_astro/client.CfGHf2wH.js","/home/runner/work/484/484/src/pages/index.astro?astro&type=script&index=0&lang.ts":"_astro/index.astro_astro_type_script_index_0_lang.QloCjBAl.js","/home/runner/work/484/484/src/pages/index.astro?astro&type=script&index=1&lang.ts":"_astro/index.astro_astro_type_script_index_1_lang.kZPFH6fL.js","/home/runner/work/484/484/node_modules/@preact/signals/dist/signals.module.js":"_astro/signals.module.a3K5yibL.js","astro:scripts/before-hydration.js":""},"inlinedScripts":[],"assets":["/404.html","/_astro/BaseLayout.5rlXQ_JS.css","/_astro/DailyApp.CoGhfs0a.js","/_astro/DebateApp.CFsCS8ch.js","/_astro/HallOfFame.ByhAzRkO.css","/_astro/HallOfFame.DRF85k8U.js","/_astro/anton-latin-400-normal.AUNGEG_V.woff","/_astro/anton-latin-400-normal.Byf51wtH.woff2","/_astro/api.1Je4qubJ.js","/_astro/client.CfGHf2wH.js","/_astro/debat-du-jour.CdhL4NY7.css","/_astro/debate.BAM57RVL.css","/_astro/debate.s2dodsCJ.js","/_astro/format.BUJJgIRR.js","/_astro/giphy.CZvcfSyT.js","/_astro/hooks.sQNduzdB.js","/_astro/index.9koss7Ki.css","/_astro/index.astro_astro_type_script_index_0_lang.QloCjBAl.js","/_astro/index.astro_astro_type_script_index_1_lang.kZPFH6fL.js","/_astro/jsxRuntime.juDplAdi.js","/_astro/preact.Cqu7G1k0.js","/_astro/signals.module.a3K5yibL.js","/_astro/space-grotesk-latin-400-normal.BnQMeOim.woff","/_astro/space-grotesk-latin-400-normal.CJ-V5oYT.woff2","/_astro/space-grotesk-latin-700-normal.CwsQ-cCU.woff","/_astro/space-grotesk-latin-700-normal.RjhwGPKo.woff2","/_astro/space-mono-latin-400-normal.Rg4St2Dn.woff2","/_astro/space-mono-latin-400-normal._3DlpgIW.woff","/_astro/space-mono-latin-700-normal.D7A851RN.woff","/_astro/space-mono-latin-700-normal.mWgeinG7.woff2","/_astro/votes.Dxrpn3uc.js","/a-propos/index.html","/accessibilite/index.html","/confidentialite/index.html","/data/debate.json","/debats/index.html","/favicon.svg","/hall-of-fame/index.html","/images/giphy/powered-by-giphy.gif","/images/giphy/powered-by-giphy.png","/images/teams/bi-bop-07da15c8.webp","/images/teams/bi-bop-c837a158.webp","/images/teams/fanfan-la-tulipe-8fad9ca3.webp","/images/teams/fun-radio-58690fa8.webp","/images/teams/l5-7b187086.anim.webp","/images/teams/l5-7b187086.webp","/images/teams/laure-manaudou-8bdc1e9a.anim.webp","/images/teams/laure-manaudou-8bdc1e9a.webp","/images/teams/molkky-2990717b.anim.webp","/images/teams/molkky-2990717b.webp","/images/teams/pin-s-e6b18715.webp","/images/teams/rebase-48d1d6c6.anim.webp","/images/teams/rebase-48d1d6c6.webp","/images/teams/skyrock-f75cbf39.webp","/images/teams/stylo-quatre-couleurs-512068f7.anim.webp","/images/teams/stylo-quatre-couleurs-512068f7.webp","/images/teams/surprise-sur-prise-c6607f64.webp","/images/teams/video-gag-5b753232.webp","/images/teams/wanadoo-76d93a06.webp","/images/tenor/powered-by-tenor.svg","/index.html","/jouer/index.html","/llms-full.txt","/llms.txt","/mentions-legales/index.html","/projets/index.html","/robots.txt","/sitemap.xml"],"buildFormat":"directory","checkOrigin":true,"actionBodySizeLimit":1048576,"serverIslandBodySizeLimit":1048576,"allowedDomains":[],"key":"9dW0T5WxEiNGRkw6uuYiG1gplvtnUgyBLHJhibeZntA=","sessionConfig":{"driver":"unstorage/drivers/fs-lite","options":{"base":"/home/runner/work/484/484/node_modules/.astro/sessions"}},"image":{},"devToolbar":{"enabled":false,"debugInfoOutput":""},"logLevel":"info","shouldInjectCspMetaTags":false});
 var manifestRoutes = _manifest.routes;
 var manifest = Object.assign(_manifest, {
 	renderers,

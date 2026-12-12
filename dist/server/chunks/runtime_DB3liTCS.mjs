@@ -1,4 +1,4 @@
-import { l as EnvInvalidVariables, t as AstroError } from "./errors_C8IpSo8v.mjs";
+import { l as EnvInvalidVariables, t as AstroError } from "./errors_KO625AOd.mjs";
 // node_modules/astro/dist/env/errors.js
 function invalidVariablesToError(invalid) {
 	const _errors = [];

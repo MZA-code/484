@@ -1,101 +1,5 @@
-import { i as setOnSetGetEnv, n as getEnv$1, t as createInvalidVariablesError } from "./runtime_BNfvQd4R.mjs";
 import { z } from "zod";
-import { faBan, faBolt, faBriefcase, faCarSide, faClapperboard, faComments, faCompactDisc, faCompass, faCrown, faDragon, faEarthEurope, faEye, faFilm, faFire, faForward, faFutbol, faGamepad, faGuitar, faHandFist, faHandshake, faHashtag, faHeart, faHouse, faLaptopCode, faLock, faMask, faMedal, faMugHot, faPaw, faPeopleGroup, faPizzaSlice, faScaleBalanced, faShareNodes, faShirt, faShuffle, faStar, faTrophy, faTv, faUserGroup, faVideo, faWandMagicSparkles } from "@fortawesome/free-solid-svg-icons";
-// node_modules/astro/dist/env/validators.js
-function getEnvFieldType(options) {
-	const optional = options.optional ? options.default !== void 0 ? false : true : false;
-	let type;
-	if (options.type === "enum") type = options.values.map((v) => `'${v}'`).join(" | ");
-	else type = options.type;
-	return `${type}${optional ? " | undefined" : ""}`;
-}
-var stringValidator = ({ max, min, length, url, includes, startsWith, endsWith }) => (input) => {
-	if (typeof input !== "string") return {
-		ok: false,
-		errors: ["type"]
-	};
-	const errors = [];
-	if (max !== void 0 && !(input.length <= max)) errors.push("max");
-	if (min !== void 0 && !(input.length >= min)) errors.push("min");
-	if (length !== void 0 && !(input.length === length)) errors.push("length");
-	if (url !== void 0 && !URL.canParse(input)) errors.push("url");
-	if (includes !== void 0 && !input.includes(includes)) errors.push("includes");
-	if (startsWith !== void 0 && !input.startsWith(startsWith)) errors.push("startsWith");
-	if (endsWith !== void 0 && !input.endsWith(endsWith)) errors.push("endsWith");
-	if (errors.length > 0) return {
-		ok: false,
-		errors
-	};
-	return {
-		ok: true,
-		value: input
-	};
-};
-var numberValidator = ({ gt, min, lt, max, int }) => (input) => {
-	const num = Number.parseFloat(input ?? "");
-	if (isNaN(num)) return {
-		ok: false,
-		errors: ["type"]
-	};
-	const errors = [];
-	if (gt !== void 0 && !(num > gt)) errors.push("gt");
-	if (min !== void 0 && !(num >= min)) errors.push("min");
-	if (lt !== void 0 && !(num < lt)) errors.push("lt");
-	if (max !== void 0 && !(num <= max)) errors.push("max");
-	if (int !== void 0) {
-		const isInt = Number.isInteger(num);
-		if (!(int ? isInt : !isInt)) errors.push("int");
-	}
-	if (errors.length > 0) return {
-		ok: false,
-		errors
-	};
-	return {
-		ok: true,
-		value: num
-	};
-};
-var booleanValidator = (input) => {
-	const bool = input === "true" ? true : input === "false" ? false : void 0;
-	if (typeof bool !== "boolean") return {
-		ok: false,
-		errors: ["type"]
-	};
-	return {
-		ok: true,
-		value: bool
-	};
-};
-var enumValidator = ({ values }) => (input) => {
-	if (!(typeof input === "string" ? values.includes(input) : false)) return {
-		ok: false,
-		errors: ["type"]
-	};
-	return {
-		ok: true,
-		value: input
-	};
-};
-function selectValidator(options) {
-	switch (options.type) {
-		case "string": return stringValidator(options);
-		case "number": return numberValidator(options);
-		case "boolean": return booleanValidator;
-		case "enum": return enumValidator(options);
-	}
-}
-function validateEnvVariable(value, options) {
-	const isOptional = options.optional || options.default !== void 0;
-	if (isOptional && value === void 0) return {
-		ok: true,
-		value: options.default
-	};
-	if (!isOptional && value === void 0) return {
-		ok: false,
-		errors: ["missing"]
-	};
-	return selectValidator(options)(value);
-}
+import { faBan, faBolt, faBriefcase, faCalendarCheck, faCalendarDay, faCarSide, faClapperboard, faComments, faCompactDisc, faCompass, faCrown, faDragon, faEarthEurope, faEye, faFilm, faFire, faForward, faFutbol, faGamepad, faGuitar, faHandFist, faHandshake, faHashtag, faHeart, faHouse, faLaptopCode, faLock, faMask, faMedal, faMugHot, faPaw, faPeopleGroup, faPizzaSlice, faScaleBalanced, faShareNodes, faShirt, faShuffle, faStar, faSun, faTrophy, faTv, faUserGroup, faVideo, faWandMagicSparkles } from "@fortawesome/free-solid-svg-icons";
 var rivalries_default = {
 	version: 1,
 	universes: [
@@ -26550,6 +26454,33 @@ var ui_texts_fr_default = {
 				"text": "20 fois d’accord avec la majorité, d’affilée. Tu n’as pas un avis, tu as L’avis."
 			},
 			{
+				"id": "rituel",
+				"kind": "daily",
+				"goal": 3,
+				"icon": "sun",
+				"name": "Rituel",
+				"description": "Le débat du jour, 3 jours d’affilée",
+				"text": "Trois jours d’affilée. Ça commence à ressembler à une habitude."
+			},
+			{
+				"id": "fidele",
+				"kind": "daily",
+				"goal": 7,
+				"icon": "calendar-check",
+				"name": "Fidèle au poste",
+				"description": "Le débat du jour, 7 jours d’affilée",
+				"text": "Une semaine sans rater un seul débat du jour. Ton café et toi, même combat."
+			},
+			{
+				"id": "pilier",
+				"kind": "daily",
+				"goal": 30,
+				"icon": "calendar-day",
+				"name": "Pilier de comptoir",
+				"description": "Le débat du jour, 30 jours d’affilée",
+				"text": "Un mois entier. Au comptoir du coin, on t’appellerait déjà par ton prénom."
+			},
+			{
 				"id": "globe-trotteur",
 				"kind": "universes",
 				"goal": 4,
@@ -26601,6 +26532,51 @@ var ui_texts_fr_default = {
 		"error": "Le classement fait la sieste. Les votes, eux, continuent.",
 		"play": "Retour aux débats →"
 	},
+	daily: {
+		"pageTitle": "Débat du jour",
+		"title": "Débat du jour n° {n}",
+		"description": "Un débat par jour, le même pour tout le monde. Aujourd’hui : {question}",
+		"intro": "Un débat par jour, le même pour tout le monde. Tranche, puis reviens demain pour le verdict.",
+		"keysHint": "← et → pour choisir · ↑ pour les deux · ↓ pour aucun des deux",
+		"next": "Prochain débat dans {time}",
+		"nextSoon": "Prochain débat dans moins d’une minute",
+		"newDay": "Minuit est passé : un nouveau débat t’attend.",
+		"reload": "Le découvrir →",
+		"todayTitle": "Le verdict du jour, en direct",
+		"votes": {
+			"one": "{n} vote aujourd’hui",
+			"other": "{n} votes aujourd’hui"
+		},
+		"first": "Tu es parmi les premiers à trancher aujourd’hui. Les autres n’ont qu’à suivre.",
+		"already": "Tu as déjà tranché aujourd’hui. Le débat change à minuit.",
+		"streak": {
+			"one": "{n} jour d’affilée",
+			"other": "{n} jours d’affilée"
+		},
+		"streakHint": "Reviens demain pour ne pas casser ta série.",
+		"share": "Partager mon verdict",
+		"shareCopied": "Verdict copié. Colle-le où tu veux.",
+		"shareTitle": "T’es team quoi ? · Débat du jour n° {n}",
+		"shareMajority": "J’étais avec la majorité",
+		"shareMinority": "J’étais dans la minorité",
+		"play": "Continuer à jouer →",
+		"yesterdayTitle": "Le verdict d’hier",
+		"yesterdayEmpty": "Personne n’a tranché hier. Le débat attend toujours son verdict.",
+		"yesterdayVotes": {
+			"one": "{n} vote",
+			"other": "{n} votes"
+		},
+		"over": "Ce débat n’est plus celui du jour : minuit est passé.",
+		"loading": "On prépare le débat du jour…",
+		"error": "Le débat du jour fait la grasse matinée. Réessaie dans un instant.",
+		"banner": {
+			"label": "Débat du jour n° {n}",
+			"fallback": "Un débat par jour, le même pour tout le monde.",
+			"cta": "Je tranche →",
+			"done": "Voir le verdict →",
+			"doneLabel": "✓ Tranché"
+		}
+	},
 	notFound: {
 		"pageTitle": "Page introuvable",
 		"code": "404",
@@ -26610,6 +26586,7 @@ var ui_texts_fr_default = {
 	},
 	footer: {
 		"links": "Le site et son auteur",
+		"daily": "Le débat du jour",
 		"projects": "Voir mes autres projets →",
 		"disclaimer": "Aucune team n’a été blessée pendant les débats. Leur ego, si.",
 		"giphy": {
@@ -26755,8 +26732,144 @@ var ACHIEVEMENT_KINDS = [
 	"rebels",
 	"categories",
 	"universes",
-	"streak"
+	"streak",
+	"daily"
 ];
+// src/lib/color.ts
+/** Couleurs des cartes (direction artistique du prototype). */
+var CARD_COLORS = [
+	"#FFD23F",
+	"#FF6FA8",
+	"#43C6F0",
+	"#66E08A",
+	"#FF8A3D",
+	"#B69CFF",
+	"#F5F1E8",
+	"#FF5A4E"
+];
+/** Hachage FNV-1a 32 bits : rapide, stable d'une version à l'autre. */
+function hashString(value) {
+	let hash = 2166136261;
+	for (let i = 0; i < value.length; i++) {
+		hash ^= value.charCodeAt(i);
+		hash = Math.imul(hash, 16777619);
+	}
+	return hash >>> 0;
+}
+/**
+* Brassage final d'un hachage (finaliseur de MurmurHash3) : les bits de poids faible de FNV-1a
+* varient trop peu entre deux textes voisins pour choisir une couleur avec un simple modulo.
+*/
+function mix(hash) {
+	let h = hash;
+	h ^= h >>> 16;
+	h = Math.imul(h, 2246822507);
+	h ^= h >>> 13;
+	h = Math.imul(h, 3266489909);
+	h ^= h >>> 16;
+	return h >>> 0;
+}
+/**
+* Couleurs des deux teams d'une rivalité : stables, et toujours différentes l'une de l'autre.
+* Les 56 paires possibles sont toutes utilisées : B est choisie parmi les 7 couleurs restantes.
+*/
+function teamColors(rivalryId) {
+	const n = CARD_COLORS.length;
+	const h = mix(hashString(rivalryId));
+	const a = h % n;
+	const b = (a + 1 + Math.floor(h / n) % (n - 1)) % n;
+	return [CARD_COLORS[a], CARD_COLORS[b]];
+}
+// src/engine/daily.ts
+/**
+* Débat du jour : fonctions pures, sans interface ni réseau.
+*
+* - Le jour change à minuit, heure de Paris (pas à minuit UTC), pour tout le monde.
+* - Le débat de chaque jour vient d'un calendrier écrit à l'avance (content/daily.json) : un
+*   déploiement ne change jamais le débat du jour. Un jour absent du calendrier (calendrier
+*   épuisé, débat supprimé) prend un débat de secours, toujours le même pour ce jour-là.
+* - Le numéro (« Débat du jour n° 12 ») compte les jours depuis le premier jour du calendrier.
+*/
+var DAILY_TIME_ZONE = "Europe/Paris";
+var DAY_MS = 864e5;
+/** Date « AAAA-MM-JJ ». */
+var DAY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
+/** Heure de Paris d'un instant : le jour, et le temps écoulé depuis minuit (heure affichée). */
+function parisClock(nowMs) {
+	const parts = new Intl.DateTimeFormat("en-GB", {
+		timeZone: DAILY_TIME_ZONE,
+		year: "numeric",
+		month: "2-digit",
+		day: "2-digit",
+		hour: "2-digit",
+		minute: "2-digit",
+		second: "2-digit",
+		hourCycle: "h23"
+	}).formatToParts(new Date(nowMs));
+	const get = (type) => parts.find((p) => p.type === type)?.value ?? "00";
+	const ms = (nowMs % 1e3 + 1e3) % 1e3;
+	return {
+		day: `${get("year")}-${get("month")}-${get("day")}`,
+		sinceMidnightMs: (Number(get("hour")) * 3600 + Number(get("minute")) * 60 + Number(get("second"))) * 1e3 + ms
+	};
+}
+/** Jour en cours à Paris, « AAAA-MM-JJ ». */
+function parisDay(nowMs) {
+	return parisClock(nowMs).day;
+}
+/** Jour `n` jours après `day` (avant si `n` est négatif). */
+function addDays(day, n) {
+	return new Date(Date.parse(`${day}T00:00:00Z`) + n * DAY_MS).toISOString().slice(0, 10);
+}
+/** Nombre de jours de `from` à `to` (négatif si `to` est avant). */
+function daysBetween(from, to) {
+	return Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / DAY_MS);
+}
+/**
+* Instant du prochain minuit à Paris. Les changements d'heure (à 2 h ou 3 h du matin) font
+* des journées de 23 ou 25 heures : on vérifie donc le résultat et on le corrige.
+*/
+function nextDayStart(nowMs) {
+	const { day, sinceMidnightMs } = parisClock(nowMs);
+	let guess = nowMs + DAY_MS - sinceMidnightMs;
+	for (let i = 0; i < 3; i++) {
+		const clock = parisClock(guess);
+		if (clock.day === day) guess += DAY_MS - clock.sinceMidnightMs;
+		else if (clock.sinceMidnightMs > 0) guess -= clock.sinceMidnightMs;
+		else break;
+	}
+	return guess;
+}
+/** Premier jour du calendrier, ou null s'il est vide. */
+function firstDay(schedule) {
+	return Object.keys(schedule).sort()[0] ?? null;
+}
+/**
+* Débat d'un jour. Avant le premier jour du calendrier, c'est le premier débat (aperçu, n° 1).
+* Un jour sans débat valable prend un débat de secours parmi `fallback`, tiré d'après la date.
+*/
+function dailyFor(schedule, day, isKnown, fallback) {
+	const start = firstDay(schedule);
+	const asked = start && day < start ? start : day;
+	const number = start ? Math.max(1, daysBetween(start, day) + 1) : 1;
+	const planned = schedule[asked];
+	if (planned && isKnown(planned)) return {
+		day,
+		number,
+		rivalryId: planned
+	};
+	if (fallback.length === 0) return null;
+	return {
+		day,
+		number,
+		rivalryId: fallback[hashString(`daily|${day}`) % fallback.length]
+	};
+}
+var EMPTY_STREAK = {
+	last: null,
+	streak: 0,
+	best: 0
+};
 var count = z.number().int().nonnegative();
 z.object({
 	version: z.literal(1),
@@ -26781,12 +26894,28 @@ z.object({
 	categories: z.array(z.string()).default([]),
 	streak: count.default(0),
 	bestStreak: count.default(0),
+	daily: z.object({
+		last: z.object({
+			day: z.string().regex(DAY_PATTERN),
+			rivalryId: z.string(),
+			team: z.enum([
+				"a",
+				"b",
+				"none",
+				"both"
+			])
+		}).nullable(),
+		streak: count,
+		best: count
+	}).default(EMPTY_STREAK),
 	lastQuipKey: z.string().nullable()
 });
 var ICON_NAMES = Object.keys({
 	ban: faBan,
 	bolt: faBolt,
 	briefcase: faBriefcase,
+	"calendar-check": faCalendarCheck,
+	"calendar-day": faCalendarDay,
 	"car-side": faCarSide,
 	clapperboard: faClapperboard,
 	comments: faComments,
@@ -26820,6 +26949,7 @@ var ICON_NAMES = Object.keys({
 	shirt: faShirt,
 	shuffle: faShuffle,
 	star: faStar,
+	sun: faSun,
 	trophy: faTrophy,
 	tv: faTv,
 	"user-group": faUserGroup,
@@ -27308,6 +27438,43 @@ var UiTextsSchema = z.object({
 		error: text,
 		play: text
 	}),
+	/** Débat du jour (page /debat-du-jour et bandeau de l'accueil). */
+	daily: z.object({
+		pageTitle: text,
+		title: template("n"),
+		description: template("question"),
+		intro: text,
+		keysHint: text,
+		next: template("time"),
+		nextSoon: text,
+		newDay: text,
+		reload: text,
+		todayTitle: text,
+		votes: pluralForms,
+		first: text,
+		already: text,
+		streak: pluralForms,
+		streakHint: text,
+		share: text,
+		shareCopied: text,
+		shareTitle: template("n"),
+		shareMajority: text,
+		shareMinority: text,
+		play: text,
+		yesterdayTitle: text,
+		yesterdayEmpty: text,
+		yesterdayVotes: pluralForms,
+		over: text,
+		loading: text,
+		error: text,
+		banner: z.object({
+			label: template("n"),
+			fallback: text,
+			cta: text,
+			done: text,
+			doneLabel: text
+		})
+	}),
 	notFound: z.object({
 		pageTitle: text,
 		code: text,
@@ -27318,6 +27485,7 @@ var UiTextsSchema = z.object({
 	footer: z.object({
 		/** Nom (pour les lecteurs d'écran) du groupe de liens Hall of Fame / autres projets. */
 		links: text,
+		daily: text,
 		projects: text,
 		hallOfFame: text,
 		disclaimer: text,
@@ -27396,6 +27564,15 @@ var UiTextsSchema = z.object({
 		repo: z.url().optional()
 	}))
 });
+/**
+* Calendrier du débat du jour (`content/daily.json`) : un débat par date, écrit à l'avance
+* (npm run daily:plan) pour qu'un déploiement ne change jamais le débat du jour.
+* On peut remplacer à la main le débat d'une date (Noël, un soir de match…).
+*/
+var DailyFileSchema = z.object({
+	version: z.literal(1),
+	days: z.record(z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "date attendue, de la forme 2026-12-25"), slug)
+});
 // src/data/parse.ts
 /**
 * Validation + typographie des contenus. Indépendant de Vite et de Node :
@@ -27437,6 +27614,13 @@ function parseUi(raw) {
 function parseRivalries(raw) {
 	return applyTypographyDeep(validate(RivalriesFileSchema, raw, "content/rivalries.json"), TECHNICAL_KEYS);
 }
+/** Valide `content/daily.json` : chaque date doit désigner une rivalité qui existe. */
+function parseDaily(raw, rivalryIds) {
+	const daily = validate(DailyFileSchema, raw, "content/daily.json");
+	const unknown = Object.entries(daily.days).filter(([, id]) => !rivalryIds.has(id));
+	if (unknown.length > 0) throw new Error(`Contenu invalide dans content/daily.json : rivalité inconnue\n${unknown.map(([day, id]) => `  ${day} : ${id}`).join("\n")}`);
+	return daily;
+}
 // src/data/content.ts
 /**
 * Point d'entrée des contenus pour le site. Importé par les pages Astro :
@@ -27444,106 +27628,4 @@ function parseRivalries(raw) {
 */
 var ui = parseUi(ui_texts_fr_default);
 var { universes, categories, rivalries } = parseRivalries(rivalries_default);
-// \0virtual:astro:env/internal
-var schema = {
-	"GIPHY_API_KEY": {
-		"context": "server",
-		"access": "secret",
-		"optional": true,
-		"type": "string"
-	},
-	"GIPHY_HOME_API_KEY": {
-		"context": "server",
-		"access": "secret",
-		"optional": true,
-		"type": "string"
-	},
-	"GIPHY_FINISH_API_KEY": {
-		"context": "server",
-		"access": "secret",
-		"optional": true,
-		"type": "string"
-	},
-	"GIPHY_SEARCH": {
-		"context": "server",
-		"access": "secret",
-		"default": "false",
-		"type": "string"
-	},
-	"GIPHY_OFFLINE": {
-		"context": "server",
-		"access": "secret",
-		"default": "false",
-		"type": "string"
-	},
-	"OG_CACHE_DIR": {
-		"context": "server",
-		"access": "secret",
-		"default": "data/og",
-		"type": "string"
-	},
-	"VOTE_HASH_SALT": {
-		"context": "server",
-		"access": "secret",
-		"optional": true,
-		"type": "string"
-	},
-	"VOTES_DB_FILE": {
-		"context": "server",
-		"access": "secret",
-		"default": "data/votes.sqlite",
-		"type": "string"
-	},
-	"GIF_REPORT_TOKEN": {
-		"context": "server",
-		"access": "secret",
-		"optional": true,
-		"type": "string"
-	},
-	"TRUST_PROXY": {
-		"context": "server",
-		"access": "secret",
-		"default": "false",
-		"type": "string"
-	}
-};
-// \0astro:env/server
-/** @returns {string} */
-var getEnv = (key) => {
-	return getEnv$1(key);
-};
-var getSecret = (key) => {
-	return getEnv(key);
-};
-var _internalGetSecret = (key) => {
-	const rawVariable = getEnv(key);
-	const variable = rawVariable === "" ? void 0 : rawVariable;
-	const options = schema[key];
-	const result = validateEnvVariable(variable, options);
-	if (result.ok) return result.value;
-	const type = getEnvFieldType(options);
-	throw createInvalidVariablesError(key, type, result);
-};
-setOnSetGetEnv(() => {
-	GIPHY_API_KEY = _internalGetSecret("GIPHY_API_KEY");
-	GIPHY_HOME_API_KEY = _internalGetSecret("GIPHY_HOME_API_KEY");
-	GIPHY_FINISH_API_KEY = _internalGetSecret("GIPHY_FINISH_API_KEY");
-	GIPHY_SEARCH = _internalGetSecret("GIPHY_SEARCH");
-	GIPHY_OFFLINE = _internalGetSecret("GIPHY_OFFLINE");
-	OG_CACHE_DIR = _internalGetSecret("OG_CACHE_DIR");
-	VOTE_HASH_SALT = _internalGetSecret("VOTE_HASH_SALT");
-	VOTES_DB_FILE = _internalGetSecret("VOTES_DB_FILE");
-	GIF_REPORT_TOKEN = _internalGetSecret("GIF_REPORT_TOKEN");
-	TRUST_PROXY = _internalGetSecret("TRUST_PROXY");
-});
-var GIPHY_API_KEY = _internalGetSecret("GIPHY_API_KEY");
-var GIPHY_HOME_API_KEY = _internalGetSecret("GIPHY_HOME_API_KEY");
-var GIPHY_FINISH_API_KEY = _internalGetSecret("GIPHY_FINISH_API_KEY");
-var GIPHY_SEARCH = _internalGetSecret("GIPHY_SEARCH");
-var GIPHY_OFFLINE = _internalGetSecret("GIPHY_OFFLINE");
-var OG_CACHE_DIR = _internalGetSecret("OG_CACHE_DIR");
-var VOTE_HASH_SALT = _internalGetSecret("VOTE_HASH_SALT");
-var VOTES_DB_FILE = _internalGetSecret("VOTES_DB_FILE");
-var GIF_REPORT_TOKEN = _internalGetSecret("GIF_REPORT_TOKEN");
-var TRUST_PROXY = _internalGetSecret("TRUST_PROXY");
-export { universes as a, ui as i, categories as n, teamImage as o, rivalries as r, tenorGif as s, getSecret as t };
+export { parseDaily as a, addDays as c, nextDayStart as d, parisDay as f, universes as i, dailyFor as l, teamColors as m, rivalries as n, teamImage as o, hashString as p, ui as r, tenorGif as s, categories as t, firstDay as u };

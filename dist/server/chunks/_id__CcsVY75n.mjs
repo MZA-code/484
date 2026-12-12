@@ -1,66 +1,13 @@
 import { t as __exportAll } from "./rolldown-runtime_BJohB4LM.mjs";
-import { i as ui, n as categories, r as rivalries, t as getSecret } from "./server_CNhLrPfF.mjs";
+import { t as getSecret } from "./server_BTK3Nrfw.mjs";
+import { m as teamColors, n as rivalries, p as hashString, r as ui, t as categories } from "./content_B_wshW54.mjs";
+import { t as formatText } from "./format_e3SEFHWk.mjs";
+import { t as OG_WIDTH } from "./og-path_DQj6tTA5.mjs";
 import { createRequire } from "node:module";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import satori from "satori";
 import { Resvg, initWasm } from "@resvg/resvg-wasm";
-// src/lib/format.ts
-/**
-* Remplit les marqueurs `{clé}` d'un texte. Un marqueur sans valeur reste visible,
-* pour qu'un oubli se remarque au lieu de disparaître en silence.
-*/
-function formatText(template, values) {
-	return template.replace(/\{(\w+)\}/g, (marker, key) => key in values ? String(values[key]) : marker);
-}
-// src/lib/color.ts
-/** Couleurs des cartes (direction artistique du prototype). */
-var CARD_COLORS = [
-	"#FFD23F",
-	"#FF6FA8",
-	"#43C6F0",
-	"#66E08A",
-	"#FF8A3D",
-	"#B69CFF",
-	"#F5F1E8",
-	"#FF5A4E"
-];
-/** Hachage FNV-1a 32 bits : rapide, stable d'une version à l'autre. */
-function hashString(value) {
-	let hash = 2166136261;
-	for (let i = 0; i < value.length; i++) {
-		hash ^= value.charCodeAt(i);
-		hash = Math.imul(hash, 16777619);
-	}
-	return hash >>> 0;
-}
-/**
-* Brassage final d'un hachage (finaliseur de MurmurHash3) : les bits de poids faible de FNV-1a
-* varient trop peu entre deux textes voisins pour choisir une couleur avec un simple modulo.
-*/
-function mix(hash) {
-	let h = hash;
-	h ^= h >>> 16;
-	h = Math.imul(h, 2246822507);
-	h ^= h >>> 13;
-	h = Math.imul(h, 3266489909);
-	h ^= h >>> 16;
-	return h >>> 0;
-}
-/**
-* Couleurs des deux teams d'une rivalité : stables, et toujours différentes l'une de l'autre.
-* Les 56 paires possibles sont toutes utilisées : B est choisie parmi les 7 couleurs restantes.
-*/
-function teamColors(rivalryId) {
-	const n = CARD_COLORS.length;
-	const h = mix(hashString(rivalryId));
-	const a = h % n;
-	const b = (a + 1 + Math.floor(h / n) % (n - 1)) % n;
-	return [CARD_COLORS[a], CARD_COLORS[b]];
-}
-// src/lib/og-path.ts
-/** Image de partage : dimensions et adresse (celle d'un débat, ou l'image générale du site). */
-var OG_WIDTH = 1200;
 // src/server/og.ts
 /**
 * Images de partage (Open Graph, 1200 × 630) générées à la demande :
