@@ -75,7 +75,10 @@ export default function HallOfFame({ data }: { data: HallData }) {
     };
   }, [category]);
 
-  /** Une rivalité : la question, la barre (team A, les deux, aucun des deux, team B) et les chiffres. */
+  /**
+   * Une rivalité : la question, les deux camps (team A à gauche, team B à droite, chacun avec son
+   * pourcentage et la pastille de sa couleur), la barre en dessous, puis le nombre de votes.
+   */
   const debate = (r: Ranked) => {
     const rivalry = byId.get(r.id);
     if (!rivalry) return null;
@@ -83,28 +86,33 @@ export default function HallOfFame({ data }: { data: HallData }) {
     const none = r.nonePercent ?? 0;
     const both = r.bothPercent ?? 0;
     const b = r.bPercent ?? 100 - r.aPercent - both - none;
+    const team = (name: string, percent: number, color: string, side: 'a' | 'b', lead: boolean) => (
+      <span class={`hall-team hall-team--${side}${lead ? ' hall-team--lead' : ''}`}>
+        <span class="hall-team-percent">{percent} %</span>
+        <span class="hall-team-name">
+          <span class="hall-swatch" style={{ background: color }} aria-hidden="true" />
+          {name}
+        </span>
+      </span>
+    );
     return (
       <>
         <span class="hall-category">{labels.get(rivalry.category)}</span>
         <span class="hall-question">{rivalry.question}</span>
+        <span class="hall-teams">
+          {team(rivalry.a, r.aPercent, ca, 'a', r.aPercent > b)}
+          {team(rivalry.b, b, cb, 'b', b > r.aPercent)}
+        </span>
         <span class="hall-bar" aria-hidden="true">
           <span style={{ width: `${r.aPercent}%`, background: ca }} />
           {both > 0 && <span class="hall-bar-both" style={{ width: `${both}%` }} />}
           {none > 0 && <span class="hall-bar-none" style={{ width: `${none}%` }} />}
           <span style={{ flex: 1, background: cb }} />
         </span>
-        <span class="hall-split">
-          <span>
-            {rivalry.a} · {r.aPercent} %
-          </span>
-          <span class="hall-votes">
-            {plural(t.votes, r.total)}
-            {both > 0 && <> · {formatText(t.both, { percent: both })}</>}
-            {none > 0 && <> · {formatText(t.none, { percent: none })}</>}
-          </span>
-          <span>
-            {b} % · {rivalry.b}
-          </span>
+        <span class="hall-votes">
+          {plural(t.votes, r.total)}
+          {both > 0 && <> · {formatText(t.both, { percent: both })}</>}
+          {none > 0 && <> · {formatText(t.none, { percent: none })}</>}
         </span>
       </>
     );

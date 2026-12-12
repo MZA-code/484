@@ -123,17 +123,64 @@
   background: repeating-linear-gradient(45deg, var(--fg-muted) 0 4px, #6b6b6b 4px 8px);
 }
 
-.hall-split {
+/* Les deux camps face à face, chacun au-dessus de son bout de barre : A à gauche, B à droite. */
+.hall-teams {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: end;
+  margin-top: 4px;
+}
+
+.hall-team {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 2px 12px;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.hall-team--b {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.hall-team-percent {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1;
+  opacity: 0.6;
+}
+
+/* Le camp en tête est mis en avant ; à égalité, les deux restent au même niveau. */
+.hall-team--lead .hall-team-percent {
+  opacity: 1;
+}
+
+.hall-team-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font-family: var(--font-mono);
   font-size: 0.8125rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.hall-team--b .hall-team-name {
+  flex-direction: row-reverse;
+}
+
+.hall-swatch {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border: 2px solid currentColor;
 }
 
 .hall-votes {
   color: var(--fg-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
 }
 
 /* ─── Podium des plus votés ──────────────────────────────────────────────── */
