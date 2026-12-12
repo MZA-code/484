@@ -19594,7 +19594,7 @@ var rivalries_default = {
 				"origin": "Marvel · 1963",
 				"line": "Un fauteuil roulant, et toutes tes pensées.",
 				"quip": "Team Professeur X : tu sais déjà ce que tu vas voter au prochain duel. Nous aussi, du coup.",
-				"giphyIds": [],
+				"giphyIds": ["D9mCOmaIZMObGsnU7F"],
 				"giphyQuery": "Professor X"
 			},
 			"bothQuip": "Les deux. Tu veux qu’ils refassent une partie d’échecs en vieux amis. C’est beau.",
@@ -19660,7 +19660,7 @@ var rivalries_default = {
 				"origin": "DC · 1941",
 				"line": "Un parapluie, un monocle, un haut-de-forme.",
 				"quip": "Team Pingouin : tu sors toujours avec un parapluie. Même au soleil. Surtout au soleil.",
-				"giphyIds": [],
+				"giphyIds": ["xkfESSNETBM8KONu61"],
 				"giphyQuery": "Penguin Batman"
 			},
 			"bothQuip": "Les deux. Tu collectionnes les méchants de seconde zone de Gotham. On respecte.",
@@ -19726,7 +19726,7 @@ var rivalries_default = {
 				"origin": "DC · 1960",
 				"line": "Les dieux de l’Olympe, version cape.",
 				"quip": "Team Justice League : tu as vu la version de quatre heures. En entier.",
-				"giphyIds": [],
+				"giphyIds": ["3osxYp14leBym7WiVa"],
 				"giphyQuery": "Justice League"
 			},
 			"bothQuip": "Les deux. Tu attends le crossover depuis tes dix ans. Il ne viendra pas.",
@@ -19784,7 +19784,7 @@ var rivalries_default = {
 				"origin": "One Piece · 1997",
 				"line": "Un chapeau de paille, et un corps en caoutchouc.",
 				"quip": "Team Luffy : tu veux devenir le roi de quelque chose. Peu importe quoi.",
-				"giphyIds": [],
+				"giphyIds": ["4eTuzu8xIEqdDfPu9J"],
 				"giphyQuery": "Luffy"
 			},
 			"b": {
@@ -19836,7 +19836,7 @@ var rivalries_default = {
 				"origin": "Aladdin · 1992",
 				"line": "Un perroquet, un sceptre, et de grandes ambitions.",
 				"quip": "Team Jafar : ton perroquet a plus de répartie que toi, et tu l’acceptes.",
-				"giphyIds": [],
+				"giphyIds": ["3cVrAkNJC6pehyEKaN"],
 				"giphyQuery": "Jafar"
 			},
 			"bothQuip": "Les deux. Les méchants Disney à chapeau, c’est ton péché mignon.",
@@ -19902,7 +19902,7 @@ var rivalries_default = {
 				"origin": "Star Wars · 1980",
 				"line": "Petit, vert, et une grammaire très originale.",
 				"quip": "Team Yoda : bon choix tu as fait. Fier de toi je suis.",
-				"giphyIds": [],
+				"giphyIds": ["nNOZe5giJhwsM"],
 				"giphyQuery": "Yoda"
 			},
 			"bothQuip": "Les deux. Les maîtres Jedi sages et un peu passifs-agressifs, ton truc c’est.",
@@ -19960,7 +19960,7 @@ var rivalries_default = {
 				"origin": "Série télé · 1985",
 				"line": "Un couteau suisse, un trombone, et le tour est joué.",
 				"quip": "Team MacGyver : tu répares la machine à café avec un élastique et ta carte Vitale.",
-				"giphyIds": [],
+				"giphyIds": ["16KdaesKdaAI8"],
 				"giphyQuery": "MacGyver"
 			},
 			"b": {
@@ -20013,7 +20013,8 @@ var rivalries_default = {
 				"line": "La marque jaune, et des complots.",
 				"quip": "Team Blake et Mortimer : pour toi, une bonne BD, c’est dix lignes de texte par case.",
 				"giphyIds": [],
-				"giphyQuery": "Blake and Mortimer"
+				"giphyQuery": "Blake and Mortimer",
+				"gifUrls": ["https://media.tenor.com/Qzp7Fr5eDDgAAAAC/blake-and-mortimer-comic.gif"]
 			},
 			"bothQuip": "Les deux. Ta collection de BD est rangée par ordre chronologique. Évidemment.",
 			"noneQuip": "Ni Spirou ni Blake et Mortimer. Tes BD, ce sont des mangas, c’est ça ?"
@@ -20079,7 +20080,7 @@ var rivalries_default = {
 				"origin": "L’Iliade",
 				"line": "Invincible, sauf au talon.",
 				"quip": "Team Achille : tu fais très attention à tes talons dans les escaliers. On a vu.",
-				"giphyIds": [],
+				"giphyIds": ["FRmZKUgMb5NarlojN7"],
 				"giphyQuery": "Achilles"
 			},
 			"bothQuip": "Les deux. Tu adores les héros grecs bien musclés et un peu bêtes.",
@@ -20101,7 +20102,7 @@ var rivalries_default = {
 				"origin": "Les Argonautes",
 				"line": "Une toison d’or, et un bateau plein de héros.",
 				"quip": "Team Jason : une toison d’or ? Tu aurais pu acheter un plaid, mais bon.",
-				"giphyIds": [],
+				"giphyIds": ["fxZnAYCK6GNv2W036b"],
 				"giphyQuery": "Jason Argonauts"
 			},
 			"bothQuip": "Les deux. De longs voyages en bateau avec des copains : ton idée des vacances.",
@@ -20145,7 +20146,7 @@ var rivalries_default = {
 				"origin": "Harry Potter · 1997",
 				"line": "Elle a tout lu, et elle te l’a dit.",
 				"quip": "Team Hermione : tu as lu les conditions d’utilisation de ce site. Toutes.",
-				"giphyIds": [],
+				"giphyIds": ["pI2paNxecnUNW"],
 				"giphyQuery": "Hermione"
 			},
 			"bothQuip": "Les deux. Tu veux la révolution, mais seulement après avoir révisé.",
@@ -20181,7 +20182,7 @@ var rivalries_default = {
 				"origin": "Edgar Rice Burroughs · 1912",
 				"line": "Élevé par des singes, et il crie très fort.",
 				"quip": "Team Tarzan : tu cries au réveil. Tes voisins aussi, maintenant.",
-				"giphyIds": [],
+				"giphyIds": ["iwlSfo5YiaHIs"],
 				"giphyQuery": "Tarzan"
 			},
 			"b": {
@@ -20203,7 +20204,7 @@ var rivalries_default = {
 				"origin": "J. M. Barrie · 1904",
 				"line": "Ne veut pas grandir.",
 				"quip": "Team Peter Pan : tu as encore ton doudou. Il est quelque part, on le sait.",
-				"giphyIds": [],
+				"giphyIds": ["aRub447VqVyuSygFBY"],
 				"giphyQuery": "Peter Pan"
 			},
 			"b": {
@@ -20247,7 +20248,7 @@ var rivalries_default = {
 				"origin": "Perrault · 1697",
 				"line": "Des bottes, et beaucoup de baratin.",
 				"quip": "Team Chat botté : tu t’incrustes à des soirées où tu ne connais personne. Et ça marche.",
-				"giphyIds": [],
+				"giphyIds": ["LhLxJ8zIQA6TS"],
 				"giphyQuery": "Puss in Boots"
 			},
 			"b": {
@@ -20269,7 +20270,7 @@ var rivalries_default = {
 				"origin": "Pirates des Caraïbes · 2003",
 				"line": "Une boussole qui n’indique pas le nord, et une démarche très particulière.",
 				"quip": "Team Jack Sparrow : tu as perdu ton bateau, ta boussole et ton rhum. Mais pas ton style.",
-				"giphyIds": [],
+				"giphyIds": ["SLbZ0D6YoO7io"],
 				"giphyQuery": "jack sparrow"
 			},
 			"b": {
@@ -20321,7 +20322,7 @@ var rivalries_default = {
 				"origin": "Charles Dickens · 1843",
 				"line": "Déteste Noël, jusqu’à la visite de trois fantômes.",
 				"quip": "Team Scrooge : tu dis « sornettes ! » dès qu’on te parle de Noël en novembre.",
-				"giphyIds": [],
+				"giphyIds": ["XH7kqCAkCjrQx52zDv"],
 				"giphyQuery": "ebenezer scrooge"
 			},
 			"bothQuip": "Les deux radins. Ce vote était gratuit, tu as bien vérifié ?",
@@ -20379,7 +20380,7 @@ var rivalries_default = {
 				"origin": "Victor Hugo · 1862",
 				"line": "Dix-neuf ans de bagne pour un pain, et toujours gentil.",
 				"quip": "Team Valjean : tu as déjà pris le dernier croissant de la boulangerie. Et tu le regrettes encore.",
-				"giphyIds": [],
+				"giphyIds": ["WjLh5GG4VH42Y"],
 				"giphyQuery": "jean valjean"
 			},
 			"b": {
@@ -20446,7 +20447,8 @@ var rivalries_default = {
 				"line": "L’aventurier, celui de la chanson.",
 				"quip": "Team Bob Morane : tu chantes « L’aventurier » à chaque karaoké. Tout le monde le sait.",
 				"giphyIds": [],
-				"giphyQuery": "adventurer"
+				"giphyQuery": "adventurer",
+				"gifUrls": ["https://media.tenor.com/85lbU8HURAQAAAAC/bob-morane-animation.gif"]
 			},
 			"b": {
 				"name": "Indiana Jones",
@@ -20519,7 +20521,7 @@ var rivalries_default = {
 				"origin": "La Suisse et la France",
 				"line": "Des trous, et du fil sur la pizza.",
 				"quip": "Team emmental : tu as toujours un sachet de râpé dans le frigo. Pour tout.",
-				"giphyIds": [],
+				"giphyIds": ["b7Nu6lF9eCqfDffbYe"],
 				"giphyQuery": "swiss cheese holes"
 			},
 			"bothQuip": "Les deux. Tu manges ton fromage debout, au-dessus de l’évier.",
@@ -20577,7 +20579,7 @@ var rivalries_default = {
 				"origin": "La Champagne",
 				"line": "Des bulles, et l’impression d’une fête.",
 				"quip": "Team champagne : tu as un avis sur la taille des bulles.",
-				"giphyIds": [],
+				"giphyIds": ["l1ugg8MSaCUpzyyyY"],
 				"giphyQuery": "champagne pop"
 			},
 			"b": {
@@ -20763,7 +20765,7 @@ var rivalries_default = {
 				"origin": "Le congélateur aussi",
 				"line": "Un classique, à la cuillère.",
 				"quip": "Team chocolat : tu prends deux boules. Au chocolat. Évidemment.",
-				"giphyIds": [],
+				"giphyIds": ["1LutagTLHDQAw"],
 				"giphyQuery": "chocolate ice cream"
 			},
 			"bothQuip": "Les deux. Le cornet bicolore, la grande classe.",
@@ -20821,7 +20823,7 @@ var rivalries_default = {
 				"origin": "La pâtisserie",
 				"line": "Un long chou, et du chocolat dessus.",
 				"quip": "Team éclair : tu le manges en trois bouchées, et la crème finit sur ton t-shirt.",
-				"giphyIds": [],
+				"giphyIds": ["aV2ZjtA5ZLLlgR7F2H"],
 				"giphyQuery": "eclair pastry"
 			},
 			"b": {
@@ -20889,7 +20891,8 @@ var rivalries_default = {
 				"line": "Fraîche, après un repas de cinq heures.",
 				"quip": "Team bûche glacée : après cinq heures de repas, il te reste de la place. Le froid aide.",
 				"giphyIds": [],
-				"giphyQuery": "ice cream cake"
+				"giphyQuery": "ice cream cake",
+				"gifUrls": ["https://media.tenor.com/Y57mVQnqgocAAAAC/buche.gif"]
 			},
 			"b": {
 				"name": "Bûche pâtissière",
