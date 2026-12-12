@@ -37,6 +37,7 @@ export const GET: APIRoute = ({ site, url }) => {
       formatText(ui.debatesPage.description, { rivalries: proseVars.rivalries }),
     ),
     link(ui.pages.about.title, '/a-propos', plain(ui.pages.about.description)),
+    link(ui.daily.pageTitle, '/debat-du-jour', ui.daily.intro),
     link(ui.hallOfFame.title, '/hall-of-fame', ui.hallOfFame.intro),
     link(
       t.fullLinkLabel,

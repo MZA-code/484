@@ -361,6 +361,83 @@ describe('vote service', () => {
   });
 });
 
+describe('daily debate', () => {
+  // 14 décembre 2026, 12 h à Paris (11 h UTC).
+  const noon = Date.UTC(2026, 11, 14, 11);
+  const schedule: Record<string, string> = {
+    '2026-12-13': 'bouffe-chat-chien',
+    '2026-12-14': 'heros-batman-superman',
+  };
+  const pick = (day: string) => ({
+    day,
+    number: day === '2026-12-13' ? 1 : 2,
+    rivalryId: schedule[day] ?? 'bouffe-chat-chien',
+  });
+
+  function dailySetup(start = noon) {
+    store = openSqliteStore(':memory:');
+    let now = start;
+    const service = createVoteService({
+      store,
+      salt: 'test-salt',
+      rivalries,
+      categoryIds: ['heros', 'bouffe'],
+      daily: { pick, start: '2026-12-13' },
+      now: () => now,
+    });
+    return { service, tick: (ms: number) => (now += ms) };
+  }
+  const daily = { ...batman, category: 'mix', daily: true };
+
+  it('counts the daily vote apart, once per visitor and per day', () => {
+    const { service } = dailySetup();
+    expect(service.vote(daily, '1.1.1.1').body).toMatchObject({
+      counted: true,
+      totalVotes: 1,
+      daily: { counted: true, aVotes: 1, totalVotes: 1 },
+    });
+    expect(service.vote({ ...daily, team: 'b' }, '1.1.1.1').body).toMatchObject({
+      counted: false,
+      daily: { counted: false, aVotes: 1, bVotes: 0, totalVotes: 1 },
+    });
+    service.vote({ ...daily, team: 'none' }, '2.2.2.2');
+    expect(service.daily()).toMatchObject({
+      day: '2026-12-14',
+      number: 2,
+      rivalryId: 'heros-batman-superman',
+      nextAt: Date.UTC(2026, 11, 14, 23),
+      today: { aVotes: 1, noneVotes: 1, totalVotes: 2 },
+      yesterday: { day: '2026-12-13', rivalryId: 'bouffe-chat-chien', totalVotes: 0 },
+    });
+  });
+
+  it('does not count twice a debate the visitor already decided', () => {
+    const { service } = dailySetup();
+    expect(service.vote({ ...daily, global: false }, '1.1.1.1').body).toMatchObject({
+      counted: true,
+      totalVotes: 0,
+      daily: { counted: true, totalVotes: 1 },
+    });
+  });
+
+  it('refuses another debate, and yesterday’s once the grace time is over', () => {
+    const { service, tick } = dailySetup(Date.UTC(2026, 11, 14, 23, 5));
+    // 0 h 05 le 15 : le débat du 14 compte encore pour le 14.
+    expect(service.vote(daily, '1.1.1.1').body).toMatchObject({ daily: { counted: true } });
+    tick(10 * 60_000);
+    expect(service.vote(daily, '2.2.2.2')).toMatchObject({
+      status: 409,
+      body: { error: 'daily-over' },
+    });
+    expect(service.daily()?.yesterday).toMatchObject({ day: '2026-12-14', aVotes: 1 });
+  });
+
+  it('has no yesterday on the first day', () => {
+    const { service } = dailySetup(Date.UTC(2026, 11, 13, 11));
+    expect(service.daily()?.yesterday).toBeNull();
+  });
+});
+
 describe('sqlite file', () => {
   const dirs: string[] = [];
   afterEach(() => {
@@ -433,6 +510,12 @@ describe('sqlite file', () => {
     ).map((t) => t.name);
     check.close();
     // Les tables des signalements de GIF ont disparu (migration 7).
-    expect(tables.sort()).toEqual(['rate_limits', 'rivalry_votes', 'vote_seen']);
+    expect(tables.sort()).toEqual([
+      'daily_seen',
+      'daily_votes',
+      'rate_limits',
+      'rivalry_votes',
+      'vote_seen',
+    ]);
   });
 });

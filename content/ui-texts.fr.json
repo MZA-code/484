@@ -232,6 +232,33 @@
         "text": "20 fois d’accord avec la majorité, d’affilée. Tu n’as pas un avis, tu as L’avis."
       },
       {
+        "id": "rituel",
+        "kind": "daily",
+        "goal": 3,
+        "icon": "sun",
+        "name": "Rituel",
+        "description": "Le débat du jour, 3 jours d’affilée",
+        "text": "Trois jours d’affilée. Ça commence à ressembler à une habitude."
+      },
+      {
+        "id": "fidele",
+        "kind": "daily",
+        "goal": 7,
+        "icon": "calendar-check",
+        "name": "Fidèle au poste",
+        "description": "Le débat du jour, 7 jours d’affilée",
+        "text": "Une semaine sans rater un seul débat du jour. Ton café et toi, même combat."
+      },
+      {
+        "id": "pilier",
+        "kind": "daily",
+        "goal": 30,
+        "icon": "calendar-day",
+        "name": "Pilier de comptoir",
+        "description": "Le débat du jour, 30 jours d’affilée",
+        "text": "Un mois entier. Au comptoir du coin, on t’appellerait déjà par ton prénom."
+      },
+      {
         "id": "globe-trotteur",
         "kind": "universes",
         "goal": 4,
@@ -283,6 +310,51 @@
     "error": "Le classement fait la sieste. Les votes, eux, continuent.",
     "play": "Retour aux débats →"
   },
+  "daily": {
+    "pageTitle": "Débat du jour",
+    "title": "Débat du jour n° {n}",
+    "description": "Un débat par jour, le même pour tout le monde. Aujourd’hui : {question}",
+    "intro": "Un débat par jour, le même pour tout le monde. Tranche, puis reviens demain pour le verdict.",
+    "keysHint": "← et → pour choisir · ↑ pour les deux · ↓ pour aucun des deux",
+    "next": "Prochain débat dans {time}",
+    "nextSoon": "Prochain débat dans moins d’une minute",
+    "newDay": "Minuit est passé : un nouveau débat t’attend.",
+    "reload": "Le découvrir →",
+    "todayTitle": "Le verdict du jour, en direct",
+    "votes": {
+      "one": "{n} vote aujourd’hui",
+      "other": "{n} votes aujourd’hui"
+    },
+    "first": "Tu es parmi les premiers à trancher aujourd’hui. Les autres n’ont qu’à suivre.",
+    "already": "Tu as déjà tranché aujourd’hui. Le débat change à minuit.",
+    "streak": {
+      "one": "{n} jour d’affilée",
+      "other": "{n} jours d’affilée"
+    },
+    "streakHint": "Reviens demain pour ne pas casser ta série.",
+    "share": "Partager mon verdict",
+    "shareCopied": "Verdict copié. Colle-le où tu veux.",
+    "shareTitle": "T’es team quoi ? · Débat du jour n° {n}",
+    "shareMajority": "J’étais avec la majorité",
+    "shareMinority": "J’étais dans la minorité",
+    "play": "Continuer à jouer →",
+    "yesterdayTitle": "Le verdict d’hier",
+    "yesterdayEmpty": "Personne n’a tranché hier. Le débat attend toujours son verdict.",
+    "yesterdayVotes": {
+      "one": "{n} vote",
+      "other": "{n} votes"
+    },
+    "over": "Ce débat n’est plus celui du jour : minuit est passé.",
+    "loading": "On prépare le débat du jour…",
+    "error": "Le débat du jour fait la grasse matinée. Réessaie dans un instant.",
+    "banner": {
+      "label": "Débat du jour n° {n}",
+      "fallback": "Un débat par jour, le même pour tout le monde.",
+      "cta": "Je tranche →",
+      "done": "Voir le verdict →",
+      "doneLabel": "✓ Tranché"
+    }
+  },
   "notFound": {
     "pageTitle": "Page introuvable",
     "code": "404",
@@ -292,6 +364,7 @@
   },
   "footer": {
     "links": "Le site et son auteur",
+    "daily": "Le débat du jour",
     "projects": "Voir mes autres projets →",
     "disclaimer": "Aucune team n’a été blessée pendant les débats. Leur ego, si.",
     "giphy": {

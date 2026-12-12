@@ -40,7 +40,7 @@ export interface DebateData {
   categories: { id: string; label: string; finishLine?: string | undefined }[];
   rivalries: DebateRivalry[];
   /** Icônes des boutons sous les cartes. */
-  icons: Record<'both' | 'none' | 'skip' | 'share', IconPath>;
+  icons: Record<'both' | 'none' | 'skip' | 'share' | 'streak', IconPath>;
   texts: Pick<UiTexts, 'debate' | 'quips'> & {
     achievements: AchievementTexts;
     mixedLabel: string;

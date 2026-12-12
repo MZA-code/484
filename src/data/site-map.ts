@@ -2,9 +2,13 @@
 import { categories, rivalries } from './content';
 import { categoryPath, debatePath } from './pages';
 
-/** Pages fixes, dans l'ordre d'importance. Le jeu (/jouer) n'y figure pas : son contenu change à chaque visite. */
+/**
+ * Pages fixes, dans l'ordre d'importance. Le jeu (/jouer) n'y figure pas : son contenu change à
+ * chaque visite. Le débat du jour, si : une adresse stable, un nouveau débat chaque jour.
+ */
 export const STATIC_PAGES = [
   '/',
+  '/debat-du-jour',
   '/debats',
   '/hall-of-fame',
   '/a-propos',

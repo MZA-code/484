@@ -448,10 +448,48 @@ export const UiTextsSchema = z.object({
     error: text,
     play: text,
   }),
+  /** Débat du jour (page /debat-du-jour et bandeau de l'accueil). */
+  daily: z.object({
+    pageTitle: text,
+    title: template('n'),
+    description: template('question'),
+    intro: text,
+    keysHint: text,
+    next: template('time'),
+    nextSoon: text,
+    newDay: text,
+    reload: text,
+    todayTitle: text,
+    votes: pluralForms,
+    first: text,
+    already: text,
+    streak: pluralForms,
+    streakHint: text,
+    share: text,
+    shareCopied: text,
+    shareTitle: template('n'),
+    shareMajority: text,
+    shareMinority: text,
+    play: text,
+    yesterdayTitle: text,
+    yesterdayEmpty: text,
+    yesterdayVotes: pluralForms,
+    over: text,
+    loading: text,
+    error: text,
+    banner: z.object({
+      label: template('n'),
+      fallback: text,
+      cta: text,
+      done: text,
+      doneLabel: text,
+    }),
+  }),
   notFound: z.object({ pageTitle: text, code: text, title: text, text, back: text }),
   footer: z.object({
     /** Nom (pour les lecteurs d'écran) du groupe de liens Hall of Fame / autres projets. */
     links: text,
+    daily: text,
     projects: text,
     hallOfFame: text,
     disclaimer: text,
@@ -512,5 +550,19 @@ export const UiTextsSchema = z.object({
   ),
 });
 
+/**
+ * Calendrier du débat du jour (`content/daily.json`) : un débat par date, écrit à l'avance
+ * (npm run daily:plan) pour qu'un déploiement ne change jamais le débat du jour.
+ * On peut remplacer à la main le débat d'une date (Noël, un soir de match…).
+ */
+export const DailyFileSchema = z.object({
+  version: z.literal(1),
+  days: z.record(
+    z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'date attendue, de la forme 2026-12-25'),
+    slug,
+  ),
+});
+
+export type DailyFile = z.infer<typeof DailyFileSchema>;
 export type Theme = z.infer<typeof ThemeSchema>;
 export type UiTexts = z.infer<typeof UiTextsSchema>;

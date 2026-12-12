@@ -1,0 +1,48 @@
+---
+/**
+ * /debat-du-jour : le même débat pour tout le monde, qui change à minuit (heure de Paris).
+ * Rendue par le serveur à chaque visite (pas au build), pour que le titre, la description et
+ * l'image de partage soient ceux du débat du jour.
+ */
+import DebatePage from '../components/DebatePage.astro';
+import { categoryById, questionOf } from '../data/pages';
+import { rivalries, ui } from '../data/content';
+import { dailyPick } from '../data/daily';
+import { nextDayStart, parisDay } from '../engine/daily';
+import { teamColors } from '../lib/color';
+import { formatText } from '../lib/format';
+import { ogImagePath } from '../lib/og-path';
+
+export const prerender = false;
+
+const now = Date.now();
+const pick = dailyPick(parisDay(now));
+const rivalry = rivalries.find((r) => r.id === pick.rivalryId);
+if (!rivalry) throw new Error(`Débat du jour introuvable : ${pick.rivalryId}`);
+const question = questionOf(rivalry);
+const nextAt = nextDayStart(now);
+const [colorA, colorB] = teamColors(rivalry.id);
+const team = (t: typeof rivalry.a, color: string) => ({
+  name: t.name,
+  origin: t.origin,
+  line: t.line,
+  color,
+});
+
+// Le navigateur et les aperçus de partage peuvent garder la page un peu, jamais après minuit.
+const maxAge = Math.max(0, Math.min(60, Math.floor((nextAt - now) / 1000)));
+Astro.response.headers.set('Cache-Control', `public, max-age=${maxAge}`);
+---
+
+<DebatePage
+  title={`${formatText(ui.daily.title, { n: pick.number })} : ${question}`}
+  description={formatText(ui.daily.description, { question })}
+  image={ogImagePath(rivalry.id)}
+  daily={{ ...pick, nextAt }}
+  staticDebate={{
+    question,
+    category: categoryById.get(rivalry.category)?.label ?? rivalry.category,
+    a: team(rivalry.a, colorA),
+    b: team(rivalry.b, colorB),
+  }}
+/>

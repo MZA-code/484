@@ -1,0 +1,239 @@
+/* Débat du jour : le jeu (debate.css) plus le verdict du jour et celui d'hier. */
+
+.daily-new-day {
+  padding: 14px 18px;
+  background: var(--yellow);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.daily-new-day a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+/* ─── Le verdict du jour ─────────────────────────────────────────────────── */
+
+.daily-verdict {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: min(100%, 760px);
+  margin-inline: auto;
+  padding: 24px;
+  border: 2px solid var(--fg);
+  background: #141414;
+  box-shadow: 8px 8px 0 var(--pink);
+  animation: rise-in 500ms var(--ease-out) backwards;
+}
+
+.daily-quip {
+  font-family: var(--font-display);
+  font-size: clamp(1.375rem, 2.6vw, 2rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.daily-verdict-title,
+.daily-yesterday-title {
+  color: var(--yellow);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.daily-first {
+  color: var(--fg-muted);
+  font-size: 0.9375rem;
+}
+
+/* Les deux camps face à face, chacun au-dessus de son bout de barre (comme le Hall of Fame). */
+.daily-split {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.daily-teams {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: end;
+}
+
+.daily-team {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.daily-team--b {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.daily-team-percent {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1;
+  opacity: 0.6;
+}
+
+.daily-team.is-lead .daily-team-percent {
+  opacity: 1;
+}
+
+.daily-team-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.daily-team--b .daily-team-name {
+  flex-direction: row-reverse;
+}
+
+/* Le choix du visiteur est souligné, comme sous la barre du jeu. */
+.daily-team.is-picked .daily-team-name,
+.daily-votes .is-picked {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.daily-swatch {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border: 2px solid currentColor;
+}
+
+.daily-bar {
+  display: flex;
+  height: 16px;
+  background: #3a3a3a;
+  transform-origin: left;
+  animation: daily-bar-grow 800ms var(--ease-out) 150ms backwards;
+}
+
+.daily-bar span {
+  display: block;
+  height: 100%;
+}
+
+@keyframes daily-bar-grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.daily-votes {
+  color: var(--fg-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+/* ─── Série, achievement, boutons ────────────────────────────────────────── */
+
+.daily-streak {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  padding-top: 14px;
+  border-top: 1px solid #3a3a3a;
+}
+
+.daily-streak strong {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.daily-streak span {
+  color: var(--fg-muted);
+  font-size: 0.9375rem;
+}
+
+.daily-streak-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--orange);
+}
+
+.daily-achievement {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--pink);
+  color: var(--ink);
+  animation: milestone-in 520ms var(--ease-out) backwards;
+}
+
+.daily-achievement-icon {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+}
+
+.daily-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.daily-play {
+  text-align: center;
+  text-decoration: none;
+}
+
+.daily-next {
+  color: var(--fg-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+/* ─── Le verdict d'hier ──────────────────────────────────────────────────── */
+
+.daily-yesterday {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(100%, 760px);
+  margin: 24px auto 0;
+  padding: 20px 24px;
+  border: 2px dashed #3a3a3a;
+}
+
+.daily-yesterday-question {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+@media (max-width: 720px) {
+  .daily-verdict {
+    padding: 18px 16px;
+    box-shadow: 4px 4px 0 var(--pink);
+  }
+
+  .daily-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .daily-yesterday {
+    padding: 16px;
+  }
+}

@@ -31,6 +31,7 @@ export function buildDebateData(): DebateData {
       none: iconSvg('ban'),
       skip: iconSvg('forward'),
       share: iconSvg('share-nodes'),
+      streak: iconSvg('fire'),
     },
     texts: {
       debate: ui.debate,

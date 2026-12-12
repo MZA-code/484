@@ -88,6 +88,33 @@ const categoryGifsVersion = (() => {
       <p class="hero-intro">{ui.home.intro}</p>
     </div>
 
+    {/* Débat du jour : rempli au chargement (/api/daily), sinon un lien générique vers la page. */}
+    <a
+      class="daily-banner"
+      href="/debat-du-jour"
+      data-daily-banner
+      data-label={ui.daily.banner.label}
+      data-done={ui.daily.banner.done}
+      data-next={ui.daily.next}
+      data-next-soon={ui.daily.nextSoon}
+    >
+      <span class="daily-banner-tag">
+        <span data-daily-label>{ui.daily.pageTitle}</span>
+        <span class="daily-banner-done" hidden data-daily-done>
+          {ui.daily.banner.doneLabel}
+        </span>
+      </span>
+      <span class="daily-banner-question" data-daily-question>
+        {ui.daily.banner.fallback}
+      </span>
+      <span class="daily-banner-foot">
+        <span class="daily-banner-cta" data-daily-cta>
+          {ui.daily.banner.cta}
+        </span>
+        <span class="daily-banner-next" data-daily-next></span>
+      </span>
+    </a>
+
     <h2 class="visually-hidden">{ui.home.themesLabel}</h2>
     <a class="theme-card theme-card--mixed" href={mixed.href} style={mixed.style}>
       <Icon name={mixed.icon} class="theme-icon" />
@@ -134,6 +161,59 @@ const categoryGifsVersion = (() => {
     <p class="footnote">{ui.home.footnote}</p>
   </section>
 </BaseLayout>
+
+<script>
+  import { formatDuration } from '../islands/daily/api';
+  import { formatText } from '../lib/format';
+
+  /**
+   * Bandeau du débat du jour : la question du jour, le compte à rebours jusqu'au prochain, et
+   * « Voir le verdict » si le visiteur a déjà tranché aujourd'hui (partie gardée dans le
+   * stockage local par le jeu). Sans réponse du site, le bandeau reste un lien générique.
+   */
+  const banner = document.querySelector<HTMLAnchorElement>('[data-daily-banner]');
+  async function fillDailyBanner(el: HTMLAnchorElement) {
+    const response = await fetch('/api/daily');
+    if (!response.ok) return;
+    const daily = (await response.json()) as {
+      day: string;
+      number: number;
+      rivalryId: string;
+      nextAt: number;
+      question?: string;
+    };
+    if (!daily.question) return;
+    const set = (key: string, text: string) => {
+      const target = el.querySelector(`[data-daily-${key}]`);
+      if (target) target.textContent = text;
+    };
+    set('label', formatText(el.dataset['label'] ?? '', { n: daily.number }));
+    set('question', daily.question);
+    try {
+      const saved = JSON.parse(localStorage.getItem('484:debate') ?? 'null') as {
+        daily?: { last?: { day?: string; rivalryId?: string } | null };
+      } | null;
+      const last = saved?.daily?.last;
+      if (last?.day === daily.day && last.rivalryId === daily.rivalryId) {
+        set('cta', el.dataset['done'] ?? '');
+        el.querySelector<HTMLElement>('[data-daily-done]')?.removeAttribute('hidden');
+        el.classList.add('is-done');
+      }
+    } catch {
+      // Stockage local illisible ou interdit : le bandeau invite à trancher.
+    }
+    const tick = () => {
+      const time = formatDuration(daily.nextAt - Date.now());
+      set(
+        'next',
+        time ? formatText(el.dataset['next'] ?? '', { time }) : (el.dataset['nextSoon'] ?? ''),
+      );
+    };
+    tick();
+    window.setInterval(tick, 30_000);
+  }
+  if (banner) void fillDailyBanner(banner).catch(() => undefined);
+</script>
 
 <script>
   import { giphyClientFor, thumbnailOf, type CategoryGiphyPlans } from '../lib/giphy';
@@ -301,6 +381,96 @@ const categoryGifsVersion = (() => {
     max-width: 680px;
     font-size: 1.25rem;
     animation: rise-in 700ms var(--ease-out) 380ms backwards;
+  }
+
+  /* Débat du jour : un bandeau rose, en tête, au-dessus de « Tout mélangé ». */
+  .daily-banner {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 22px 24px;
+    background: var(--pink);
+    color: var(--ink);
+    box-shadow: 6px 6px 0 var(--fg);
+    text-decoration: none;
+    transition:
+      transform 260ms var(--ease-out),
+      box-shadow 260ms var(--ease-out);
+    animation: card-rise 700ms var(--ease-out) 420ms backwards;
+  }
+
+  .daily-banner:hover,
+  .daily-banner:focus-visible {
+    transform: translate(-4px, -4px);
+    box-shadow: 10px 10px 0 var(--fg);
+  }
+
+  .daily-banner:active {
+    transform: translate(3px, 3px);
+    box-shadow: 3px 3px 0 var(--fg);
+    transition-duration: 80ms;
+  }
+
+  .daily-banner-tag {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .daily-banner-tag > span:first-child,
+  .daily-banner-done {
+    padding: 4px 10px;
+    background: var(--ink);
+    color: var(--fg);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .daily-banner-done {
+    background: var(--green);
+    color: var(--ink);
+  }
+
+  .daily-banner-question {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4.5vw, 3rem);
+    line-height: 1.05;
+    text-transform: uppercase;
+    overflow-wrap: break-word;
+  }
+
+  .daily-banner-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 20px;
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+
+  .daily-banner-cta {
+    transition: transform 180ms ease;
+  }
+
+  .daily-banner:hover .daily-banner-cta,
+  .daily-banner:focus-visible .daily-banner-cta {
+    transform: translateX(6px);
+  }
+
+  .daily-banner-next {
+    font-weight: 400;
+  }
+
+  @media (max-width: 720px) {
+    .daily-banner {
+      padding: 16px;
+      box-shadow: 4px 4px 0 var(--fg);
+    }
   }
 
   /* « Tout mélangé » : une grande carte en tête, en largeur. */

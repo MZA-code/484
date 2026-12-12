@@ -4,7 +4,14 @@
  */
 import { z } from 'zod';
 import { applyTypographyDeep } from '../lib/typography';
-import { RivalriesFileSchema, UiTextsSchema, type RivalriesFile, type UiTexts } from './schema';
+import {
+  DailyFileSchema,
+  RivalriesFileSchema,
+  UiTextsSchema,
+  type DailyFile,
+  type RivalriesFile,
+  type UiTexts,
+} from './schema';
 
 /** Clés dont les valeurs ne sont pas du texte affiché : jamais retouchées. */
 const TECHNICAL_KEYS = new Set([
@@ -51,4 +58,18 @@ export function parseRivalries(raw: unknown): RivalriesFile {
     validate(RivalriesFileSchema, raw, 'content/rivalries.json'),
     TECHNICAL_KEYS,
   );
+}
+
+/** Valide `content/daily.json` : chaque date doit désigner une rivalité qui existe. */
+export function parseDaily(raw: unknown, rivalryIds: ReadonlySet<string>): DailyFile {
+  const daily = validate(DailyFileSchema, raw, 'content/daily.json');
+  const unknown = Object.entries(daily.days).filter(([, id]) => !rivalryIds.has(id));
+  if (unknown.length > 0) {
+    throw new Error(
+      `Contenu invalide dans content/daily.json : rivalité inconnue\n${unknown
+        .map(([day, id]) => `  ${day} : ${id}`)
+        .join('\n')}`,
+    );
+  }
+  return daily;
 }

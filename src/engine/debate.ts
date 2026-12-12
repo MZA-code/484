@@ -15,6 +15,7 @@
  *   jouées et meilleure série d'accords avec la majorité.
  */
 import { z } from 'zod';
+import { countDailyVote, DAY_PATTERN, EMPTY_STREAK, type DailyStreak } from './daily';
 import { pickQuip, quipCategory, type QuipBook, type ShareOutcome } from './quips';
 import { shuffle, type Rng } from './random';
 
@@ -103,6 +104,8 @@ export interface DebateState {
   /** Accords d'affilée avec la majorité : série en cours, et la meilleure. */
   streak: number;
   bestStreak: number;
+  /** Débat du jour : dernier vote et série de jours d'affilée (achievements « daily »). */
+  daily: DailyStreak;
   lastQuipKey: string | null;
 }
 
@@ -164,6 +167,7 @@ export function createDebate(ctx: DebateContext, category: string): DebateState 
     categories: [],
     streak: 0,
     bestStreak: 0,
+    daily: EMPTY_STREAK,
     lastQuipKey: null,
   };
 }
@@ -204,6 +208,39 @@ export function skip(state: DebateState, ctx: DebateContext): DebateState {
   const done = withDone(state.done, state.current);
   const next = drawNext(state.queue, pool, new Set(done), state.current, ctx.rng);
   return { ...state, queue: next.queue, current: next.id, done };
+}
+
+/**
+ * Vote au débat du jour (page à part du jeu). Il compte dans la série de jours, et, si la
+ * rivalité n'avait jamais été tranchée ni passée, comme un débat tranché du jeu : elle ne
+ * reviendra pas. `alreadyDecided` : le visiteur l'avait déjà tranchée (elle est dans son
+ * historique), le vote ne doit pas compter deux fois au total mondial du débat.
+ */
+export function voteDaily(
+  state: DebateState,
+  vote: { day: string; rivalryId: string; team: Choice },
+  catalog: DebateCatalog,
+): { state: DebateState; alreadyDecided: boolean } {
+  const daily = countDailyVote(state.daily, vote);
+  const { rivalryId, team } = vote;
+  const alreadyDecided = state.history.some((v) => v.rivalryId === rivalryId);
+  if (state.done.includes(rivalryId)) return { state: { ...state, daily }, alreadyDecided };
+  const played = categoryOfRivalry(catalog, rivalryId);
+  return {
+    state: {
+      ...state,
+      daily,
+      done: [...state.done, rivalryId],
+      queue: state.queue.filter((id) => id !== rivalryId),
+      count: state.count + 1,
+      categories:
+        played && !state.categories.includes(played)
+          ? [...state.categories, played]
+          : state.categories,
+      history: [{ rivalryId, team, percent: null }, ...state.history].slice(0, HISTORY_SIZE),
+    },
+    alreadyDecided,
+  };
 }
 
 /**
@@ -356,6 +393,20 @@ const StoredDebateSchema = z.object({
   categories: z.array(z.string()).default([]),
   streak: count.default(0),
   bestStreak: count.default(0),
+  // Absent des sauvegardes d'avant le débat du jour.
+  daily: z
+    .object({
+      last: z
+        .object({
+          day: z.string().regex(DAY_PATTERN),
+          rivalryId: z.string(),
+          team: z.enum(['a', 'b', 'none', 'both']),
+        })
+        .nullable(),
+      streak: count,
+      best: count,
+    })
+    .default(EMPTY_STREAK),
   lastQuipKey: z.string().nullable(),
 });
 
@@ -397,6 +448,7 @@ export function restoreDebate(raw: unknown, ctx: DebateContext): DebateState | n
     categories,
     streak: Math.min(stored.streak, measured),
     bestStreak: Math.min(Math.max(stored.bestStreak, stored.streak), measured),
+    daily: { ...stored.daily, best: Math.max(stored.daily.best, stored.daily.streak) },
   };
   if (stored.current !== null && pool.has(stored.current)) return restored;
   // Rivalité supprimée du JSON, ou catégorie terminée (de nouvelles rivalités ont pu arriver).

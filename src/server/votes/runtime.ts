@@ -4,6 +4,8 @@
  */
 import { getSecret } from 'astro:env/server';
 import { categories, rivalries, universes } from '../../data/content';
+import { dailyPick, dailySchedule } from '../../data/daily';
+import { firstDay } from '../../engine/daily';
 import { checkWriteRequest, pickClientIp, trustedHops } from './guard';
 import { createVoteService, type VoteService } from './service';
 import { openSqliteStore } from './store';
@@ -25,6 +27,7 @@ export function getVoteService(): VoteService | null {
     rivalries,
     categoryIds: categories.map((c) => c.id),
     universes,
+    daily: { pick: dailyPick, start: firstDay(dailySchedule) },
   });
   return service;
 }

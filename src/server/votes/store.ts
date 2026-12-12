@@ -7,6 +7,8 @@
  * - rate_limits(ip_hash, day, tokens, updated_ms, count) : empreintes d'IP, jamais d'IP en clair
  * - vote_seen : qui (empreinte du jour) a déjà voté pour une rivalité aujourd'hui ; un visiteur
  *   ne compte qu'une fois par jour. Effacée chaque jour.
+ * - daily_votes(day, rivalry_id, …) : les votes du débat du jour, une ligne par jour (heure de Paris)
+ * - daily_seen : qui (empreinte du jour) a déjà voté au débat du jour ; effacée au bout de 2 jours.
  * Les tables des signalements « Mauvais GIF ? » (migrations 3 et 4) ont été supprimées (migration 7).
  *
  * L'interface `VoteStore` isole le reste du code de SQLite (passage à MySQL possible).
@@ -14,6 +16,7 @@
 import { mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
+import { addDays } from '../../engine/daily';
 import type { RivalryCounts } from './ranking';
 import { takeToken, type Bucket } from './rate-limit';
 
@@ -27,6 +30,24 @@ export interface VoteInput {
   ipHash: string;
   day: string;
   nowMs: number;
+  /** false : ne pas compter le vote au total du débat (déjà tranché par ce visiteur). */
+  global?: boolean | undefined;
+  /** Vote au débat du jour : le jour (heure de Paris) et l'empreinte du visiteur pour ce jour. */
+  daily?: { day: string; ipHash: string } | undefined;
+}
+
+/** Votes du débat du jour. */
+export interface DailyCounts {
+  aVotes: number;
+  bVotes: number;
+  noneVotes: number;
+  bothVotes: number;
+  totalVotes: number;
+}
+
+export interface DailyRow extends DailyCounts {
+  day: string;
+  rivalryId: string;
 }
 
 /** Votes de la rivalité, vus depuis le choix du visiteur, et le détail des quatre choix. */
@@ -39,16 +60,25 @@ export interface PairResult {
   bothVotes: number;
 }
 
-export type VoteOutcome =
+/** Résultat d'un vote au débat du jour : compté, ou déjà voté aujourd'hui. */
+export interface DailyOutcome {
+  counted: boolean;
+  counts: DailyCounts;
+}
+
+export type VoteOutcome = (
   | { status: 'counted'; pair: PairResult }
   /** Ce visiteur a déjà voté pour cette rivalité aujourd'hui : rien n'est ajouté. */
   | { status: 'duplicate'; pair: PairResult }
-  | { status: 'rate-limited'; reason: 'burst' | 'daily'; pair: PairResult };
+  | { status: 'rate-limited'; reason: 'burst' | 'daily'; pair: PairResult }
+) & { daily?: DailyOutcome };
 
 export interface VoteStore {
   recordVote(input: VoteInput): VoteOutcome;
   /** Votes par rivalité, filtrés sur un préfixe d'identifiant (« bouffe- ») ou tous. */
   rivalryCounts(idPrefix: string | null): RivalryCounts[];
+  /** Votes du débat du jour d'une date, ou null si personne n'a voté. */
+  dailyCounts(day: string): DailyRow | null;
   close(): void;
 }
 
@@ -126,6 +156,20 @@ const MIGRATIONS = [
   `DROP TABLE IF EXISTS gif_reports;
    DROP TABLE IF EXISTS report_limits;
    DROP TABLE IF EXISTS gif_report_seen;`,
+  // 8. Débat du jour : ses votes à part, une ligne par jour, et un vote par visiteur et par jour.
+  `CREATE TABLE daily_votes (
+     day TEXT PRIMARY KEY,
+     rivalry_id TEXT NOT NULL,
+     a_votes INTEGER NOT NULL DEFAULT 0,
+     b_votes INTEGER NOT NULL DEFAULT 0,
+     none_votes INTEGER NOT NULL DEFAULT 0,
+     both_votes INTEGER NOT NULL DEFAULT 0
+   ) STRICT;
+   CREATE TABLE daily_seen (
+     day TEXT NOT NULL,
+     ip_hash TEXT NOT NULL,
+     PRIMARY KEY (day, ip_hash)
+   ) STRICT;`,
 ];
 
 /** Échappe `%` et `_` pour un LIKE sur préfixe. */
@@ -185,6 +229,20 @@ export function openSqliteStore(file: string): VoteStore {
               both_votes AS bothVotes
        FROM rivalry_votes`,
     ),
+    seeDaily: db.prepare('INSERT OR IGNORE INTO daily_seen (day, ip_hash) VALUES (?, ?)'),
+    purgeDailySeen: db.prepare('DELETE FROM daily_seen WHERE day < ?'),
+    dailyRow: db.prepare(
+      `INSERT INTO daily_votes (day, rivalry_id) VALUES (?, ?) ON CONFLICT(day) DO NOTHING`,
+    ),
+    dailyA: db.prepare('UPDATE daily_votes SET a_votes = a_votes + 1 WHERE day = ?'),
+    dailyB: db.prepare('UPDATE daily_votes SET b_votes = b_votes + 1 WHERE day = ?'),
+    dailyNone: db.prepare('UPDATE daily_votes SET none_votes = none_votes + 1 WHERE day = ?'),
+    dailyBoth: db.prepare('UPDATE daily_votes SET both_votes = both_votes + 1 WHERE day = ?'),
+    dailyOne: db.prepare(
+      `SELECT day, rivalry_id AS rivalryId, a_votes AS aVotes, b_votes AS bVotes,
+              none_votes AS noneVotes, both_votes AS bothVotes
+       FROM daily_votes WHERE day = ?`,
+    ),
     prefix: db.prepare(
       `SELECT rivalry_id AS id, a_votes AS aVotes, b_votes AS bVotes, none_votes AS noneVotes,
               both_votes AS bothVotes
@@ -193,6 +251,28 @@ export function openSqliteStore(file: string): VoteStore {
   };
 
   let lastPurgeDay = '';
+  let lastDailyPurgeDay = '';
+
+  function dailyRow(day: string): DailyRow | null {
+    const row = q.dailyOne.get(day) as Omit<DailyRow, 'totalVotes'> | undefined;
+    if (!row) return null;
+    return { ...row, totalVotes: row.aVotes + row.bVotes + row.noneVotes + row.bothVotes };
+  }
+
+  const emptyDaily: DailyCounts = {
+    aVotes: 0,
+    bVotes: 0,
+    noneVotes: 0,
+    bothVotes: 0,
+    totalVotes: 0,
+  };
+  const counts = ({ aVotes, bVotes, noneVotes, bothVotes, totalVotes }: DailyCounts) => ({
+    aVotes,
+    bVotes,
+    noneVotes,
+    bothVotes,
+    totalVotes,
+  });
 
   function pairResult(rivalryId: string, choice: Choice): PairResult {
     const row = q.one.get(rivalryId) as
@@ -212,9 +292,10 @@ export function openSqliteStore(file: string): VoteStore {
   }
 
   const voteFor = { a: q.voteA, b: q.voteB, none: q.voteNone, both: q.voteBoth };
+  const dailyFor = { a: q.dailyA, b: q.dailyB, none: q.dailyNone, both: q.dailyBoth };
 
   return {
-    recordVote({ rivalryId, team, ipHash, day, nowMs }) {
+    recordVote({ rivalryId, team, ipHash, day, nowMs, global = true, daily }) {
       db.exec('BEGIN IMMEDIATE');
       try {
         // Ménage des empreintes des jours précédents (une fois par jour suffit).
@@ -226,12 +307,32 @@ export function openSqliteStore(file: string): VoteStore {
         const taken = takeToken(q.getBucket.get(ipHash) as Bucket | undefined, nowMs);
         q.putBucket.run(ipHash, day, taken.next.tokens, taken.next.updatedMs, taken.next.count);
         // Premier vote du jour de ce visiteur pour cette rivalité ? Sinon, on ne compte rien.
-        const first = taken.allowed && Number(q.seeVote.run(rivalryId, ipHash, day).changes) > 0;
+        // Un vote du débat du jour sur un débat déjà tranché ne compte pas une 2e fois au total.
+        const first =
+          taken.allowed && global && Number(q.seeVote.run(rivalryId, ipHash, day).changes) > 0;
         if (first) voteFor[team].run(rivalryId);
         const pair = pairResult(rivalryId, team);
+        let dailyOutcome: DailyOutcome | undefined;
+        if (daily) {
+          if (lastDailyPurgeDay !== daily.day) {
+            q.purgeDailySeen.run(addDays(daily.day, -1));
+            lastDailyPurgeDay = daily.day;
+          }
+          const firstDaily =
+            taken.allowed && Number(q.seeDaily.run(daily.day, daily.ipHash).changes) > 0;
+          if (firstDaily) {
+            q.dailyRow.run(daily.day, rivalryId);
+            dailyFor[team].run(daily.day);
+          }
+          const row = dailyRow(daily.day);
+          dailyOutcome = { counted: firstDaily, counts: row ? counts(row) : emptyDaily };
+        }
         db.exec('COMMIT');
-        if (!taken.allowed) return { status: 'rate-limited', reason: taken.reason, pair };
-        return first ? { status: 'counted', pair } : { status: 'duplicate', pair };
+        const extra = dailyOutcome ? { daily: dailyOutcome } : {};
+        if (!taken.allowed) return { status: 'rate-limited', reason: taken.reason, pair, ...extra };
+        return first || (!global && dailyOutcome?.counted)
+          ? { status: 'counted', pair, ...extra }
+          : { status: 'duplicate', pair, ...extra };
       } catch (error) {
         db.exec('ROLLBACK');
         throw error;
@@ -241,6 +342,10 @@ export function openSqliteStore(file: string): VoteStore {
     rivalryCounts(idPrefix) {
       const rows = idPrefix ? q.prefix.all(likePrefix(idPrefix)) : q.all.all();
       return rows as unknown as RivalryCounts[];
+    },
+
+    dailyCounts(day) {
+      return dailyRow(day);
     },
 
     close() {

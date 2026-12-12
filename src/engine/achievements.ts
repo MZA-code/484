@@ -13,6 +13,7 @@ export const ACHIEVEMENT_KINDS = [
   'categories',
   'universes',
   'streak',
+  'daily',
 ] as const;
 export type AchievementKind = (typeof ACHIEVEMENT_KINDS)[number];
 
@@ -36,6 +37,8 @@ export function achievementValue(
       return state.rebels;
     case 'streak':
       return state.bestStreak;
+    case 'daily':
+      return state.daily.best;
     case 'categories':
       return state.categories.length;
     case 'universes':
