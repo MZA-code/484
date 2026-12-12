@@ -14769,7 +14769,8 @@ var rivalries_default = {
 				"line": "Une bulle de bande dessinée, visible par tous.",
 				"quip": "Team pensées affichées : une bulle « j’ai faim » au-dessus de ta tête, en permanence.",
 				"giphyIds": [],
-				"giphyQuery": "thought bubble"
+				"giphyQuery": "thought bubble",
+				"gifUrls": ["https://media.tenor.com/Eq5cFO96hBMAAAAC/getitaga-video.gif"]
 			},
 			"b": {
 				"name": "Ton historique public",
@@ -14777,7 +14778,8 @@ var rivalries_default = {
 				"line": "Toutes tes recherches, lisibles par tous.",
 				"quip": "Team historique public : « comment savoir si un pigeon m’aime ». Tout le monde l’a vu.",
 				"giphyIds": [],
-				"giphyQuery": "browser history panic"
+				"giphyQuery": "browser history panic",
+				"gifUrls": ["https://media.tenor.com/HR3YZjYlr_UAAAAC/nervous-sweating-sweating-bullets.gif"]
 			},
 			"bothQuip": "Les deux ? Tes pensées et tes recherches. Plus aucun secret. Respect, ou folie.",
 			"noneQuip": "Ni l’un ni l’autre. Ton jardin secret reste secret. Avec un cadenas."
@@ -14975,7 +14977,7 @@ var rivalries_default = {
 				"origin": "La rue",
 				"line": "Il ne te lâche jamais, et il roucoule.",
 				"quip": "Team pigeon : il roucoule pendant tes appels. Tes collègues pensent que tu vis dans un parc.",
-				"giphyIds": [],
+				"giphyIds": ["VYeQlkrhAr35kuyMaC"],
 				"giphyQuery": "pigeon following"
 			},
 			"b": {
@@ -14983,7 +14985,7 @@ var rivalries_default = {
 				"origin": "La rue aussi",
 				"line": "Il imite tout ce que tu fais, en silence.",
 				"quip": "Team mime : il imite tout, en silence. Quand tu trébuches, il trébuche aussi. C’est touchant.",
-				"giphyIds": [],
+				"giphyIds": ["12xHWM4cdqJKrC"],
 				"giphyQuery": "mime"
 			},
 			"bothQuip": "Les deux. Un mime qui imite le pigeon qui te suit. Ta vie est un spectacle de rue.",
@@ -14998,7 +15000,7 @@ var rivalries_default = {
 				"origin": "Ta bouche",
 				"line": "Tout ce que tu dis rime. Même tes excuses.",
 				"quip": "Team rimes : « Pardon pour le retard, j’ai raté le car, mais j’ai pris un Malabar. »",
-				"giphyIds": [],
+				"giphyIds": ["BXdiVyfljpd16"],
 				"giphyQuery": "poetry"
 			},
 			"b": {
@@ -15006,7 +15008,7 @@ var rivalries_default = {
 				"origin": "Ta bouche aussi",
 				"line": "Tout ce que tu dis est une question. Pourquoi ?",
 				"quip": "Team questions : « Bonjour ? Une baguette ? Bien cuite ? » La boulangère s’inquiète.",
-				"giphyIds": [],
+				"giphyIds": ["lkdH8FmImcGoylv3t3"],
 				"giphyQuery": "confused question"
 			},
 			"bothQuip": "Les deux. « Tu viens ce soir, ou tu restes dans le noir ? » Personne ne répond.",
@@ -15021,7 +15023,7 @@ var rivalries_default = {
 				"origin": "Ton vocabulaire",
 				"line": "Tu schtroumpfes tous les mots importants.",
 				"quip": "Team schtroumpf : « Tu me schtroumpfes le schtroumpf ? » Personne ne sait si c’est le sel ou le sucre.",
-				"giphyIds": [],
+				"giphyIds": ["4Jtm3ndBxvHpe"],
 				"giphyQuery": "Smurfs"
 			},
 			"b": {
@@ -15029,7 +15031,7 @@ var rivalries_default = {
 				"origin": "Ta grammaire",
 				"line": "À l’envers, tes phrases tu construis.",
 				"quip": "Team Yoda : « Faim j’ai. Une pizza, commander tu dois. » Ton livreur a compris.",
-				"giphyIds": [],
+				"giphyIds": ["3o7qDK5J5Uerg3atJ6"],
 				"giphyQuery": "Yoda"
 			},
 			"bothQuip": "Les deux. « Schtroumpfer le pain, tu dois. » Personne ne comprend, mais avec beaucoup de respect.",
@@ -15044,7 +15046,7 @@ var rivalries_default = {
 				"origin": "Ta gorge",
 				"line": "Une respiration lourde à chaque phrase.",
 				"quip": "Team Dark Vador : tu commandes un café, et toute la file d’attente recule d’un pas.",
-				"giphyIds": [],
+				"giphyIds": ["l0MYBEw55rmgJY1cA"],
 				"giphyQuery": "Darth Vader breathing"
 			},
 			"b": {
@@ -15052,7 +15054,7 @@ var rivalries_default = {
 				"origin": "Ta gorge aussi",
 				"line": "Personne ne comprend, mais tout le monde rit.",
 				"quip": "Team Donald : tu fais ta demande en mariage. On ne comprend rien. On dit oui quand même.",
-				"giphyIds": [],
+				"giphyIds": ["HH6OMUTtGFxs8w91hd"],
 				"giphyQuery": "Donald Duck talking"
 			},
 			"bothQuip": "Les deux. Une respiration lourde, puis des cris de canard. Tes appels sont des films d’horreur.",
@@ -15067,7 +15069,7 @@ var rivalries_default = {
 				"origin": "Ta vie",
 				"line": "Tout le monde chante, tout le temps.",
 				"quip": "Team comédie musicale : tu chantes ta déclaration d’impôts. Avec chorégraphie.",
-				"giphyIds": [],
+				"giphyIds": ["zUwJNkxQNRioURARyr"],
 				"giphyQuery": "musical"
 			},
 			"b": {
@@ -15075,7 +15077,7 @@ var rivalries_default = {
 				"origin": "Ta vie",
 				"line": "Tout le monde crie, tout le temps.",
 				"quip": "Team film d’horreur : un bruit à la cave. Et évidemment, tu descends voir.",
-				"giphyIds": [],
+				"giphyIds": ["wzgjH2QsAanC0"],
 				"giphyQuery": "horror movie scream"
 			},
 			"bothQuip": "Les deux. Tout le monde chante en s’enfuyant. C’est un genre à part entière.",
@@ -15090,7 +15092,7 @@ var rivalries_default = {
 				"origin": "Ton compte en banque",
 				"line": "Tout dépenser avant demain, sinon tout disparaît.",
 				"quip": "Team million en 24 h : tu as acheté une île à 23 h 58. Sans la visiter.",
-				"giphyIds": [],
+				"giphyIds": ["oCnqvqgc1H1Ac"],
 				"giphyQuery": "spending money fast"
 			},
 			"b": {
@@ -15098,7 +15100,7 @@ var rivalries_default = {
 				"origin": "Ton compte en banque",
 				"line": "À vie, sans rien faire.",
 				"quip": "Team 1 000 € par mois : à vie, sans rien faire. Ta lettre de démission est déjà écrite dans ta tête.",
-				"giphyIds": [],
+				"giphyIds": ["xTiTnqUxyWbsAXq7Ju"],
 				"giphyQuery": "monthly paycheck"
 			},
 			"bothQuip": "Les deux. Le million pour l’île, les 1 000 € pour l’entretien de l’île.",
@@ -15113,7 +15115,7 @@ var rivalries_default = {
 				"origin": "La rue",
 				"line": "Il a ta tête, mais pas ta vie.",
 				"quip": "Team sosie : vous échangez vos vies pour une semaine. Il refuse de te rendre la tienne.",
-				"giphyIds": [],
+				"giphyIds": ["V8C308vH3pfCnQSAhN"],
 				"giphyQuery": "doppelganger"
 			},
 			"b": {
@@ -15121,7 +15123,7 @@ var rivalries_default = {
 				"origin": "La rue aussi",
 				"line": "Il a ta tête, avec des rides et des conseils.",
 				"quip": "Team toi du futur : tu lui demandes les numéros du loto. Il te dit d’aller chez le dentiste.",
-				"giphyIds": [],
+				"giphyIds": ["sIqmZ5pyKTtQV9byQ5"],
 				"giphyQuery": "old self"
 			},
 			"bothQuip": "Les deux. Ton sosie, toi du futur et toi : une soirée raclette très bizarre.",
@@ -15136,7 +15138,7 @@ var rivalries_default = {
 				"origin": "Ton passé",
 				"line": "Une seule. Choisis bien.",
 				"quip": "Team annuler une erreur : tu hésites depuis dix ans sur celle à choisir. Tu n’as pas fini.",
-				"giphyIds": [],
+				"giphyIds": ["iOC1IqaqRNmy5GdS3V"],
 				"giphyQuery": "undo mistake"
 			},
 			"b": {
@@ -15144,7 +15146,7 @@ var rivalries_default = {
 				"origin": "Ton futur",
 				"line": "Une seule question, une seule réponse.",
 				"quip": "Team une réponse : tu as demandé « qui a mangé mon yaourt ? ». Ça valait le coup.",
-				"giphyIds": [],
+				"giphyIds": ["l2JJu8U8SoHhQEnoQ"],
 				"giphyQuery": "crystal ball"
 			},
 			"bothQuip": "Les deux. Tu connais la réponse, alors tu annules l’erreur. Le casse parfait.",
@@ -15159,7 +15161,7 @@ var rivalries_default = {
 				"origin": "Tes doigts",
 				"line": "Comme après une barbe à papa. Pour toujours.",
 				"quip": "Team mains qui collent : tu as touché une feuille de papier en 2019. Tu l’as encore.",
-				"giphyIds": [],
+				"giphyIds": ["dvOjCftweY0XejNHBO"],
 				"giphyQuery": "sticky hands"
 			},
 			"b": {
@@ -15167,7 +15169,7 @@ var rivalries_default = {
 				"origin": "Ta bouche",
 				"line": "Tu ne le trouves jamais. Pour toujours.",
 				"quip": "Team cheveu sur la langue : tu passes ta vie à faire « pfff ». Les gens croient que tu soupires.",
-				"giphyIds": [],
+				"giphyIds": ["1vc1eo5oZ5mQE"],
 				"giphyQuery": "hair on tongue"
 			},
 			"bothQuip": "Les deux. Tu essaies d’enlever le cheveu avec tes doigts collants. Ça ne finit jamais.",
@@ -15182,7 +15184,7 @@ var rivalries_default = {
 				"origin": "Le cinéma",
 				"line": "Que des épopées, pas de format court.",
 				"quip": "Team films de 3 heures : chaque soirée ciné finit à 2 h du matin. Avec entracte.",
-				"giphyIds": [],
+				"giphyIds": ["8gvXTgiLBNxH9eeEUn"],
 				"giphyQuery": "long movie"
 			},
 			"b": {
@@ -15190,7 +15192,7 @@ var rivalries_default = {
 				"origin": "Ton téléphone",
 				"line": "Que des vidéos courtes, pas de film.",
 				"quip": "Team 30 secondes : Titanic en version courte : un bateau, un iceberg, une porte.",
-				"giphyIds": [],
+				"giphyIds": ["OxkapuzkedyYynvjOu"],
 				"giphyQuery": "short videos scrolling"
 			},
 			"bothQuip": "Les deux. Trois heures de film, puis trente secondes pour le résumer. Efficace.",
@@ -15205,7 +15207,7 @@ var rivalries_default = {
 				"origin": "Ton salon",
 				"line": "Un dragon de la taille d’un chat. Il crache sur le canapé.",
 				"quip": "Team mini dragon : il a brûlé le canapé, les rideaux et ta tartine. Mais il est mignon.",
-				"giphyIds": [],
+				"giphyIds": ["xT1XGUXp6vpsgwnGve"],
 				"giphyQuery": "tiny dragon"
 			},
 			"b": {
@@ -15213,7 +15215,7 @@ var rivalries_default = {
 				"origin": "Ton jardin",
 				"line": "Un chat de la taille d’un dragon. Il ronronne comme un tremblement de terre.",
 				"quip": "Team chat géant : il fait tomber les voitures de la table. Pour voir.",
-				"giphyIds": [],
+				"giphyIds": ["3MU0Rm0hlW4aA"],
 				"giphyQuery": "giant cat"
 			},
 			"bothQuip": "Les deux. Ils se battent pour le rebord de la fenêtre. Il n’y a plus de fenêtre.",
@@ -15251,7 +15253,7 @@ var rivalries_default = {
 				"origin": "Le musée",
 				"line": "La Joconde, rien que pour toi.",
 				"quip": "Team Louvre : la Joconde te sourit, rien qu’à toi. Ou elle se moque. On ne sait jamais.",
-				"giphyIds": [],
+				"giphyIds": ["9ILblxPirxYXu"],
 				"giphyQuery": "Louvre night"
 			},
 			"b": {
@@ -15299,7 +15301,8 @@ var rivalries_default = {
 				"line": "Fort, et au pire moment.",
 				"quip": "Team éternuer en public : pendant la minute de silence. Évidemment.",
 				"giphyIds": [],
-				"giphyQuery": "loud sneeze"
+				"giphyQuery": "loud sneeze",
+				"gifUrls": ["https://media.tenor.com/Aipu3dkcUcUAAAAC/mr-bean-funny.gif"]
 			},
 			"b": {
 				"name": "Le hoquet en réunion",
@@ -15307,7 +15310,8 @@ var rivalries_default = {
 				"line": "Discret au début. Puis plus du tout.",
 				"quip": "Team hoquet en réunion : tu présentes le budget. « Hic. » Toute l’équipe se retient de rire.",
 				"giphyIds": [],
-				"giphyQuery": "hiccups"
+				"giphyQuery": "hiccups",
+				"gifUrls": ["https://media.tenor.com/VJJXXec4VhEAAAAC/bugs-bunny-hiccup.gif"]
 			},
 			"bothQuip": "Les deux. Un éternuement qui déclenche le hoquet. Tu es une attraction.",
 			"noneQuip": "Ni l’un ni l’autre. Tu contrôles parfaitement ton corps. C’est un peu inquiétant."
@@ -15329,7 +15333,7 @@ var rivalries_default = {
 				"origin": "Tes éclats de rire aussi",
 				"line": "Des grognements, à chaque blague.",
 				"quip": "Team cochon : tu ris, tu grognes, et tout le monde rit de ton rire. L’effet boule de neige.",
-				"giphyIds": [],
+				"giphyIds": ["Rgss7R0Ey0rAY"],
 				"giphyQuery": "pig snort laugh"
 			},
 			"bothQuip": "Les deux. Un rire qui commence en dauphin et finit en cochon. Ton public adore.",
@@ -15352,7 +15356,7 @@ var rivalries_default = {
 				"origin": "Ton fauteuil",
 				"line": "Plus jamais debout. Tu te déplaces en chaise de bureau.",
 				"quip": "Team assis : tu fais tes courses en chaise de bureau. Les rayons en pente, c’est la fête.",
-				"giphyIds": [],
+				"giphyIds": ["xUOxeTAujTwLZMj2Tu"],
 				"giphyQuery": "office chair rolling"
 			},
 			"bothQuip": "Les deux. Debout le matin, assis l’après-midi. Ton dos a démissionné.",
@@ -15375,7 +15379,7 @@ var rivalries_default = {
 				"origin": "Le bocal",
 				"line": "Des tours de bocal, et zéro souvenir.",
 				"quip": "Team poisson rouge : un tour de bocal. Oh, un château ! Un tour de bocal. Oh, un château !",
-				"giphyIds": [],
+				"giphyIds": ["3o6ZtdZI1MbbyXz8lO"],
 				"giphyQuery": "goldfish"
 			},
 			"bothQuip": "Les deux. La sieste du chat, la mémoire du poisson. Le bonheur parfait.",
@@ -15398,7 +15402,7 @@ var rivalries_default = {
 				"origin": "Le futur",
 				"line": "Avec tout ce que tu sais aujourd’hui aussi.",
 				"quip": "Team 80 ans : tu passes devant tout le monde à la boulangerie. C’est ton droit.",
-				"giphyIds": [],
+				"giphyIds": ["50rJushu3URtS"],
 				"giphyQuery": "old person"
 			},
 			"bothQuip": "Les deux. 10 ans le matin, 80 ans le soir. Tu fais déjà la sieste à 20 h, de toute façon.",
@@ -15413,7 +15417,7 @@ var rivalries_default = {
 				"origin": "Ta bouche",
 				"line": "Tu acceptes tout. Absolument tout.",
 				"quip": "Team jamais « non » : ce week-end, tu gardes trois chats, deux enfants et un cactus.",
-				"giphyIds": [],
+				"giphyIds": ["fkD36jhiqzJ9m"],
 				"giphyQuery": "yes man"
 			},
 			"b": {
@@ -15421,7 +15425,7 @@ var rivalries_default = {
 				"origin": "Ta bouche aussi",
 				"line": "Tu refuses tout. Même les desserts.",
 				"quip": "Team jamais « oui » : on te propose un gâteau. Tu refuses. Tu pleures intérieurement.",
-				"giphyIds": [],
+				"giphyIds": ["wYyTHMm50f4Dm"],
 				"giphyQuery": "no no no"
 			},
 			"bothQuip": "Les deux. « Oui… non… oui… non. » Tu es un essuie-glace.",
@@ -15436,7 +15440,7 @@ var rivalries_default = {
 				"origin": "Le placard",
 				"line": "Une boîte qui ne se vide jamais.",
 				"quip": "Team céréales infinies : la boîte ne se vide jamais. La bouteille de lait, si. Combat perdu.",
-				"giphyIds": [],
+				"giphyIds": ["ssTiPstEcfXDq"],
 				"giphyQuery": "cereal bowl"
 			},
 			"b": {
@@ -15444,7 +15448,7 @@ var rivalries_default = {
 				"origin": "Le placard aussi",
 				"line": "Une tablette qui se reconstitue toute seule.",
 				"quip": "Team chocolat qui repousse : 40 tablettes cette semaine. Elles reviennent. Ton pantalon, lui, ne ferme plus.",
-				"giphyIds": [],
+				"giphyIds": ["EioSLTY6EvHFkMnymp"],
 				"giphyQuery": "chocolate bar"
 			},
 			"bothQuip": "Les deux. Des céréales au chocolat, à l’infini. Ton dentiste part à la retraite grâce à toi.",
@@ -15458,7 +15462,7 @@ var rivalries_default = {
 				"origin": "Les divulgâcheurs",
 				"line": "Chaque film, chaque livre : tu sais déjà comment ça finit.",
 				"quip": "Team connaître la fin : à chaque séance, tu dois te retenir de crier le nom de l’assassin.",
-				"giphyIds": [],
+				"giphyIds": ["l3vRnHL0u5jDQ2LUA"],
 				"giphyQuery": "spoiler alert"
 			},
 			"b": {
@@ -15466,7 +15470,7 @@ var rivalries_default = {
 				"origin": "Les coupures de courant",
 				"line": "Chaque film s’arrête cinq minutes avant la fin.",
 				"quip": "Team jamais la fin : 300 films vus. Toujours aucune idée de qui est l’assassin.",
-				"giphyIds": [],
+				"giphyIds": ["WIpjvF3kRwGWTS0iVz"],
 				"giphyQuery": "tv turns off"
 			},
 			"bothQuip": "Les deux. Tu connais la fin, mais tu ne la vois jamais. Impossible de vérifier.",
@@ -15480,7 +15484,7 @@ var rivalries_default = {
 				"origin": "La ville aux heures de pointe",
 				"line": "Chaque feu, sans exception. Pour toujours.",
 				"quip": "Team feux rouges : tu connais par cœur l’affiche de chaque abribus de ta ville.",
-				"giphyIds": [],
+				"giphyIds": ["3oKHWlYZvWz4mSWuSA"],
 				"giphyQuery": "red light"
 			},
 			"b": {
@@ -15488,7 +15492,7 @@ var rivalries_default = {
 				"origin": "Le supermarché",
 				"line": "Tu changes de file ? Elle ralentit aussi.",
 				"quip": "Team file lente : rouleau de caisse à changer, client qui paie en pièces. Tous les jours.",
-				"giphyIds": [],
+				"giphyIds": ["TlK63ESygrxDgkaK9ry"],
 				"giphyQuery": "waiting in line"
 			},
 			"bothQuip": "Les deux. Tu arrives en retard au supermarché, et la caisse te fait payer le reste.",
@@ -15503,14 +15507,15 @@ var rivalries_default = {
 				"line": "Toujours la même. Pour toujours.",
 				"quip": "Team chanson dans la tête : le même refrain depuis 2011. Tes collègues l’ont aussi, maintenant.",
 				"giphyIds": [],
-				"giphyQuery": "song stuck in head"
+				"giphyQuery": "song stuck in head",
+				"gifUrls": ["https://media.tenor.com/wVE7Cc6skjwAAAAC/love-this.gif"]
 			},
 			"b": {
 				"name": "Un mot sur le bout de la langue",
 				"origin": "Les dîners entre amis",
 				"line": "Tu sais ce que tu veux dire. Presque.",
 				"quip": "Team bout de la langue : « tu sais, le truc, là, avec le machin… » Tout le monde attend. Toujours.",
-				"giphyIds": [],
+				"giphyIds": ["3ogwFN2JZWFbWVoNXy"],
 				"giphyQuery": "tip of the tongue"
 			},
 			"bothQuip": "Les deux. Tu fredonnes la chanson, et impossible d’en retrouver le titre. La torture parfaite.",
@@ -15524,7 +15529,7 @@ var rivalries_default = {
 				"origin": "Les vidéos en ligne",
 				"line": "Cinq secondes de publicité avant de parler. Impossible à passer.",
 				"quip": "Team pub : « Avant de te dire bonjour, découvre notre nouvelle lessive. » Tes amis attendent poliment.",
-				"giphyIds": [],
+				"giphyIds": ["1zKRbqUmytgKKjTqtY"],
 				"giphyQuery": "advertisement"
 			},
 			"b": {
@@ -15532,7 +15537,7 @@ var rivalries_default = {
 				"origin": "Les sites Internet",
 				"line": "Pour entrer, sélectionne tous les feux tricolores.",
 				"quip": "Team captcha : tu as échoué trois fois devant ta propre porte. Ce feu tricolore était flou.",
-				"giphyIds": [],
+				"giphyIds": ["wpwi83rYEYPOH7aYhD"],
 				"giphyQuery": "captcha"
 			},
 			"bothQuip": "Les deux. Une pub, un captcha, puis bonjour. Ta vie est devenue un site Internet.",
@@ -15546,7 +15551,7 @@ var rivalries_default = {
 				"origin": "Les réseaux sociaux",
 				"line": "Chaque photo, chaque publication. En majuscules.",
 				"quip": "Team mamie : « QUELLE BELLE PHOTO BISOUS MAMIE », sous chacune de tes publications. Même les tristes.",
-				"giphyIds": [],
+				"giphyIds": ["FEf4e9dnw8DYY"],
 				"giphyQuery": "grandma phone"
 			},
 			"b": {
@@ -15554,7 +15559,7 @@ var rivalries_default = {
 				"origin": "Le bureau",
 				"line": "Chaque story, chaque photo de soirée.",
 				"quip": "Team patron : une photo de plage postée un jour d’arrêt maladie. Une seule fois.",
-				"giphyIds": [],
+				"giphyIds": ["gJoAHwscQfQtbt7gHQ"],
 				"giphyQuery": "boss watching"
 			},
 			"bothQuip": "Les deux. Mamie commente, et ton patron répond à mamie. Un nouveau réseau social est né.",
@@ -15569,14 +15574,15 @@ var rivalries_default = {
 				"line": "Les pieds dans le vide, toutes les nuits.",
 				"quip": "Team lit trop court : tu dors en crevette. Ton kiné te remercie pour ses vacances.",
 				"giphyIds": [],
-				"giphyQuery": "bed too small"
+				"giphyQuery": "bed too small",
+				"gifUrls": ["https://media.tenor.com/9cliIilO_pIAAAAC/bed-sleep.gif"]
 			},
 			"b": {
 				"name": "Un oreiller trop plat",
 				"origin": "Les chambres d’amis",
 				"line": "Une crêpe en coton, pour toujours.",
 				"quip": "Team oreiller plat : tu le plies en deux, puis en quatre. Il reste plat.",
-				"giphyIds": [],
+				"giphyIds": ["a3lZcbkBdySqY"],
 				"giphyQuery": "flat pillow"
 			},
 			"bothQuip": "Les deux. Un lit trop court et un oreiller plat. La chambre d’amis de tante Josette.",
@@ -15590,7 +15596,7 @@ var rivalries_default = {
 				"origin": "Les repas de famille",
 				"line": "Le dernier mot, toujours.",
 				"quip": "Team toutes les disputes : tu as gagné. Encore. Et plus personne ne veut dîner avec toi.",
-				"giphyIds": [],
+				"giphyIds": ["K6uOtEgdO9qRusAeil"],
 				"giphyQuery": "winning argument"
 			},
 			"b": {
@@ -15598,7 +15604,7 @@ var rivalries_default = {
 				"origin": "Les monastères",
 				"line": "La paix, le calme, et des repas sans débat.",
 				"quip": "Team plus de dispute : tu dis « tu as raison » cinquante fois par jour. Ça repose.",
-				"giphyIds": [],
+				"giphyIds": ["NsKhfd7D9EviTFIfYP"],
 				"giphyQuery": "zen calm"
 			},
 			"bothQuip": "Les deux. Tu ne te disputes jamais, mais si ça arrive, tu gagnes. Redoutable.",
@@ -15612,7 +15618,7 @@ var rivalries_default = {
 				"origin": "Le fond de la chaussure",
 				"line": "Elles finissent toujours sous le talon.",
 				"quip": "Team chaussettes qui glissent : tu passes ta vie à les remonter discrètement. Pas si discrètement.",
-				"giphyIds": [],
+				"giphyIds": ["xfZOShRy1eushwpTC5"],
 				"giphyQuery": "socks"
 			},
 			"b": {
@@ -15620,7 +15626,7 @@ var rivalries_default = {
 				"origin": "Le cadeau de Noël",
 				"line": "Chaud, joli, et une torture pour le cou.",
 				"quip": "Team pull qui gratte : tu te tortilles en réunion. On pense que tu caches quelque chose.",
-				"giphyIds": [],
+				"giphyIds": ["iUxv5N4SvmrYc"],
 				"giphyQuery": "itchy sweater"
 			},
 			"bothQuip": "Les deux. Chaussettes qui glissent et pull qui gratte : la danse de l’inconfort, toute la journée.",
@@ -16371,7 +16377,7 @@ var rivalries_default = {
 				"origin": "Le repas de famille",
 				"line": "Avoir toujours raison, et que tout le monde le reconnaisse.",
 				"quip": "Team débats : au repas de famille, tu as raison, et tout le monde le reconnaît. Un miracle.",
-				"giphyIds": [],
+				"giphyIds": ["fYH7Su2UuXGssec9jS"],
 				"giphyQuery": "winning argument"
 			},
 			"bothQuip": "Les deux. Tu gagnes au loto, et tu convaincs tout le monde de te laisser tout garder.",
@@ -16593,7 +16599,7 @@ var rivalries_default = {
 				"origin": "La cuisine",
 				"line": "Plus besoin d’appeler à l’aide.",
 				"quip": "Team bocaux : cornichons, confiture, sauce tomate. Toute la famille t’appelle.",
-				"giphyIds": [],
+				"giphyIds": ["26KWmul8j4jjwK7JSU"],
 				"giphyQuery": "opening jar"
 			},
 			"bothQuip": "Les deux. Aucune porte ni aucun bocal ne te résiste. Le frigo des autres non plus.",
@@ -16616,7 +16622,7 @@ var rivalries_default = {
 				"origin": "Tes joues",
 				"line": "Même quand on te fait un compliment.",
 				"quip": "Team jamais rougir : on te fait un compliment. Pas un cil ne bouge. Mystérieux.",
-				"giphyIds": [],
+				"giphyIds": ["ZVhW2114WeSWhBB43T"],
 				"giphyQuery": "poker face"
 			},
 			"bothQuip": "Les deux. Le visage parfait du joueur de poker. Personne ne sait ce que tu ressens.",
@@ -16638,7 +16644,7 @@ var rivalries_default = {
 				"origin": "Wayne Enterprises",
 				"line": "Beaucoup d’argent, et des gadgets.",
 				"quip": "Team Batman : de l’argent et des gadgets. Le vrai superpouvoir, c’est le compte en banque.",
-				"giphyIds": [],
+				"giphyIds": ["0TeNlWHu9W5OEFQ0Zk"],
 				"giphyQuery": "Batman gadgets"
 			},
 			"bothQuip": "Les deux. Tu sais voler et tu as une Batmobile. Tu ne sais plus comment aller au travail.",
@@ -16660,7 +16666,7 @@ var rivalries_default = {
 				"origin": "Ton crâne",
 				"line": "Tout inventer, mais pas l’humilité.",
 				"quip": "Team Tony Stark : tu inventes une armure en un week-end. Et tu le racontes à tout le monde.",
-				"giphyIds": [],
+				"giphyIds": ["Bg0mdxmTVzjWZHtGat"],
 				"giphyQuery": "Tony Stark genius"
 			},
 			"bothQuip": "Les deux. Le cerveau et les muscles. Ton armure taille XXXXL.",
@@ -16720,7 +16726,7 @@ var rivalries_default = {
 				"origin": "Le néant",
 				"line": "Invisible, à condition que personne ne te regarde.",
 				"quip": "Team invisible si personne ne regarde : bravo, tu as le pouvoir de tout le monde.",
-				"giphyIds": [],
+				"giphyIds": ["D6rX4N8xzIoec"],
 				"giphyQuery": "invisible joke"
 			},
 			"b": {
@@ -16728,7 +16734,7 @@ var rivalries_default = {
 				"origin": "Le parc",
 				"line": "Tu entends tout ce que pensent les pigeons. C’est surtout « miettes ».",
 				"quip": "Team pigeons : « miettes… miettes… statue… miettes ». La vie urbaine n’a plus de secret pour toi.",
-				"giphyIds": [],
+				"giphyIds": ["XGmUV8ux0ms3UiJOfy"],
 				"giphyQuery": "pigeon thinking"
 			},
 			"bothQuip": "Les deux. Invisible pour personne, et à l’écoute des pigeons. Une légende des jardins publics.",
@@ -16742,7 +16748,7 @@ var rivalries_default = {
 				"origin": "Le placard à linge",
 				"line": "Un rectangle parfait, en dix secondes.",
 				"quip": "Team drap-housse : un carré parfait, du premier coup. Ta famille t’observe en silence, émue.",
-				"giphyIds": [],
+				"giphyIds": ["aVYKCLndde8IU"],
 				"giphyQuery": "folding fitted sheet"
 			},
 			"b": {
@@ -16764,7 +16770,7 @@ var rivalries_default = {
 				"origin": "Le rouleau de Noël",
 				"line": "Plus jamais l’ongle qui gratte le rouleau.",
 				"quip": "Team bout du scotch : tu le trouves du premier coup. Tes proches te vénèrent.",
-				"giphyIds": [],
+				"giphyIds": ["dZuEZYYKMw7qdg8g5z"],
 				"giphyQuery": "tape"
 			},
 			"b": {
@@ -16787,7 +16793,8 @@ var rivalries_default = {
 				"line": "Dans le train, debout, et même en plein concert.",
 				"quip": "Team dormir n’importe où : une sieste pendant un concert de métal. Au premier rang.",
 				"giphyIds": [],
-				"giphyQuery": "sleeping anywhere"
+				"giphyQuery": "sleeping anywhere",
+				"gifUrls": ["https://media.tenor.com/fz767BXvmSYAAAAC/when-my.gif"]
 			},
 			"b": {
 				"name": "Se réveiller en pleine forme",
@@ -16795,7 +16802,8 @@ var rivalries_default = {
 				"line": "Les yeux ouverts, et déjà de bonne humeur.",
 				"quip": "Team pleine forme : tu chantes à 6 h du matin. Ton entourage, lui, n’a pas ce pouvoir.",
 				"giphyIds": [],
-				"giphyQuery": "good morning energy"
+				"giphyQuery": "good morning energy",
+				"gifUrls": ["https://media.tenor.com/og_D8ukuN5QAAAAC/sefp-i-wake.gif"]
 			},
 			"bothQuip": "Les deux. Une sieste n’importe où, un réveil en pleine forme. Tu n’as plus besoin de café.",
 			"noneQuip": "Ni l’un ni l’autre. Le café fera le travail. Comme d’habitude."
@@ -16830,7 +16838,7 @@ var rivalries_default = {
 				"origin": "Les réunions en visio",
 				"line": "Un geste, et plus un bruit.",
 				"quip": "Team sourdine : le voisin de train qui téléphone fort ? Silence. Le wagon entier t’applaudit.",
-				"giphyIds": [],
+				"giphyIds": ["oO0NXGmbkA2NpoEEKO"],
 				"giphyQuery": "mute"
 			},
 			"b": {
@@ -16860,7 +16868,7 @@ var rivalries_default = {
 				"origin": "Les pouvoirs au rabais aussi",
 				"line": "Personne ne te voit. Mais seulement le mardi.",
 				"quip": "Team mardi : tu as pris rendez-vous chez le dentiste un mardi. Il te cherche encore.",
-				"giphyIds": [],
+				"giphyIds": ["eEEQZeKTEbHLmzdqFj"],
 				"giphyQuery": "invisible"
 			},
 			"bothQuip": "Les deux. Le mardi, tu flottes, invisible, à 30 cm du sol. Les chats sont perplexes.",
@@ -16896,7 +16904,7 @@ var rivalries_default = {
 				"origin": "Le métro aux heures de pointe",
 				"line": "Le siège se libère pile devant toi.",
 				"quip": "Team place assise : métro bondé, et quelqu’un se lève dès que tu entres. À chaque fois.",
-				"giphyIds": [],
+				"giphyIds": ["BEMbrNho09fVnILSW7"],
 				"giphyQuery": "subway seat"
 			},
 			"b": {
@@ -17235,7 +17243,8 @@ var rivalries_default = {
 				"line": "Des arbres qui parlent, très, très lentement.",
 				"quip": "Team Ents : tu mets trois heures à dire bonjour. Mais quel bonjour.",
 				"giphyIds": [],
-				"giphyQuery": "Ents Treebeard"
+				"giphyQuery": "Ents Treebeard",
+				"gifUrls": ["https://media.tenor.com/j6iVRFPX1NMAAAAC/lotr-treebeard.gif"]
 			},
 			"bothQuip": "Les deux. Un hobbit sur l’épaule d’un Ent. La balade la plus lente de la Terre du Milieu.",
 			"noneQuip": "Ni l’un ni l’autre. Ni la marche ni la forêt. La Terre du Milieu se fera sans toi."
@@ -17447,7 +17456,8 @@ var rivalries_default = {
 				"line": "Son cri annonce les mauvaises nouvelles.",
 				"quip": "Team banshee : tu cries quand le réseau tombe. Tout le monde comprend : mauvaise nouvelle.",
 				"giphyIds": [],
-				"giphyQuery": "banshee"
+				"giphyQuery": "banshee",
+				"gifUrls": ["https://media.tenor.com/qsWZjaYHSOMAAAAC/banshee-supergirl.gif"]
 			},
 			"b": {
 				"name": "Feu follet",
@@ -17490,7 +17500,7 @@ var rivalries_default = {
 				"origin": "Les histoires du soir",
 				"line": "Il vient chercher les enfants qui ne dorment pas.",
 				"quip": "Team Croque-mitaine : tes parents l’ont utilisé contre toi. Ça a marché.",
-				"giphyIds": [],
+				"giphyIds": ["6UHWB6gxlPS6DrIIIm"],
 				"giphyQuery": "boogeyman"
 			},
 			"b": {
@@ -17498,7 +17508,7 @@ var rivalries_default = {
 				"origin": "Les routes de campagne",
 				"line": "Elle fait de l’auto-stop la nuit.",
 				"quip": "Team Dame blanche : tu ne prends jamais d’auto-stoppeur la nuit. Tu sais pourquoi.",
-				"giphyIds": [],
+				"giphyIds": ["1TeFJs20krYJSfkJFm"],
 				"giphyQuery": "ghost woman"
 			},
 			"bothQuip": "Les deux. Les histoires qu’on raconte au camping. Et après, plus personne ne dort.",
@@ -17586,7 +17596,7 @@ var rivalries_default = {
 				"origin": "1, rue Sésame",
 				"line": "Il vit dans une poubelle, et il en est fier.",
 				"quip": "Team Oscar : tu râles toute la journée, mais tu as ton petit charme. Tout le monde le dit.",
-				"giphyIds": [],
+				"giphyIds": ["BKnKdJjiJrAGSTGzgM"],
 				"giphyQuery": "Oscar the Grouch"
 			},
 			"bothQuip": "Les deux. Des biscuits dans une poubelle. Tu as trouvé ton coin préféré.",
@@ -17630,7 +17640,7 @@ var rivalries_default = {
 				"origin": "Michelin · 1898",
 				"line": "Un bonhomme en pneus, très souriant.",
 				"quip": "Team Bibendum : toujours le sourire, quelle que soit la pression.",
-				"giphyIds": [],
+				"giphyIds": ["tlLBddTfaJmJG"],
 				"giphyQuery": "Michelin man"
 			},
 			"bothQuip": "Les deux. Deux grands bonshommes tout blancs. Tu les confonds depuis l’enfance.",
@@ -17652,7 +17662,7 @@ var rivalries_default = {
 				"origin": "Jeu d’enfant · 1988",
 				"line": "Une poupée qui n’est pas du tout un jouet.",
 				"quip": "Team Chucky : tu as donné toutes tes poupées. Toutes.",
-				"giphyIds": [],
+				"giphyIds": ["VtZj3GwAFpJTV5BgwU"],
 				"giphyQuery": "Chucky doll"
 			},
 			"bothQuip": "Les deux. Un clown et une poupée. Ton enfance a été très compliquée.",
@@ -17674,7 +17684,7 @@ var rivalries_default = {
 				"origin": "Le Seigneur des anneaux",
 				"line": "Neuf cavaliers noirs, et des cris perçants.",
 				"quip": "Team Nazgûls : neuf cavaliers noirs, et toi qui te caches derrière un arbre au moindre cri.",
-				"giphyIds": [],
+				"giphyIds": ["IoBGtd2xlMNmU"],
 				"giphyQuery": "Nazgul"
 			},
 			"bothQuip": "Les deux. Des silhouettes noires qui volent et qui crient. Ta réunion du lundi.",
@@ -17696,7 +17706,7 @@ var rivalries_default = {
 				"origin": "Game of Thrones · 2011",
 				"line": "Le plus grand des dragons de Daenerys.",
 				"quip": "Team Drogon : un faible pour les dragons noirs et les reines aux cheveux blancs.",
-				"giphyIds": [],
+				"giphyIds": ["LRMbltlK43WwM"],
 				"giphyQuery": "Drogon"
 			},
 			"bothQuip": "Les deux. Deux dragons, deux sagas, et des dizaines d’heures devant l’écran.",
@@ -17740,7 +17750,7 @@ var rivalries_default = {
 				"origin": "Aladdin · 1992",
 				"line": "Trois vœux, et beaucoup d’imitations.",
 				"quip": "Team Génie : trois vœux, et une imitation de chaque invité. Tu es l’âme des soirées.",
-				"giphyIds": [],
+				"giphyIds": ["7JEGCK4E0W8SPSk84m"],
 				"giphyQuery": "Genie Aladdin"
 			},
 			"bothQuip": "Les deux. De la poudre de fée et trois vœux. Tes souhaits ont des ailes.",
@@ -17754,7 +17764,7 @@ var rivalries_default = {
 				"origin": "Le jeu de société",
 				"line": "La nuit, il dévore un villageois.",
 				"quip": "Team loup-garou : tu mens avec un sourire parfait. Plus personne ne veut jouer avec toi.",
-				"giphyIds": [],
+				"giphyIds": ["nAPpHXKAroB44"],
 				"giphyQuery": "werewolf game"
 			},
 			"b": {
@@ -17762,7 +17772,7 @@ var rivalries_default = {
 				"origin": "Le jeu de société aussi",
 				"line": "Le jour, il accuse son voisin.",
 				"quip": "Team villageois : tu accuses ton voisin dès le premier tour. Sans preuve. Par principe.",
-				"giphyIds": [],
+				"giphyIds": ["3ogwG8v6h6GGV6gN8c"],
 				"giphyQuery": "villagers mob"
 			},
 			"bothQuip": "Les deux. Loup-garou, tu accuses les villageois avec eux. Et ça marche.",
@@ -17806,7 +17816,7 @@ var rivalries_default = {
 				"origin": "Les forêts",
 				"line": "Ils jouent des tours aux voyageurs.",
 				"quip": "Team farfadets : tu caches les clés de tout le monde. Pour rire.",
-				"giphyIds": [],
+				"giphyIds": ["149oUhlJWM82ju"],
 				"giphyQuery": "leprechaun mischief"
 			},
 			"bothQuip": "Les deux. Tu travailles dur, et tu joues des tours à la pause. Le lutin farceur, c’est toi.",
@@ -17820,7 +17830,7 @@ var rivalries_default = {
 				"origin": "Les Mille et Une Nuits",
 				"line": "Un génie puissant, et capricieux.",
 				"quip": "Team djinn : trois vœux, formulés avec un soin extrême. Tu as fait du droit ?",
-				"giphyIds": [],
+				"giphyIds": ["MEByjWpwGhq12"],
 				"giphyQuery": "djinn"
 			},
 			"b": {
@@ -17842,7 +17852,7 @@ var rivalries_default = {
 				"origin": "Thèbes",
 				"line": "Une énigme, et gare à la mauvaise réponse.",
 				"quip": "Team Sphinx : tu poses des énigmes en soirée. Personne ne trouve. Et ça te ravit.",
-				"giphyIds": [],
+				"giphyIds": ["nwnQwMMaTjrC0aNHMC"],
 				"giphyQuery": "sphinx"
 			},
 			"b": {
@@ -17874,7 +17884,7 @@ var rivalries_default = {
 				"origin": "Harry Potter",
 				"line": "Une araignée géante, et des enfants très nombreux.",
 				"quip": "Team acromentule : des enfants très nombreux, et ils ont tous faim. Ça te rappelle quelque chose.",
-				"giphyIds": [],
+				"giphyIds": ["HaWGrXhclEQso"],
 				"giphyQuery": "Aragog spider"
 			},
 			"bothQuip": "Les deux. Un serpent géant et une araignée géante. Tu n’iras plus jamais en forêt.",
@@ -17911,7 +17921,7 @@ var rivalries_default = {
 				"origin": "La Nuit des morts-vivants · 1968",
 				"line": "Il marche doucement. On a le temps.",
 				"quip": "Team zombie lent : tu as le temps de finir ton café avant de fuir. Le confort.",
-				"giphyIds": [],
+				"giphyIds": ["3ohhwFIMVefHGbbFRK"],
 				"giphyQuery": "slow zombie"
 			},
 			"b": {
@@ -17919,7 +17929,7 @@ var rivalries_default = {
 				"origin": "28 jours plus tard · 2002",
 				"line": "Il sprinte. On n’a plus le temps.",
 				"quip": "Team zombie rapide : tu fais du sport tous les jours. Tu sais pourquoi.",
-				"giphyIds": [],
+				"giphyIds": ["MT7JpJ4ytSFkA"],
 				"giphyQuery": "fast zombie"
 			},
 			"bothQuip": "Les deux. Des lents le jour, des rapides la nuit. Tu ne dors plus.",
@@ -17956,7 +17966,7 @@ var rivalries_default = {
 				"origin": "Star Trek · 1967",
 				"line": "Des boules de poils qui se multiplient.",
 				"quip": "Team Tribbles : tu as adopté une boule de poils. Tu en as maintenant quarante.",
-				"giphyIds": [],
+				"giphyIds": ["IzceJKloj7w9A7PuhK"],
 				"giphyQuery": "Tribbles"
 			},
 			"b": {
@@ -17964,7 +17974,7 @@ var rivalries_default = {
 				"origin": "Star Wars · 1983",
 				"line": "Des oursons qui battent l’Empire.",
 				"quip": "Team Ewoks : des oursons qui battent une armée entière avec des cailloux. Ton équipe préférée.",
-				"giphyIds": [],
+				"giphyIds": ["l3fZDsks8ANa8IdzO"],
 				"giphyQuery": "Ewoks"
 			},
 			"bothQuip": "Les deux. Des boules de poils et des oursons guerriers. La science-fiction version doudou.",
@@ -17978,7 +17988,7 @@ var rivalries_default = {
 				"origin": "Les pyramides",
 				"line": "Des bandelettes, et une malédiction.",
 				"quip": "Team Momie : ta couette t’enveloppe comme des bandelettes. Personne ne te réveille avant midi.",
-				"giphyIds": [],
+				"giphyIds": ["3dghuwrXOZur837PRd"],
 				"giphyQuery": "mummy"
 			},
 			"b": {
@@ -18000,7 +18010,7 @@ var rivalries_default = {
 				"origin": "La Chine",
 				"line": "Mange du bambou quatorze heures par jour.",
 				"quip": "Team panda : tu manges quatorze heures par jour, et tout le monde te trouve adorable. Le rêve.",
-				"giphyIds": [],
+				"giphyIds": ["EatwJZRUIv41G"],
 				"giphyQuery": "panda"
 			},
 			"b": {
@@ -18008,7 +18018,7 @@ var rivalries_default = {
 				"origin": "L’Australie",
 				"line": "Dort vingt heures par jour.",
 				"quip": "Team koala : vingt heures de sommeil, et tu trouves que ce n’est pas assez.",
-				"giphyIds": [],
+				"giphyIds": ["IWy60FY7KKOOc"],
 				"giphyQuery": "koala"
 			},
 			"bothQuip": "Les deux. Manger et dormir, en alternance. Ton dimanche idéal, sept jours sur sept.",
@@ -18022,7 +18032,7 @@ var rivalries_default = {
 				"origin": "L’océan",
 				"line": "Des dents qui repoussent toute sa vie.",
 				"quip": "Team requin : tes dents repoussent toute ta vie. Ton dentiste est au chômage.",
-				"giphyIds": [],
+				"giphyIds": ["Ycr587EkQo8KY"],
 				"giphyQuery": "shark"
 			},
 			"b": {
@@ -18044,7 +18054,7 @@ var rivalries_default = {
 				"origin": "La rivière",
 				"line": "Elle dort en tenant la main de ses amies.",
 				"quip": "Team loutre : tu dors en tenant la main de quelqu’un. Et tu ne lâches jamais.",
-				"giphyIds": [],
+				"giphyIds": ["tQAApm4PMOpiM"],
 				"giphyQuery": "otter"
 			},
 			"b": {
@@ -18052,7 +18062,7 @@ var rivalries_default = {
 				"origin": "L’Amérique du Sud",
 				"line": "Le plus gros rongeur du monde, et le plus calme.",
 				"quip": "Team capybara : rien ne te stresse. Un singe pourrait s’asseoir sur ta tête, tu ne bougerais pas.",
-				"giphyIds": [],
+				"giphyIds": ["l4FGt85qyoECmb3Us"],
 				"giphyQuery": "capybara"
 			},
 			"bothQuip": "Les deux. Les câlins de la loutre, le calme du capybara. Une personnalité de spa.",
@@ -18066,7 +18076,7 @@ var rivalries_default = {
 				"origin": "L’Atlantique Nord",
 				"line": "Il vole. Si, si.",
 				"quip": "Team pingouin : « Celui-là, c’est un manchot. » Tu corriges tout le monde. Personne n’a rien demandé.",
-				"giphyIds": [],
+				"giphyIds": ["AEs599tU4Cey2eyBQ5"],
 				"giphyQuery": "puffin flying"
 			},
 			"b": {
@@ -18088,7 +18098,7 @@ var rivalries_default = {
 				"origin": "La savane",
 				"line": "Le roi de la jungle, qui vit dans la savane.",
 				"quip": "Team lion : tu dors vingt heures par jour et tu appelles ça « régner ».",
-				"giphyIds": [],
+				"giphyIds": ["j6Uls25PT5Q4g"],
 				"giphyQuery": "lion"
 			},
 			"b": {
@@ -18132,7 +18142,7 @@ var rivalries_default = {
 				"origin": "La forêt",
 				"line": "Il a des aigrettes sur la tête.",
 				"quip": "Team hibou : des aigrettes, et des nuits blanches. Pratique pour les séries.",
-				"giphyIds": [],
+				"giphyIds": ["s68CylvQ9ioRa"],
 				"giphyQuery": "owl"
 			},
 			"b": {
@@ -18228,7 +18238,7 @@ var rivalries_default = {
 				"origin": "Les abysses",
 				"line": "Des yeux grands comme des assiettes.",
 				"quip": "Team calamar géant : des yeux grands comme des assiettes, et une grande timidité. On te voit rarement.",
-				"giphyIds": [],
+				"giphyIds": ["3oTBHcLxPejug"],
 				"giphyQuery": "giant squid"
 			},
 			"bothQuip": "Les deux. Des tentacules partout. Tes câlins sont très enveloppants.",
@@ -18308,7 +18318,7 @@ var rivalries_default = {
 				"origin": "Le perron",
 				"line": "Porte-bonheur ou malheur, selon les pays.",
 				"quip": "Team chat noir : porte-bonheur ou malchance ? Tu laisses planer le doute.",
-				"giphyIds": [],
+				"giphyIds": ["YJ85eVpdZDy7e"],
 				"giphyQuery": "black cat"
 			},
 			"b": {
@@ -18374,7 +18384,7 @@ var rivalries_default = {
 				"origin": "L’Australie",
 				"line": "Un bec de canard, il pond des œufs, et il est venimeux.",
 				"quip": "Team ornithorynque : un mélange de tout, et pourtant ça marche. Un canard, un castor, et du venin.",
-				"giphyIds": [],
+				"giphyIds": ["b8NLEvCH5Hul3KniT1"],
 				"giphyQuery": "platypus"
 			},
 			"b": {
@@ -18462,7 +18472,7 @@ var rivalries_default = {
 				"origin": "La Fontaine · 1668",
 				"line": "Un fromage dans le bec, et un ego fragile.",
 				"quip": "Team corbeau : un compliment, et tu ouvres le bec. Personne ne t’a appris à te méfier ?",
-				"giphyIds": [],
+				"giphyIds": ["X7LIynwFwBJte"],
 				"giphyQuery": "crow"
 			},
 			"b": {
@@ -18528,7 +18538,7 @@ var rivalries_default = {
 				"origin": "Le bocal",
 				"line": "Trois secondes de mémoire, paraît-il. C’est faux.",
 				"quip": "Team poisson rouge : trois secondes de mémoire, paraît-il. C’est faux, mais c’est une excellente excuse.",
-				"giphyIds": [],
+				"giphyIds": ["3o6ZtdZI1MbbyXz8lO"],
 				"giphyQuery": "goldfish"
 			},
 			"b": {
@@ -18602,7 +18612,7 @@ var rivalries_default = {
 				"origin": "Le château",
 				"line": "Une roue de plumes, et beaucoup de frime.",
 				"quip": "Team paon : tu fais la roue dès qu’on te regarde. Et même quand personne ne regarde.",
-				"giphyIds": [],
+				"giphyIds": ["cJLsav7RcSehOvtQNg"],
 				"giphyQuery": "peacock"
 			},
 			"bothQuip": "Les deux. Du rose, du doré, des plumes partout. Ta garde-robe est un carnaval.",
@@ -18682,7 +18692,7 @@ var rivalries_default = {
 				"origin": "L’océan",
 				"line": "Le plus grand animal de tous les temps.",
 				"quip": "Team baleine bleue : le plus grand animal de tous les temps, et il mange des crevettes. L’humilité.",
-				"giphyIds": [],
+				"giphyIds": ["TEujW0qYkhQLzeOi9c"],
 				"giphyQuery": "blue whale"
 			},
 			"b": {
@@ -18758,7 +18768,7 @@ var rivalries_default = {
 				"origin": "Les hautes herbes",
 				"line": "Pas de pattes, et il te regarde aussi.",
 				"quip": "Team serpent : pas de pattes, mais une élégance certaine. Et une langue qui frétille.",
-				"giphyIds": [],
+				"giphyIds": ["2lbhL8dSGMh8I"],
 				"giphyQuery": "snake"
 			},
 			"bothQuip": "Les deux. Un vivarium dans ton salon. Tes invités ne reviennent plus.",
@@ -18838,7 +18848,7 @@ var rivalries_default = {
 				"origin": "Les océans",
 				"line": "Elle revient pondre sur la plage où elle est née.",
 				"quip": "Team tortue de mer : tu reviens toujours là où tu as grandi. Tes parents ne s’en plaignent pas.",
-				"giphyIds": [],
+				"giphyIds": ["MkQk7LHNJSaYg"],
 				"giphyQuery": "sea turtle"
 			},
 			"b": {
@@ -18912,7 +18922,7 @@ var rivalries_default = {
 				"origin": "L’Asie",
 				"line": "Il imite les voix mieux que ton cousin.",
 				"quip": "Team mainate : tu imites tout le monde. Ton imitation du prof de maths est légendaire.",
-				"giphyIds": [],
+				"giphyIds": ["3oEjHH55bR9eYwYN6E"],
 				"giphyQuery": "mynah bird"
 			},
 			"bothQuip": "Les deux. Tu répètes et tu imites. Les soirées avec toi sont un spectacle.",
@@ -18970,7 +18980,7 @@ var rivalries_default = {
 				"origin": "Le jardin après la pluie",
 				"line": "Il transporte sa maison.",
 				"quip": "Team escargot : tu emportes ta maison partout. Le camping-car avant l’heure.",
-				"giphyIds": [],
+				"giphyIds": ["3ohzAkYc2V9ns4nupO"],
 				"giphyQuery": "snail"
 			},
 			"b": {
@@ -19058,7 +19068,7 @@ var rivalries_default = {
 				"origin": "L’ère glaciaire",
 				"line": "Une fourrure épaisse, et des défenses immenses.",
 				"quip": "Team mammouth : une fourrure épaisse et des défenses immenses. Tu n’as jamais froid.",
-				"giphyIds": [],
+				"giphyIds": ["6cjhdfCAFW2be"],
 				"giphyQuery": "mammoth"
 			},
 			"b": {
@@ -19124,7 +19134,7 @@ var rivalries_default = {
 				"origin": "La chambre d’enfant",
 				"line": "Une roue, des bajoues, et des courses à 3 h du matin.",
 				"quip": "Team hamster : tu cours dans ta roue toute la nuit. Le lendemain, tu ne sais plus pourquoi.",
-				"giphyIds": [],
+				"giphyIds": ["p3wMMqkPBFqsEGI32T"],
 				"giphyQuery": "hamster"
 			},
 			"b": {
@@ -19198,7 +19208,7 @@ var rivalries_default = {
 				"origin": "La forêt amazonienne",
 				"line": "Un bec immense et coloré, mais très léger.",
 				"quip": "Team toucan : un bec de toutes les couleurs, et le sens du style. On te remarque de loin.",
-				"giphyIds": [],
+				"giphyIds": ["vxNidleNNWEjhn2cXh"],
 				"giphyQuery": "toucan"
 			},
 			"bothQuip": "Les deux. Les deux plus beaux becs du monde. Ta collection de cartes postales est complète.",
@@ -19278,7 +19288,7 @@ var rivalries_default = {
 				"origin": "Les contes",
 				"line": "Pas invitée au baptême, et elle s’en souvient.",
 				"quip": "Team Carabosse : on a oublié de t’inviter une fois. Une seule. Tu ne l’as jamais oublié.",
-				"giphyIds": [],
+				"giphyIds": ["kgT4SKnVdOc1ZbtYCu"],
 				"giphyQuery": "evil fairy"
 			},
 			"b": {
@@ -19322,7 +19332,7 @@ var rivalries_default = {
 				"origin": "Stranger Things · 2016",
 				"line": "Une tête qui s’ouvre comme une fleur, et le Monde à l’envers.",
 				"quip": "Team Démogorgon : une ampoule qui clignote chez toi, et tu sors les guirlandes de Noël pour communiquer.",
-				"giphyIds": [],
+				"giphyIds": ["tGHCqrOZf44nK"],
 				"giphyQuery": "demogorgon"
 			},
 			"b": {
@@ -19330,7 +19340,7 @@ var rivalries_default = {
 				"origin": "Jennifer Kent · 2014",
 				"line": "Un livre pour enfants qu’on n’aurait jamais dû ouvrir.",
 				"quip": "Team Babadook : tu vérifies toujours le titre des livres avant de lire une histoire du soir.",
-				"giphyIds": [],
+				"giphyIds": ["26tP8v9bTP50LMiLC"],
 				"giphyQuery": "babadook"
 			},
 			"bothQuip": "Les deux. Des monstres qui sortent des murs et des livres. Tu dors avec toutes les lumières.",
@@ -19344,7 +19354,7 @@ var rivalries_default = {
 				"origin": "La Belle et la Bête · 1740",
 				"line": "Un château, une rose sous cloche, et un très mauvais caractère.",
 				"quip": "Team la Bête : tu grognes le matin, mais tu offres ta bibliothèque. Ça compense.",
-				"giphyIds": [],
+				"giphyIds": ["GFklenxHiTNio"],
 				"giphyQuery": "Beauty and the Beast"
 			},
 			"b": {
@@ -19375,7 +19385,8 @@ var rivalries_default = {
 				"line": "Une maison en pain d’épices, et un four bien chaud.",
 				"quip": "Team sorcière : ta maison en pain d’épices attire tous les enfants du quartier. Le pâtissier est jaloux.",
 				"giphyIds": [],
-				"giphyQuery": "gingerbread house"
+				"giphyQuery": "gingerbread house",
+				"gifUrls": ["https://media.tenor.com/7ROxdzypcJUAAAAC/looney-tunes-witch.gif"]
 			},
 			"bothQuip": "Les deux. Les méchants des contes qui finissent mal. Tu préfères les versions où ils gagnent.",
 			"noneQuip": "Ni l’un ni l’autre. Les contes pour enfants, c’était déjà bien trop violent pour toi."
@@ -19388,7 +19399,7 @@ var rivalries_default = {
 				"origin": "Tarascon",
 				"line": "Une carapace, six pattes, et une queue de serpent.",
 				"quip": "Team Tarasque : la Provence, tu la connais par cœur, monstres compris. Et tu défiles avec chaque été.",
-				"giphyIds": [],
+				"giphyIds": ["3o6wrdPgLUnod6pMUU"],
 				"giphyQuery": "dragon parade"
 			},
 			"b": {
@@ -19432,7 +19443,7 @@ var rivalries_default = {
 				"origin": "H. P. Lovecraft · 1928",
 				"line": "Des tentacules, des ailes, et un nom imprononçable.",
 				"quip": "Team Cthulhu : tu essaies de prononcer son nom en soirée. Personne n’y arrive. Toi non plus.",
-				"giphyIds": [],
+				"giphyIds": ["dZcMs4BOvrlKe7mTZ3"],
 				"giphyQuery": "Cthulhu"
 			},
 			"b": {
@@ -19454,7 +19465,7 @@ var rivalries_default = {
 				"origin": "Le fond du bac à légumes",
 				"line": "Un reste oublié, qui a fondé sa propre civilisation.",
 				"quip": "Team monstre du frigo : tu ouvres la boîte du fond, et elle te regarde. Tu refermes.",
-				"giphyIds": [],
+				"giphyIds": ["MWrR7lQjLGwODE9lXV"],
 				"giphyQuery": "moldy food"
 			},
 			"b": {
@@ -19476,7 +19487,7 @@ var rivalries_default = {
 				"origin": "DC · 1941",
 				"line": "Un lasso de vérité, et des bracelets pare-balles.",
 				"quip": "Team Wonder Woman : avec toi, impossible de mentir. Le lasso n’est jamais loin.",
-				"giphyIds": [],
+				"giphyIds": ["S4efrgIUqyzIY"],
 				"giphyQuery": "Wonder Woman"
 			},
 			"b": {
@@ -19550,7 +19561,7 @@ var rivalries_default = {
 				"origin": "DC · 1940",
 				"line": "Le plus rapide de tous, et pourtant toujours en retard.",
 				"quip": "Team Flash : tu as fini de lire cette phrase avant qu’elle s’affiche.",
-				"giphyIds": [],
+				"giphyIds": ["m2tOKbpjpFMvm"],
 				"giphyQuery": "The Flash running"
 			},
 			"bothQuip": "Les deux. Courir sur l’eau, ça coche les deux cases. Bien joué.",
@@ -19616,7 +19627,7 @@ var rivalries_default = {
 				"origin": "Marvel · 1964",
 				"line": "Un planeur, et des citrouilles explosives.",
 				"quip": "Team Bouffon vert : chez toi, Halloween dure toute l’année.",
-				"giphyIds": [],
+				"giphyIds": ["JdbMyzoRGxYrv8QpGt"],
 				"giphyQuery": "Green Goblin"
 			},
 			"bothQuip": "Les deux. Les méchants milliardaires, c’est ton genre de héros.",
@@ -19696,7 +19707,7 @@ var rivalries_default = {
 				"origin": "Marvel · 1963",
 				"line": "Une cape qui a sa propre volonté.",
 				"quip": "Team Doctor Strange : tu as vu 14 000 605 futurs. Dans un seul, tu choisis l’autre.",
-				"giphyIds": [],
+				"giphyIds": ["3oxHQA5tQmZmY4LOwM"],
 				"giphyQuery": "Doctor Strange"
 			},
 			"b": {
@@ -19770,7 +19781,7 @@ var rivalries_default = {
 				"origin": "Marvel · 1976",
 				"line": "Un raton laveur. Enfin, ne le lui dis pas.",
 				"quip": "Team Rocket : tu veux le bras mécanique de quelqu’un. Juste pour rire.",
-				"giphyIds": [],
+				"giphyIds": ["WSC0dW3uLXbMs"],
 				"giphyQuery": "Rocket Raccoon"
 			},
 			"bothQuip": "Les deux. Un arbre et un raton laveur : la meilleure colocation de la galaxie.",
@@ -19858,7 +19869,7 @@ var rivalries_default = {
 				"origin": "Les 101 Dalmatiens · 1961",
 				"line": "Une passion inquiétante pour les manteaux à taches.",
 				"quip": "Team Cruella : tu regardes les chiots en imaginant un manteau. Arrête ça tout de suite.",
-				"giphyIds": [],
+				"giphyIds": ["YxXK5uo3TDY0U"],
 				"giphyQuery": "Cruella de Vil"
 			},
 			"bothQuip": "Les deux. Tu soutiens tous les méchants Disney. Ta place est dans l’ombre, avec eux.",
@@ -19880,7 +19891,7 @@ var rivalries_default = {
 				"origin": "Star Wars · 2005",
 				"line": "Quatre bras, quatre sabres, et une toux.",
 				"quip": "Team Grievous : tu collectionnes les sabres laser comme d’autres les capsules de café.",
-				"giphyIds": [],
+				"giphyIds": ["UIeLsVh8P64G4"],
 				"giphyQuery": "General Grievous"
 			},
 			"bothQuip": "Les deux. Tu préfères les méchants de la prélogie. C’est rare, on respecte.",
@@ -19968,7 +19979,7 @@ var rivalries_default = {
 				"origin": "Série télé · 1983",
 				"line": "« J’adore quand un plan se déroule sans accroc. »",
 				"quip": "Team Agence tous risques : tu refuses de prendre l’avion. Comme Barracuda.",
-				"giphyIds": [],
+				"giphyIds": ["LLZ5N5CqhNpSbFZCyy"],
 				"giphyQuery": "A-Team"
 			},
 			"bothQuip": "Les deux. Avec toi, un plan se déroule toujours sans accroc. Ou avec un trombone.",
@@ -20005,7 +20016,8 @@ var rivalries_default = {
 				"line": "Un groom, un écureuil, et des aventures.",
 				"quip": "Team Spirou : tu porterais un uniforme de groom en toute circonstance. Même à un mariage.",
 				"giphyIds": [],
-				"giphyQuery": "Spirou"
+				"giphyQuery": "Spirou",
+				"gifUrls": ["https://media.tenor.com/wzwYCUKDrVUAAAAC/spirou-spirou-and-fantasio.gif"]
 			},
 			"b": {
 				"name": "Blake et Mortimer",
@@ -20116,7 +20128,7 @@ var rivalries_default = {
 				"origin": "Alien · 1979",
 				"line": "Seule face à l’Alien, et toujours debout.",
 				"quip": "Team Ripley : tu vérifies toujours les conduits d’aération avant de dormir.",
-				"giphyIds": [],
+				"giphyIds": ["z8lV4Mx6NyhtS"],
 				"giphyQuery": "Ripley Alien"
 			},
 			"b": {
@@ -20226,7 +20238,7 @@ var rivalries_default = {
 				"origin": "Disney · 1950",
 				"line": "Une pantoufle de verre, et un couvre-feu à minuit.",
 				"quip": "Team Cendrillon : tu quittes toujours les soirées à minuit pile. Et tu perds une chaussure.",
-				"giphyIds": [],
+				"giphyIds": ["RLVHPJJv7jY1q"],
 				"giphyQuery": "Cinderella"
 			},
 			"b": {
@@ -20314,7 +20326,7 @@ var rivalries_default = {
 				"origin": "Disney · 1947",
 				"line": "Plonge dans sa piscine de pièces d’or tous les matins.",
 				"quip": "Team Picsou : ton premier sou, tu l’as encore. Encadré.",
-				"giphyIds": [],
+				"giphyIds": ["sTmwpUgZqz2JG"],
 				"giphyQuery": "scrooge mcduck"
 			},
 			"b": {
@@ -20402,7 +20414,7 @@ var rivalries_default = {
 				"origin": "Alexandre Dumas · 1844",
 				"line": "Un pour tous, tous pour un, et lui devant.",
 				"quip": "Team d’Artagnan : tu arrives en ville, tu provoques trois personnes en duel, et ce sont tes amis pour la vie.",
-				"giphyIds": [],
+				"giphyIds": ["zhLMpRZcyfnMs"],
 				"giphyQuery": "musketeers"
 			},
 			"b": {
@@ -20469,7 +20481,7 @@ var rivalries_default = {
 				"origin": "La boulangerie",
 				"line": "Du beurre, une forme de lune, et des miettes partout.",
 				"quip": "Team croissant : tu le trempes dans ton café et tu repêches les morceaux à la cuillère.",
-				"giphyIds": [],
+				"giphyIds": ["VvdblWjvNgVcEBjKBX"],
 				"giphyQuery": "croissant"
 			},
 			"b": {
